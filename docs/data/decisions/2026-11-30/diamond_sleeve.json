@@ -1,0 +1,245 @@
+[
+ {
+  "at": "2026-11-30T15:31:18+00:00",
+  "job": "diamond_sleeve",
+  "kind": "cancel",
+  "symbol": "*",
+  "output": {
+   "request": {
+    "order_id": "9fec3f5d-4bfe-4a41-95d7-363e14dc7b51"
+   },
+   "order_id": null,
+   "status": null,
+   "error": null
+  },
+  "why": null,
+  "rule_version": {
+   "code": "513d024",
+   "rules": "sma200_exit",
+   "gates": [
+    "atr_stop",
+    "ma50_room"
+   ],
+   "weights": 3
+  },
+  "inputs": {
+   "screener.json": {
+    "at": "2026-11-30T14:15:57.002038",
+    "sha": "e98feced7464"
+   },
+   "latest.json": {
+    "at": "2026-11-30T15:01:15.600205",
+    "sha": "f9e0de4483ae"
+   },
+   "trades.json": {
+    "at": null,
+    "sha": "90a89fbf04dc"
+   },
+   "experiments.json": {
+    "at": "2026-11-28T13:16:19.101926",
+    "sha": "77e45641f39f"
+   },
+   "theses.json": {
+    "at": "2026-11-28T14:28:31.257125",
+    "sha": "80b7ca7c04a1"
+   },
+   "weights.json": {
+    "at": null,
+    "sha": "7b16bf1c6a04"
+   },
+   "universe.json": {
+    "at": "2026-11-28T12:00:56+00:00",
+    "sha": "8a76d27bdf86"
+   },
+   "premarket.json": {
+    "at": "2026-11-30T06:00:54.847125-08:00",
+    "sha": "ef3f836c9bbf"
+   },
+   "sma50_cache.json": {
+    "at": "2026-11-30",
+    "sha": "83fc024c44d8"
+   },
+   "osint_latest.json": {
+    "at": "2026-11-30T13:01:53+00:00",
+    "sha": "60c9b5c81ef7"
+   },
+   "options_sentiment.json": {
+    "at": "2026-11-27T21:17:20+00:00",
+    "sha": "b961c021f90c"
+   },
+   "big_movers.json": {
+    "at": "2026-11-27T21:32:25+00:00",
+    "sha": "671a2c9a24d3"
+   }
+  }
+ },
+ {
+  "at": "2026-11-30T15:31:18+00:00",
+  "job": "diamond_sleeve",
+  "kind": "sell",
+  "symbol": "TTAN",
+  "output": {
+   "request": {
+    "side": "sell",
+    "qty": 11,
+    "type": "market"
+   },
+   "order_id": "7f2fc641-46bc-4f01-ad0c-193edfe3c477",
+   "status": "pending_new",
+   "error": null
+  },
+  "why": {
+   "reason": "trim ahead of an earnings report",
+   "rule": "sleeve_earnings_trim",
+   "facts": {
+    "shares": 11,
+    "report_date": "2026-12-03"
+   }
+  },
+  "rule_version": {
+   "code": "513d024",
+   "rules": "sma200_exit",
+   "gates": [
+    "atr_stop",
+    "ma50_room"
+   ],
+   "weights": 3
+  },
+  "inputs": {
+   "screener.json": {
+    "at": "2026-11-30T14:15:57.002038",
+    "sha": "e98feced7464"
+   },
+   "latest.json": {
+    "at": "2026-11-30T15:01:15.600205",
+    "sha": "f9e0de4483ae"
+   },
+   "trades.json": {
+    "at": null,
+    "sha": "90a89fbf04dc"
+   },
+   "experiments.json": {
+    "at": "2026-11-28T13:16:19.101926",
+    "sha": "77e45641f39f"
+   },
+   "theses.json": {
+    "at": "2026-11-28T14:28:31.257125",
+    "sha": "80b7ca7c04a1"
+   },
+   "weights.json": {
+    "at": null,
+    "sha": "7b16bf1c6a04"
+   },
+   "universe.json": {
+    "at": "2026-11-28T12:00:56+00:00",
+    "sha": "8a76d27bdf86"
+   },
+   "premarket.json": {
+    "at": "2026-11-30T06:00:54.847125-08:00",
+    "sha": "ef3f836c9bbf"
+   },
+   "sma50_cache.json": {
+    "at": "2026-11-30",
+    "sha": "83fc024c44d8"
+   },
+   "osint_latest.json": {
+    "at": "2026-11-30T13:01:53+00:00",
+    "sha": "60c9b5c81ef7"
+   },
+   "options_sentiment.json": {
+    "at": "2026-11-27T21:17:20+00:00",
+    "sha": "b961c021f90c"
+   },
+   "big_movers.json": {
+    "at": "2026-11-27T21:32:25+00:00",
+    "sha": "671a2c9a24d3"
+   }
+  }
+ },
+ {
+  "at": "2026-11-30T15:31:22+00:00",
+  "job": "diamond_sleeve",
+  "kind": "stop",
+  "symbol": "TTAN",
+  "output": {
+   "request": {
+    "symbol": "TTAN",
+    "qty": "23",
+    "side": "sell",
+    "type": "stop",
+    "time_in_force": "gtc",
+    "stop_price": "61.94"
+   },
+   "order_id": "9ead3f34-1bfe-475d-a6db-540eda51cef0",
+   "status": "pending_new",
+   "error": null
+  },
+  "why": {
+   "reason": "missing stop placed (sleeve disaster stop \u2192 25% below entry)",
+   "rule": "stop_placement",
+   "facts": {
+    "stop_price": 61.94,
+    "qty": 23
+   }
+  },
+  "rule_version": {
+   "code": "513d024",
+   "rules": "sma200_exit",
+   "gates": [
+    "atr_stop",
+    "ma50_room"
+   ],
+   "weights": 3
+  },
+  "inputs": {
+   "screener.json": {
+    "at": "2026-11-30T14:15:57.002038",
+    "sha": "e98feced7464"
+   },
+   "latest.json": {
+    "at": "2026-11-30T15:01:15.600205",
+    "sha": "f9e0de4483ae"
+   },
+   "trades.json": {
+    "at": null,
+    "sha": "90a89fbf04dc"
+   },
+   "experiments.json": {
+    "at": "2026-11-28T13:16:19.101926",
+    "sha": "77e45641f39f"
+   },
+   "theses.json": {
+    "at": "2026-11-28T14:28:31.257125",
+    "sha": "80b7ca7c04a1"
+   },
+   "weights.json": {
+    "at": null,
+    "sha": "7b16bf1c6a04"
+   },
+   "universe.json": {
+    "at": "2026-11-28T12:00:56+00:00",
+    "sha": "8a76d27bdf86"
+   },
+   "premarket.json": {
+    "at": "2026-11-30T06:00:54.847125-08:00",
+    "sha": "ef3f836c9bbf"
+   },
+   "sma50_cache.json": {
+    "at": "2026-11-30",
+    "sha": "83fc024c44d8"
+   },
+   "osint_latest.json": {
+    "at": "2026-11-30T13:01:53+00:00",
+    "sha": "60c9b5c81ef7"
+   },
+   "options_sentiment.json": {
+    "at": "2026-11-27T21:17:20+00:00",
+    "sha": "b961c021f90c"
+   },
+   "big_movers.json": {
+    "at": "2026-11-27T21:32:25+00:00",
+    "sha": "671a2c9a24d3"
+   }
+  }
+ }
+]

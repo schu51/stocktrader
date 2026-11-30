@@ -1,58 +1,55 @@
 {
-  "generated_at": "2026-11-27T15:30:55.256495",
+  "generated_at": "2026-11-30T15:31:14.387547",
   "mode": "EXECUTE",
   "holdings": [
     {
       "symbol": "ETON",
-      "market_value": 2566.2,
-      "pnl_pct": 5.79
+      "market_value": 2580.63,
+      "pnl_pct": 6.38
     },
     {
       "symbol": "KVYO",
-      "market_value": 3241.21,
-      "pnl_pct": 16.32
+      "market_value": 3165.4,
+      "pnl_pct": 13.6
+    },
+    {
+      "symbol": "REAL",
+      "market_value": 2856.0,
+      "pnl_pct": 1.36
     },
     {
       "symbol": "SLAB",
-      "market_value": 2433.2,
-      "pnl_pct": -0.3
+      "market_value": 2437.49,
+      "pnl_pct": -0.13
     },
     {
       "symbol": "TTAN",
-      "market_value": 2718.47,
-      "pnl_pct": -3.18
+      "market_value": 2510.56,
+      "pnl_pct": -10.58
     },
     {
       "symbol": "VCEL",
-      "market_value": 3948.8,
-      "pnl_pct": 42.73
+      "market_value": 3886.08,
+      "pnl_pct": 40.46
     },
     {
       "symbol": "WK",
-      "market_value": 2959.32,
-      "pnl_pct": 7.51
+      "market_value": 2868.6,
+      "pnl_pct": 4.21
     }
   ],
   "sells": [],
-  "trims": [],
-  "buys": [
+  "trims": [
     {
-      "symbol": "REAL",
-      "shares": 240,
-      "limit_price": 11.74,
-      "judgment": 10.0,
-      "judgment_rank": 10,
-      "name": "TheRealReal, Inc.",
-      "setup": {
-        "setup": false,
-        "near_high": false,
-        "tight": false,
-        "breakout": false
-      },
-      "status": "submitted",
-      "order_id": "335d6c01-9efd-4350-8472-75b6c3d54d64"
+      "symbol": "TTAN",
+      "shares": 11,
+      "keep": 23,
+      "report_date": "2026-12-03",
+      "reason": "report 2026-12-03, -10.6% so far (under +15%): trim to 23 shares so a 30% gap costs at most 0.5% of the account",
+      "status": "trimmed"
     }
   ],
+  "buys": [],
   "skipped": [
     {
       "symbol": "URGN",
@@ -67,11 +64,11 @@
       "reason": "below its 200-day average"
     },
     {
-      "symbol": "KLIC",
+      "symbol": "BLZE",
       "reason": "below its 200-day average"
     },
     {
-      "symbol": "BLZE",
+      "symbol": "KLIC",
       "reason": "below its 200-day average"
     },
     {
@@ -82,7 +79,7 @@
   "failures": [],
   "alerts": [],
   "note": null,
-  "equity": 105855.66,
+  "equity": 105453.23,
   "setups": {
     "URGN": {
       "setup": false,
@@ -102,19 +99,13 @@
       "tight": false,
       "breakout": false
     },
-    "KLIC": {
-      "setup": false,
-      "near_high": false,
-      "tight": false,
-      "breakout": false
-    },
-    "REAL": {
-      "setup": false,
-      "near_high": false,
-      "tight": false,
-      "breakout": false
-    },
     "BLZE": {
+      "setup": false,
+      "near_high": false,
+      "tight": false,
+      "breakout": false
+    },
+    "KLIC": {
       "setup": false,
       "near_high": false,
       "tight": false,
@@ -127,11 +118,11 @@
       "breakout": false
     }
   },
-  "budget": 42342.26,
-  "slot": 2822.82,
-  "invested": 17867.2,
-  "list_date": "2026-11-21",
+  "budget": 42181.29,
+  "slot": 2812.09,
+  "invested": 20304.76,
+  "list_date": "2026-11-28",
   "stops_placed": [
-    "REAL"
+    "TTAN"
   ]
 }

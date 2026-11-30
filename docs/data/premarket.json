@@ -1,138 +1,81 @@
 {
-  "generated_at": "2026-11-27T06:00:54.976349-08:00",
+  "generated_at": "2026-11-30T06:00:54.847125-08:00",
   "recommendation": "NORMAL RUN \u2014 healthy trend environment, good signal candidates expected.",
   "trend_buckets": {
-    "strong": 15,
+    "strong": 18,
     "mixed": 9,
-    "weak": 51
+    "weak": 48
   },
-  "gap_basis": "unavailable",
-  "premarket_as_of": null,
-  "premarket_quotes": 0,
+  "gap_basis": "premarket",
+  "premarket_as_of": "2026-11-30T09:00:58-05:00",
+  "premarket_quotes": 71,
   "no_premarket_quote": [
-    "NVDA",
-    "META",
-    "GOOGL",
-    "MSFT",
-    "AMZN",
-    "AAPL",
-    "TSLA",
-    "AMD",
-    "AVGO",
-    "QCOM",
-    "MRVL",
-    "SMCI",
-    "ON",
-    "AMAT",
-    "KLAC",
-    "ARM",
-    "CRWD",
-    "S",
-    "ZS",
-    "PANW",
-    "FTNT",
-    "OKTA",
-    "DDOG",
-    "SNOW",
-    "MDB",
-    "NET",
-    "PATH",
-    "TEAM",
-    "NOW",
-    "CRM",
     "WDAY",
-    "TOST",
     "PCOR",
     "APPF",
-    "VEEV",
-    "NCNO",
-    "VRT",
-    "APH",
-    "ETN",
-    "PWR",
-    "CRWV",
-    "APLD",
-    "CEG",
-    "VST",
-    "ANET",
-    "AFRM",
-    "SOFI",
-    "UPST",
-    "HOOD",
-    "NU",
-    "PYPL",
-    "V",
-    "MA",
-    "SHOP",
-    "DUOL",
-    "APP",
-    "TTD",
-    "RBLX",
-    "SPOT",
-    "PINS",
-    "ISRG",
-    "DXCM",
-    "PODD",
-    "RXRX",
-    "TDOC",
-    "HWM",
-    "GE",
-    "RTX",
-    "LHX",
-    "AXON",
-    "KTOS",
-    "COIN",
-    "MSTR",
-    "PLTR",
-    "RDDT"
+    "DXCM"
   ],
-  "gap_alerts": [],
-  "avoids": [],
-  "gap_up_priority": [],
+  "gap_alerts": [
+    {
+      "ticker": "SHOP",
+      "prev_close": 141.78,
+      "current": 136.69,
+      "pct_chg": -3.59,
+      "ma50": 153.65,
+      "reasons": [
+        "gap down -3.6%"
+      ]
+    },
+    {
+      "ticker": "MSTR",
+      "prev_close": 81.62,
+      "current": 78.7,
+      "pct_chg": -3.58,
+      "ma50": 134.88,
+      "reasons": [
+        "gap down -3.6%"
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "prev_close": 400.0,
+      "current": 412.93,
+      "pct_chg": 3.23,
+      "ma50": 377.84,
+      "reasons": [
+        "gap UP 3.2% above 50MA \u2014 momentum alert"
+      ]
+    }
+  ],
+  "avoids": [
+    "SHOP",
+    "MSTR"
+  ],
+  "gap_up_priority": [
+    "TSLA"
+  ],
   "top_candidates": [
     {
+      "ticker": "ZS",
+      "price": 239.49,
+      "ma50": 215.55,
+      "ret_5d": 16.4,
+      "ret_20d": -3.4,
+      "score": 0.0793,
+      "gap_up": false,
+      "thesis_grade": "B",
+      "thesis_score": 62.0
+    },
+    {
       "ticker": "V",
-      "price": 424.39,
-      "ma50": 396.66,
-      "ret_5d": 2.2,
-      "ret_20d": 6.1,
-      "score": 0.053,
+      "price": 429.56,
+      "ma50": 397.87,
+      "ret_5d": 6.8,
+      "ret_20d": 4.8,
+      "score": 0.0667,
       "gap_up": false,
       "thesis_grade": "B",
       "thesis_score": 57.0
-    },
-    {
-      "ticker": "ZS",
-      "price": 230.86,
-      "ma50": 214.71,
-      "ret_5d": 16.7,
-      "ret_20d": -9.7,
-      "score": 0.0458,
-      "gap_up": false,
-      "thesis_grade": "A",
-      "thesis_score": 70.0
-    },
-    {
-      "ticker": "DXCM",
-      "price": 84.84,
-      "ma50": 83.8,
-      "ret_5d": 2.8,
-      "ret_20d": 7.9,
-      "score": 0.0371,
-      "gap_up": false,
-      "thesis_grade": "B",
-      "thesis_score": 58.0
-    },
-    {
-      "ticker": "AAPL",
-      "price": 355.58,
-      "ma50": 342.84,
-      "ret_5d": 0.9,
-      "ret_20d": 3.5,
-      "score": 0.028,
-      "gap_up": false,
-      "thesis_grade": "A",
-      "thesis_score": 76.0
     }
   ]
 }

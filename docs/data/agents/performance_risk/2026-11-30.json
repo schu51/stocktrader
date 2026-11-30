@@ -1,0 +1,121 @@
+{
+ "agent": "performance_risk",
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T21:44:06+00:00",
+ "status": "amber",
+ "headline": "Bad news first: the last-20-trades profit factor is 0.14 (3 wins in 20, before today's loss) and the account is 9.4% below its peak at $105,622.91; KDP stopped out at -7.4% (clean fill), three holdings are now broken (TTAN at -12.2% ahead of 12-03 earnings, plus WK and FDS on very bearish but thin put/call reads), and CTLP still has no stop.",
+ "calls": [
+  {
+   "subject": "TTAN",
+   "direction": "broken",
+   "horizon_days": 10,
+   "confidence": "medium",
+   "evidence": [
+    "screener.json:rs_ranks.TTAN=15",
+    "latest.json:positions.TTAN.unrealized_pnl_pct=-12.21",
+    "latest.json:positions.TTAN.stop_loss=61.94",
+    "options_sentiment.json:TTAN.options_score=+2",
+    "alphavantage:REALTIME_PUT_CALL_RATIO",
+    "decisions/2026-11-30/diamond_sleeve.json:sell TTAN 11 sleeve_earnings_trim"
+   ],
+   "why": "Still broken and worse: RS 15 and -12.2% (price 72.50, down from 78.42 on 11-27); the close put/call of 0.42 is bullish but the Jan expiry is 4.42, earnings are due 12-03 and the 25% disaster stop is 14.6% below price."
+  },
+  {
+   "subject": "WK",
+   "direction": "broken",
+   "horizon_days": 10,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:rs_ranks.WK=17",
+    "alphavantage:REALTIME_PUT_CALL_RATIO",
+    "latest.json:positions.WK.unrealized_pnl_pct=4.0",
+    "latest.json:positions.WK.stop_loss=49.16",
+    "options_sentiment.json:WK.options_score=0"
+   ],
+   "why": "Back to broken: RS 17 plus a full-chain put/call of 39.67 (Jan expiry 59.5, Dec 0.0), a thin chain so the read is weak; still +4.0% with the stop 27.9% below price."
+  },
+  {
+   "subject": "FDS",
+   "direction": "broken",
+   "horizon_days": 10,
+   "confidence": "low",
+   "evidence": [
+    "alphavantage:REALTIME_PUT_CALL_RATIO",
+    "latest.json:positions.FDS.unrealized_pnl_pct=-3.37",
+    "latest.json:positions.FDS.stop_loss=300.83",
+    "screener.json:rs_ranks.FDS=62",
+    "options_sentiment.json:FDS.options_score=0"
+   ],
+   "why": "Newly broken: -3.4% and a full-chain put/call of 25.94 (Dec 166.5, Jan 15.6) on what looks like thin volume; RS 62 is below the leading line and the stop is 6.4% away."
+  },
+  {
+   "subject": "KO",
+   "direction": "intact",
+   "horizon_days": 10,
+   "confidence": "low",
+   "evidence": [
+    "latest.json:positions.KO.stop_loss=94.22",
+    "latest.json:positions.KO.current_price=96.2",
+    "screener.json:rs_ranks.KO=79",
+    "alphavantage:REALTIME_PUT_CALL_RATIO",
+    "options_sentiment.json:KO.options_score=+3",
+    "osint_latest.json:KO.score=1"
+   ],
+   "why": "Weakening only on stop distance (2.1%; the stop is above cost, so an exit keeps a small gain); full-chain put/call 0.15 and +3 options with unusual calls support the thesis."
+  },
+  {
+   "subject": "SJM",
+   "direction": "intact",
+   "horizon_days": 10,
+   "confidence": "low",
+   "evidence": [
+    "alphavantage:REALTIME_PUT_CALL_RATIO",
+    "screener.json:rs_ranks.SJM=63",
+    "latest.json:positions.SJM.unrealized_pnl_pct=-0.34",
+    "latest.json:positions.SJM.stop_loss=121.83",
+    "options_sentiment.json:SJM.options_score=+2"
+   ],
+   "why": "Upgraded from broken to weakening: full-chain put/call fell from 2.48 (11-27) to 0.61 and the loss narrowed from -3.1% to -0.3%; RS 63 is the remaining lag, stop 6.6% away."
+  },
+  {
+   "subject": "KVYO",
+   "direction": "intact",
+   "horizon_days": 10,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:rs_ranks.KVYO=40",
+    "latest.json:positions.KVYO.unrealized_pnl_pct=14.75",
+    "latest.json:positions.KVYO.stop_loss=15.71",
+    "options_sentiment.json:KVYO.options_score=+2"
+   ],
+   "why": "Weakening: RS dropped from 50 to 40 (lagging), but +14.8% and +2 options; the diamond stop is 34.7% below price."
+  },
+  {
+   "subject": "MAR",
+   "direction": "intact",
+   "horizon_days": 10,
+   "confidence": "low",
+   "evidence": [
+    "latest.json:positions.MAR.unrealized_pnl_pct=-1.25",
+    "latest.json:positions.MAR.stop_loss=396.26",
+    "screener.json:rs_ranks.MAR=88",
+    "options_sentiment.json:MAR.options_score=+1"
+   ],
+   "why": "Weakening on a small loss (-1.25%) with the stop 5.6% away; RS 88 and +1 options keep the thesis intact (not rechecked live, budget)."
+  }
+ ],
+ "notes": [
+  "BAD NEWS FIRST: last-20-trades profit factor 0.14 (eval_latest.json, 2026-11-27 22:03): 20 trades, win rate 15%, expectancy -7.32%/trade, -$3,995.68; last 30 days PF 0.19 over 26 trades (-$4,688.58); all-time PF 0.59 over 98 trades (-$5,591.91). Today's KDP loss (-$279.13) is not counted yet.",
+  "Drawdown: 9.41% below peak ($105,622.91 post-market vs $116,590.55 on 2026-10-06; 9.50% on the 21:30 sync at $105,518.24; risk_assessment CAUTION), about 5.6 points from the 15% red line. Screener regime bear, rs_threshold 90.",
+  "Today: post-market $105,622.91 vs $105,652.10 on 11-27 (-$29.19, flat). 17 positions (12 winners / 5 losers), unrealized +$2,905.17, cash $46,205.23, risk LOW (26.2). Main bot: 0 signals, 0 orders, 0 skips; daily_opening_buys ranked a bear-regime list (ECO, XMTR, SEZL top) with no buy records. Trailing-stop moves for CRL (308.76) and GILD (166.63) skipped because the existing stops were already there.",
+  "Exit: KDP closed by BROKER_STOP at 33.95 vs stop 33.95 (0% slip, clean), -7.39% / -$279.13 after 21 days. It was weakening in the last two records (stop 3.6-4.0% away).",
+  "EXECUTION, TTAN trim unconfirmed: the diamond sleeve cancelled TTAN's stop at 15:31 UTC, sent a market sell of 11 shares (rule sleeve_earnings_trim, report 12-03, status pending_new), then placed a 23-share stop at 61.94. latest.json (21:30 sync), postmarket.json and trades.json still show 23 shares with no partial exit, so the trim does not appear to have filled, and the stop was sized for the full position. Worth checking at the broker before 12-03 earnings.",
+  "EXECUTION, CTLP: 281 shares (~$3,147, +5.3%) still have no stop. The intraday exit monitor tried a 10.69 stop 13 times today (14:45-20:45 UTC), each rejected 'asset CTLP is not active'. Open since 2026-11-06; needs manual handling at the broker.",
+  "EXECUTION, stop fills: today's only fill (KDP) was clean. Last 10 (eval live.stop_fills, 11-27): mean slip -2.83%, median -0.22%, 1 gapped past 2%, worst VCYT -24.6%.",
+  "EXECUTION, tracking gap past threshold: eval_latest (11-27) live -4.97% vs backtest -1.00% over 30 days, gap -3.97 pts (was -4.63). Rollback watch on sma200_exit: 12 trading days, not watching, not triggered.",
+  "Thesis health across 17 holdings: 9 intact (CRL, DG, ETON, GILD, HLT, MO, REAL, SLAB, VCEL), 4 weakening (KO, SJM, KVYO, MAR), 3 broken (TTAN, WK, FDS; all have broker stops, 14.6%, 27.9% and 6.4% away), 1 not assessable (CTLP). Changes vs 11-27: KDP exited; SJM broken -> weakening; WK weakening -> broken; FDS intact -> broken; KVYO intact -> weakening (RS 50 -> 40). WK and FDS rest on thin option chains, so treat them as low confidence. Also watch GILD (stop 4.8% away, above cost) and DG earnings on 12-03.",
+  "Patterns (98 closed trades in trade_attribution.json, 15:45 UTC; KDP not yet included): nothing changed this week. (1) Quick failures: 27 trades closed within 3 days, 0% won, -$4,556. (2) Trend-break exits: 69 trades, 16% won, -$5,244. (3) Gapped stops: 8 trades, 0% won, avg -14.3%, -$3,474. (4) Entries 15%+ above the 50-day won 35% (avg +3.5%) vs 16% (avg -3.6%). (5) Live won 21% of 98 vs 24% (r11_live) and 57% (r11_newlive) backtests. Recommendation stands (20+ trades behind each): losses concentrate in quick-fail entries, trend-break exits and gapped stops. Diamond sleeve: 4 closed, 25% won, avg -17.66% (under 10, not a pattern).",
+  "Alpha Vantage: 5 REALTIME_PUT_CALL_RATIO calls (budget 5), one at a time, no errors. Full chain at the close (previous read): TTAN 0.42 (0.08 on 11-27; Jan 4.42), SJM 0.61 (2.48; Jan 1.3), KO 0.15 (first read), FDS 25.94 (first read; Dec 166.5, likely thin volume), WK 39.67 (0.02 on 11-27; Jan 59.5, Dec 0.0, thin). KVYO and MAR not checked (budget). No morning -> close comparison possible: today's research_analyst record holds no live put/call ratios.",
+  "Stale or missing data: eval_latest.json is from 2026-11-27 (today's eval not yet run); experiments.json last evaluated 2026-11-28. ops_status.json from 15:45 UTC (amber, no red; 9 failure issues open more than 2 days: #12, #15, #34, #43, #50, #51, #53, #54, #62). screener rs_ranks have no entry for CTLP, ETON, REAL, VCEL; universe_size 1370 vs ~518 expected. The diamond sleeve and exit monitor read options_sentiment from 11-27 at decision time; today's file is from 21:17 UTC."
+ ]
+}

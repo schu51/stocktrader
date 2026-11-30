@@ -1,0 +1,187 @@
+{
+ "agent": "research_analyst",
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T14:23:26+00:00",
+ "status": "amber",
+ "headline": "Bear regime (SPY 728 below its 200MA, RS bar 90) and four holdings sit within 5% of their stops (KO 3.0%, KDP 3.6%, SJM 3.9%, MAR 4.6%), while no top screener candidate carries an A/B thesis.",
+ "calls": [
+  {
+   "subject": "KO",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "latest.json:positions[KO].stop_loss",
+    "osint_latest.json:companies[KO].detail.insiders_30d",
+    "options_sentiment.json:reads[KO]"
+   ],
+   "why": "Price 97.10 is 3.0% above the 94.22 stop; the news surge is routine (dividend/13F-style headlines), $16.5M discretionary insider selling offsets +2 options with unusual calls."
+  },
+  {
+   "subject": "KDP",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "latest.json:positions[KDP].stop_loss",
+    "screener.json:rs_ranks.KDP"
+   ],
+   "why": "Price 35.22 is 3.6% above the 33.95 stop and the position is -3.9%; no OSINT events, options +1."
+  },
+  {
+   "subject": "SJM",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "latest.json:positions[SJM].stop_loss",
+    "screener.json:rs_ranks.SJM"
+   ],
+   "why": "Price 126.75 is 3.9% above the 121.83 stop, position -3.2%, RS 63; no new OSINT."
+  },
+  {
+   "subject": "MAR",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "latest.json:positions[MAR].stop_loss"
+   ],
+   "why": "Price 415.53 is 4.6% above the 396.26 stop and the position is -2.2%; RS 88 and options +1 keep it neutral."
+  },
+  {
+   "subject": "TTAN",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:rs_ranks.TTAN",
+    "latest.json:positions[TTAN]"
+   ],
+   "why": "RS rank 15 and the position is -6.8%, so relative strength has failed despite +2 options (stale, 11-27)."
+  },
+  {
+   "subject": "WK",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:rs_ranks.WK"
+   ],
+   "why": "RS rank 17 is well below 50 for a momentum hold; stop is 29% away, so no urgency."
+  },
+  {
+   "subject": "KVYO",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:rs_ranks.KVYO"
+   ],
+   "why": "RS rank 40, below 50; up 12.8% with the stop 33% away."
+  },
+  {
+   "subject": "DG",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "medium",
+   "evidence": [
+    "screener.json:catalyst_watch[DG]",
+    "latest.json:positions[DG]"
+   ],
+   "why": "Holding with earnings expected 2026-12-03 (estimate), matching the earnings_leader pattern; an earnings gap either way is the main risk this week."
+  },
+  {
+   "subject": "SLAB",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "osint_latest.json:companies[SLAB].events"
+   ],
+   "why": "The +1 news surge is mostly loose name matches (option-chain pages, unrelated 'slab' stories), so it is discounted."
+  },
+  {
+   "subject": "REAL",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "osint_latest.json:companies[REAL]"
+   ],
+   "why": "News surge with flat tone (+0.11) alongside $8.0M discretionary insider selling in 30 days; no clear lean."
+  },
+  {
+   "subject": "SEZL",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "osint_latest.json:companies[SEZL].events",
+    "screener.json:candidates[SEZL]"
+   ],
+   "why": "Top candidate (RS 98, thesis D) with short volume at 72% vs a 57% 20-day average (z +2.1). Setup: highly extended 40% \u2014 late entry risk \u00b7 room to run in BB."
+  },
+  {
+   "subject": "DHT",
+   "direction": "bullish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "options_sentiment.json:reads[DHT]",
+    "screener.json:candidates[DHT]"
+   ],
+   "why": "RS 96, thesis C, options +3 with 90% of calls opening (11-27 read, still unproven as a signal). Setup: modest extension (14% from base)."
+  },
+  {
+   "subject": "ECO",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:candidates[ECO]"
+   ],
+   "why": "Top-ranked candidate (RS 99) but thesis grade C fails the A/B bar in a bear regime; no OSINT or options signal. Setup: modest extension (14% from base) \u00b7 room to run in BB."
+  },
+  {
+   "subject": "XMTR",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:candidates[XMTR]"
+   ],
+   "why": "RS 98, thesis C; no OSINT or options signal. Setup: extended 25% from base \u00b7 room to run in BB."
+  },
+  {
+   "subject": "RXO",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:candidates[RXO]"
+   ],
+   "why": "RS 98 but thesis D; no OSINT or options signal. Setup: highly extended 49% \u2014 late entry risk \u00b7 BB overextended (%B=1.06)."
+  },
+  {
+   "subject": "BRZE",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "medium",
+   "evidence": [
+    "osint_latest.json:companies[BRZE].events"
+   ],
+   "why": "DEFM14A merger proxy filed, which points to a pending acquisition that usually caps upside for a momentum entry."
+  }
+ ],
+ "notes": [
+  "CALL: DEFENSIVE \u2014 screener regime is bear with SPY below its 200MA, the top candidates are all thesis C/D, and four holdings are within 5% of their stops; premarket.json's 'NORMAL RUN' conflicts with the screener regime.",
+  "Freshness: osint_latest, premarket, screener and latest are from today. options_sentiment and big_movers are from 2026-11-27, theses from 2026-11-28, ops_status from 2026-11-27 (amber: 9 failure issues open >2 days; no red).",
+  "Screener health: universe_size 1370 (expected ~518; check whether the universe was widened on purpose), price_source alpaca, data_coverage 99.7%, 148 RS-qualifying, 50 final.",
+  "CTLP is inactive on Alpaca (delisted or acquired), has no stop and cannot be traded \u2014 needs manual reconciliation.",
+  "ETON, REAL and VCEL have no rs_rank in the screener, so their relative strength cannot be checked.",
+  "Premarket gap alerts (SHOP -3.6%, MSTR -3.6%, TSLA +3.2%) hit no holdings. Premarket top candidates ZS and V are the only thesis-B names seen (ZS options +2).",
+  "Catalyst watch (watch-only, earnings estimates): CRDO and DELL 12-01, AGX and FCEL 12-02, AMBA, CIEN, LULU, PL 12-03 (earnings_far_from_high); AEO, BOX, OKTA 12-01, DLTR and NTSK 12-02, DG (held) and DOCU 12-03 (earnings_leader). Options: AGX -2 and CRDO -2 bearish, DELL +2 with unusual calls.",
+  "OSINT candidates: ANF crowd sour on only 8 posts vs +3 options with unusual calls (unclear); CAKE news surge with flat tone. Options are context, not proof."
+ ]
+}

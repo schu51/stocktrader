@@ -1,0 +1,28 @@
+{
+  "agent": "thesis_strategy",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T22:38:49+00:00",
+  "status": "green",
+  "headline": "cap98_tight now passes every backtest gate (PF 1.70 vs 1.36, DD -14.4% vs -18.4%) and fails only the held-out forward window, which still has 0 trades for every rule set.",
+  "calls": [
+    {
+      "subject": "challenger:cap98_tight",
+      "direction": "bullish",
+      "horizon_days": 20,
+      "confidence": "low",
+      "evidence": [
+        "eval_latest.json:tournament.challengers.cap98_tight.gates",
+        "eval_latest.json:tournament.challengers.cap98_tight.forward"
+      ],
+      "why": "best backtest on PF, drawdown and return with 5 of 6 folds and PF 1.42 ex-best-5, but it can only start a streak once the forward window gets 15+ trades, which needs SPY back above its filter."
+    }
+  ],
+  "notes": [
+    "No change to challengers.json: no 10-eval PF-gate failure (be3 and earn_exit15 missed by 0.31 for the first time tonight), no errors, list full at 11, no untested weakness with 10+ trades (stop_gapped 8, sleeve 4).",
+    "Live: KDP -7.4% stop (old rules); still 1 closed trade under sma200_exit. Account behind SPY over 30d (-4.1% vs -3.0%), ahead since 2026-11-12 (-1.4% vs -3.5%) but the lead shrank from 4.6pt (11-24) to 2.1pt; rollback_watch not triggered at 13 trading days.",
+    "Tracking gap -3.6pt; same-window and matched-trade comparisons still point to period/rules, not execution.",
+    "Champion first-half PF fell to 1.17 as the 3-year window rolled to 2023-11-30; that is what let cap98_tight clear the first-half gate.",
+    "Crossovers: death_cross_exit is no longer a copy of the champion (PF 1.20, DD -18.3%); sma50_exit PF 1.29, win 56%; golden20 PF 1.54 on 72 trades, concentrated. Share closed within 3 days per challenger is still not reported by daily_eval.py.",
+    "Theses: 5 active, all validated 2026-11-28; 7 displaced that day; macro_brief clean. Open PRs #64, #65 are lab work, no proposal or rollback PR needed."
+  ]
+}

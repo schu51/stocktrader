@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-01T15:45:48",
+  "generated_at": "2026-12-01T22:30:50",
   "findings": [
-    "Over the same window (2026-06-04 to 2026-11-03), the backtest of the rules live Jun-Nov (r11_live) won 24% of 126 trades; live won 21% of 99.",
-    "Over the same window (2026-06-04 to 2026-09-22), the backtest of the rules live since Nov 10 (r11_newlive) won 57% of 74 trades; live won 21% of 99.",
+    "Over the same window (2026-06-04 to 2026-11-03), the backtest of the rules live Jun-Nov (r11_live) won 24% of 126 trades; live won 22% of 100.",
+    "Over the same window (2026-06-04 to 2026-09-22), the backtest of the rules live since Nov 10 (r11_newlive) won 57% of 74 trades; live won 22% of 100.",
     "Most exits were trend break: 69 trades, 16% won, -5,244 USD.",
     "27 trades were closed within 3 days (0% won, -4,556 USD).",
-    "Bought 15%+ above the 50-day average: 35% won (avg +3.5%) vs 16% (avg -3.7%) otherwise.",
+    "Bought 15%+ above the 50-day average: 35% won (avg +3.5%) vs 18% (avg -3.6%) otherwise.",
     "On the 18 trades the backtest also took, live averaged -1.0% vs the backtest's -2.1%."
   ],
   "summary": {
     "all": {
-      "trades": 99,
-      "win_rate": 0.212,
-      "avg_pnl_pct": -1.79,
-      "total_pnl_usd": -5871.04
+      "trades": 100,
+      "win_rate": 0.22,
+      "avg_pnl_pct": -1.76,
+      "total_pnl_usd": -5854.69
     },
     "by_tag": {
       "exit": {
@@ -42,10 +42,10 @@
           "total_pnl_usd": 167.31
         },
         "stop": {
-          "trades": 12,
-          "win_rate": 0.333,
-          "avg_pnl_pct": -7.15,
-          "total_pnl_usd": -2289.45
+          "trades": 13,
+          "win_rate": 0.385,
+          "avg_pnl_pct": -6.56,
+          "total_pnl_usd": -2273.1
         },
         "stop_gapped": {
           "trades": 8,
@@ -62,10 +62,10 @@
       },
       "quick_fail": {
         "False": {
-          "trades": 72,
-          "win_rate": 0.292,
-          "avg_pnl_pct": -0.45,
-          "total_pnl_usd": -1314.89
+          "trades": 73,
+          "win_rate": 0.301,
+          "avg_pnl_pct": -0.44,
+          "total_pnl_usd": -1298.54
         },
         "True": {
           "trades": 27,
@@ -76,10 +76,10 @@
       },
       "earnings": {
         "False": {
-          "trades": 78,
-          "win_rate": 0.167,
-          "avg_pnl_pct": -2.23,
-          "total_pnl_usd": -5734.17
+          "trades": 79,
+          "win_rate": 0.177,
+          "avg_pnl_pct": -2.2,
+          "total_pnl_usd": -5717.82
         },
         "True": {
           "trades": 21,
@@ -90,10 +90,10 @@
       },
       "extended": {
         "False": {
-          "trades": 50,
-          "win_rate": 0.16,
-          "avg_pnl_pct": -3.67,
-          "total_pnl_usd": -5502.03
+          "trades": 51,
+          "win_rate": 0.176,
+          "avg_pnl_pct": -3.58,
+          "total_pnl_usd": -5485.68
         },
         "None": {
           "trades": 29,
@@ -110,10 +110,10 @@
       },
       "regime": {
         "bull": {
-          "trades": 78,
-          "win_rate": 0.192,
-          "avg_pnl_pct": -0.65,
-          "total_pnl_usd": -2287.27
+          "trades": 79,
+          "win_rate": 0.203,
+          "avg_pnl_pct": -0.64,
+          "total_pnl_usd": -2270.92
         },
         "neutral": {
           "trades": 21,
@@ -130,18 +130,18 @@
           "total_pnl_usd": -422.2
         },
         "unmatched": {
-          "trades": 81,
-          "win_rate": 0.198,
-          "avg_pnl_pct": -1.95,
-          "total_pnl_usd": -5448.84
+          "trades": 82,
+          "win_rate": 0.207,
+          "avg_pnl_pct": -1.92,
+          "total_pnl_usd": -5432.49
         }
       },
       "sleeve": {
         "False": {
-          "trades": 95,
-          "win_rate": 0.211,
-          "avg_pnl_pct": -1.12,
-          "total_pnl_usd": -4130.46
+          "trades": 96,
+          "win_rate": 0.219,
+          "avg_pnl_pct": -1.1,
+          "total_pnl_usd": -4114.11
         },
         "True": {
           "trades": 4,
@@ -304,7 +304,7 @@
         }
       }
     ],
-    "total_pnl_usd": -5871.04
+    "total_pnl_usd": -5854.69
   },
   "trades": [
     {
@@ -2458,6 +2458,29 @@
         "rs_rank_at_screen": 96
       },
       "backtest_pnl_pct": -8.818
+    },
+    {
+      "symbol": "KO",
+      "entry_date": "2026-11-06",
+      "exit_date": "2026-12-01",
+      "pnl_pct": 0.46,
+      "pnl_usd": 16.35,
+      "hold_days": 25,
+      "tags": {
+        "exit": "stop",
+        "quick_fail": false,
+        "earnings": false,
+        "extended": false,
+        "regime": "bull",
+        "backtest": "unmatched",
+        "sleeve": false
+      },
+      "context": {
+        "regime": "bull",
+        "extension": 0.0697,
+        "rs_rank_at_screen": 83
+      },
+      "backtest_pnl_pct": null
     },
     {
       "symbol": "EBAY",

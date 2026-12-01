@@ -1,0 +1,158 @@
+{
+ "agent": "research_analyst",
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T14:24:04+00:00",
+ "status": "amber",
+ "headline": "KO is now 1.1% above its stop (95.25 vs 94.22) and DG reports earnings ~Dec 3, while the regime has improved to neutral (SPY above 200MA, below 50MA) but drawdown is 9.4% and only one top candidate (TRGP) carries a B thesis.",
+ "calls": [
+  {
+   "subject": "KO",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "medium",
+   "evidence": [
+    "latest.json:positions[KO].stop_loss",
+    "latest.json:positions[KO].current_price"
+   ],
+   "why": "Price 95.25 is only 1.1% above the 94.22 stop (was 3.0% yesterday); a small down open likely triggers the exit."
+  },
+  {
+   "subject": "DG",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:catalyst_watch[DG].earnings_expected",
+    "osint_latest.json:companies[DG].score"
+   ],
+   "why": "Holding reports earnings ~Dec 3 (estimate) and OSINT is -1 on a short-volume spike (64% vs 45% avg); binary event risk inside the 5-day window, stop 11.6% away."
+  },
+  {
+   "subject": "GILD",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "osint_latest.json:companies[GILD].score",
+    "latest.json:positions[GILD].stop_loss"
+   ],
+   "why": "OSINT -1 on a sharp short-volume spike (z +3.0) while price sits 4.4% above the 166.63 stop; $29.8M insider sales are non-discretionary so weigh lightly."
+  },
+  {
+   "subject": "TTAN",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "medium",
+   "evidence": [
+    "screener.json:rs_ranks.TTAN",
+    "osint_latest.json:companies[TTAN].score",
+    "latest.json:positions[TTAN].unrealized_pnl_pct"
+   ],
+   "why": "RS rank 11, down 12.1%, and a negative-tone news surge (13 headlines vs 0.8/day, tone -0.15); weakest holding, stop 14.7% away."
+  },
+  {
+   "subject": "MO",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "osint_latest.json:companies[MO].score",
+    "latest.json:positions[MO].stop_loss"
+   ],
+   "why": "OSINT -1 on a short-volume spike (62% vs 48%) with price 5.4% above the stop; borderline stop proximity."
+  },
+  {
+   "subject": "MAR",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "osint_latest.json:companies[MAR].detail.insiders_30d"
+   ],
+   "why": "$38.7M discretionary insider selling (6 sellers) in 30 days, price 5.9% above stop; a soft negative, not a trigger."
+  },
+  {
+   "subject": "WK",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:rs_ranks.WK"
+   ],
+   "why": "RS rank 16, well below 50, though up 4.0% with the stop 27.9% away."
+  },
+  {
+   "subject": "KVYO",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:rs_ranks.KVYO"
+   ],
+   "why": "RS rank 44, below 50; up 14.5% with the stop 34.5% away."
+  },
+  {
+   "subject": "CTLP",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "medium",
+   "evidence": [
+    "latest.json:positions[CTLP].untradable",
+    "latest.json:positions[CTLP].stop_loss"
+   ],
+   "why": "Asset inactive on Alpaca (delisted/acquired) with no stop; 3,147 USD sits outside the bot's control and needs manual reconciliation."
+  },
+  {
+   "subject": "ECO",
+   "direction": "bullish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:candidates[ECO]",
+    "osint_latest.json:companies[ECO].score"
+   ],
+   "why": "Top screener name (RS 98, effective 93.2) with a positive news surge (10 headlines, tone +0.30), but thesis grade C so not eligible under a SELECTIVE call."
+  },
+  {
+   "subject": "TRGP",
+   "direction": "bullish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:candidates[TRGP]"
+   ],
+   "why": "Only B-grade thesis (65) in the top seven: RS 85, fresh setup 10% from base, energy sector leader; the cleanest SELECTIVE entry."
+  },
+  {
+   "subject": "XMTR",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:candidates[XMTR]"
+   ],
+   "why": "RS 97 but thesis D and 29% extended from base; chase risk."
+  },
+  {
+   "subject": "SEZL",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:candidates[SEZL]"
+   ],
+   "why": "RS 97 but thesis D and highly extended 38%; late entry risk."
+  }
+ ],
+ "notes": [
+  "CALL: SELECTIVE — regime is neutral (SPY 732.92 above 731.26 200MA but below 756.63 50MA, RS bar 80) and drawdown is 9.4% (CAUTION), so take only A/B thesis entries (TRGP B in the screener; premarket also lists V B and AAPL A).",
+  "Stale inputs: options_sentiment.json and big_movers.json are from 2026-11-30 close, ops_status.json from 2026-11-30 22:30Z, theses.json from 2026-11-28. osint, premarket, screener and latest are from today.",
+  "Screener health: universe_size 1370 (expected ~518 — the universe has grown or the config changed; worth a check), price_source alpaca, data_coverage 99.7%, 285 RS-qualifying, 50 final candidates.",
+  "Premarket says 'NORMAL RUN' but gap alerts are all non-held cyber/tech names gapping down ~3.3% (OKTA, NET, PANW, ZS) plus AMZN and ISRG crossing below the 50MA; no holding has a gap alert.",
+  "Holdings near stops: KO 1.1%, GILD 4.4% inside 5%; MO 5.4%, FDS 5.7%, MAR 5.9% just outside. Holdings with RS<50: TTAN 11, WK 16, KVYO 44. ETON, REAL, VCEL, CTLP have no RS rank in today's screener.",
+  "Catalyst watch (watch-only, earnings_far_from_high pattern, hit rate 2.9%, estimated dates): CRDO, AEO, BOX, OKTA today; AGX, FCEL, NTSK, PVH Dec 2; CIEN, LULU, PL, DG (held), DOCU, S, SAIC Dec 3.",
+  "OSINT: KYMR shows a $625M Baker Bros purchase against a $132M discretionary sale (net buy) — notable but KYMR is 65% extended. FTDR -1 (non-discretionary insider sale), KNTK +1 despite $7.0M discretionary sale.",
+  "Options (measured-only, 2026-11-30): no holding or top candidate with score <= -2 or bullish unusual calls.",
+  "Ops amber: 9 failure issues open more than 2 days (#12–#62); no red checks, so no notification sent."
+ ]
+}

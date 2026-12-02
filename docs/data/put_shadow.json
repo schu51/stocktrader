@@ -1,12 +1,123 @@
 {
-  "generated_at": "2026-12-01T20:30:57.403911+00:00",
+  "generated_at": "2026-12-02T20:30:58.947547+00:00",
   "started": "2026-11-11",
   "headline_strike": "0.90",
   "notes": [
-    "16 holdings checked, 0 with a report before the next close"
+    "DG: opened ahead of its 2026-12-03 report",
+    "TTAN: opened ahead of its 2026-12-03 report",
+    "16 holdings checked, 2 with a report before the next close"
   ],
   "summary": {},
-  "open": [],
+  "open": [
+    {
+      "symbol": "DG",
+      "group": "book",
+      "shares": 40.0,
+      "report": "2026-12-03",
+      "opened": "2026-12-02",
+      "settle_on": "2026-12-04",
+      "s0": 130.99,
+      "feed": "indicative",
+      "contracts": 1,
+      "coverage": 2.5,
+      "puts": {
+        "1.00": {
+          "occ": "DG261204P00131000",
+          "strike": 131.0,
+          "expiry": "2026-12-04",
+          "bid": 3.87,
+          "ask": 5.43,
+          "iv": 1.2037,
+          "premium_pct": 0.04145,
+          "half_spread_pct_of_premium": 0.1677
+        },
+        "0.95": {
+          "occ": "DG261204P00124000",
+          "strike": 124.0,
+          "expiry": "2026-12-04",
+          "bid": 0.47,
+          "ask": 2.36,
+          "iv": 1.0562,
+          "premium_pct": 0.01802,
+          "half_spread_pct_of_premium": 0.6678
+        },
+        "0.90": {
+          "occ": "DG261204P00118000",
+          "strike": 118.0,
+          "expiry": "2026-12-04",
+          "bid": 0.26,
+          "ask": 0.72,
+          "iv": 1.1086,
+          "premium_pct": 0.0055,
+          "half_spread_pct_of_premium": 0.4694
+        },
+        "0.85": {
+          "occ": "DG261204P00111000",
+          "strike": 111.0,
+          "expiry": "2026-12-04",
+          "bid": 0.12,
+          "ask": 0.16,
+          "iv": null,
+          "premium_pct": 0.00122,
+          "half_spread_pct_of_premium": 0.1429
+        }
+      }
+    },
+    {
+      "symbol": "TTAN",
+      "group": "sleeve",
+      "shares": 23.0,
+      "report": "2026-12-03",
+      "opened": "2026-12-02",
+      "settle_on": "2026-12-04",
+      "s0": 79.04,
+      "feed": "indicative",
+      "contracts": 1,
+      "coverage": 4.348,
+      "puts": {
+        "1.00": {
+          "occ": "TTAN261218P00080000",
+          "strike": 80.0,
+          "expiry": "2026-12-18",
+          "bid": 5.42,
+          "ask": 7.82,
+          "iv": 0.931,
+          "premium_pct": 0.09894,
+          "half_spread_pct_of_premium": 0.1813
+        },
+        "0.95": {
+          "occ": "TTAN261218P00075000",
+          "strike": 75.0,
+          "expiry": "2026-12-18",
+          "bid": 3.47,
+          "ask": 4.22,
+          "iv": 0.8827,
+          "premium_pct": 0.05339,
+          "half_spread_pct_of_premium": 0.0975
+        },
+        "0.90": {
+          "occ": "TTAN261218P00070000",
+          "strike": 70.0,
+          "expiry": "2026-12-18",
+          "bid": 2.02,
+          "ask": 2.45,
+          "iv": 0.9125,
+          "premium_pct": 0.031,
+          "half_spread_pct_of_premium": 0.0962
+        },
+        "0.85": {
+          "occ": "TTAN261218P00065000",
+          "strike": 65.0,
+          "expiry": "2026-12-18",
+          "bid": 1.08,
+          "ask": 1.37,
+          "iv": 0.954,
+          "premium_pct": 0.01733,
+          "half_spread_pct_of_premium": 0.1184
+        }
+      }
+    }
+  ],
   "settled": [],
   "about": "shadow test, no orders: puts a holding would buy before a report (ask), sold back after it (bid). Contracts are whole (100 shares), so coverage is rarely exact. See put_shadow.py."
 }

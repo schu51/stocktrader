@@ -1,121 +1,137 @@
 {
-  "generated_at": "2026-12-01T06:00:54.421307-08:00",
+  "generated_at": "2026-12-02T06:00:54.986587-08:00",
   "recommendation": "NORMAL RUN \u2014 healthy trend environment, good signal candidates expected.",
   "trend_buckets": {
-    "strong": 17,
-    "mixed": 9,
-    "weak": 48
+    "strong": 18,
+    "mixed": 11,
+    "weak": 46
   },
   "gap_basis": "premarket",
-  "premarket_as_of": "2026-12-01T09:00:58-05:00",
-  "premarket_quotes": 72,
+  "premarket_as_of": "2026-12-02T09:00:59-05:00",
+  "premarket_quotes": 70,
   "no_premarket_quote": [
-    "TEAM",
-    "PODD"
+    "APPF",
+    "NCNO",
+    "DUOL",
+    "PODD",
+    "HWM"
   ],
   "gap_alerts": [
     {
+      "ticker": "MDB",
+      "prev_close": 336.0,
+      "current": 301.0,
+      "pct_chg": -10.42,
+      "ma50": 350.58,
+      "reasons": [
+        "gap down -10.4%",
+        "volume spike 2.2x avg (prior session)"
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "prev_close": 153.67,
+      "current": 144.4,
+      "pct_chg": -6.03,
+      "ma50": 208.93,
+      "reasons": [
+        "gap down -6.0%"
+      ]
+    },
+    {
       "ticker": "OKTA",
-      "prev_close": 216.2,
-      "current": 208.91,
-      "pct_chg": -3.37,
-      "ma50": 201.91,
+      "prev_close": 206.28,
+      "current": 199.0,
+      "pct_chg": -3.53,
+      "ma50": 202.21,
       "reasons": [
-        "gap down -3.4%"
+        "gap down -3.5%",
+        "crossed BELOW 50MA (202.21)"
       ]
     },
     {
-      "ticker": "NET",
-      "prev_close": 331.75,
-      "current": 320.58,
-      "pct_chg": -3.37,
-      "ma50": 316.3,
-      "reasons": [
-        "gap down -3.4%"
-      ]
-    },
-    {
-      "ticker": "PANW",
-      "prev_close": 403.96,
-      "current": 390.6,
-      "pct_chg": -3.31,
-      "ma50": 366.82,
-      "reasons": [
-        "gap down -3.3%"
-      ]
-    },
-    {
-      "ticker": "ZS",
-      "prev_close": 260.46,
-      "current": 252.15,
-      "pct_chg": -3.19,
-      "ma50": 216.82,
+      "ticker": "ARM",
+      "prev_close": 179.48,
+      "current": 173.66,
+      "pct_chg": -3.24,
+      "ma50": 228.3,
       "reasons": [
         "gap down -3.2%"
       ]
     },
     {
-      "ticker": "AMZN",
-      "prev_close": 258.74,
-      "current": 254.85,
-      "pct_chg": -1.5,
-      "ma50": 255.27,
+      "ticker": "APLD",
+      "prev_close": 15.29,
+      "current": 14.83,
+      "pct_chg": -3.01,
+      "ma50": 19.29,
       "reasons": [
-        "crossed BELOW 50MA (255.27)"
+        "gap down -3.0%"
       ]
     },
     {
-      "ticker": "ISRG",
-      "prev_close": 428.83,
-      "current": 427.89,
-      "pct_chg": -0.22,
-      "ma50": 427.96,
+      "ticker": "SNOW",
+      "prev_close": 299.72,
+      "current": 295.56,
+      "pct_chg": -1.39,
+      "ma50": 312.33,
       "reasons": [
-        "crossed BELOW 50MA (427.96)"
+        "volume spike 2.1x avg (prior session)"
       ]
     },
     {
-      "ticker": "MSTR",
-      "prev_close": 79.55,
-      "current": 85.16,
-      "pct_chg": 7.05,
-      "ma50": 133.39,
+      "ticker": "PINS",
+      "prev_close": 21.29,
+      "current": 22.01,
+      "pct_chg": 3.38,
+      "ma50": 19.95,
       "reasons": [
-        "volume spike 2.4x avg (prior session)"
+        "gap UP 3.4% above 50MA \u2014 momentum alert"
+      ]
+    },
+    {
+      "ticker": "NCNO",
+      "prev_close": 20.19,
+      "current": null,
+      "pct_chg": null,
+      "ma50": 21.1,
+      "reasons": [
+        "volume spike 2.6x avg (prior session)"
       ]
     }
   ],
   "avoids": [
+    "MDB",
+    "MRVL",
     "OKTA",
-    "NET",
-    "PANW",
-    "ZS",
-    "AMZN",
-    "ISRG"
+    "ARM",
+    "APLD"
   ],
-  "gap_up_priority": [],
+  "gap_up_priority": [
+    "PINS"
+  ],
   "top_candidates": [
     {
-      "ticker": "V",
-      "price": 428.75,
-      "ma50": 399.09,
-      "ret_5d": 6.7,
-      "ret_20d": 3.9,
-      "score": 0.0614,
+      "ticker": "ZS",
+      "price": 257.89,
+      "ma50": 217.83,
+      "ret_5d": 12.5,
+      "ret_20d": 15.2,
+      "score": 0.1568,
+      "gap_up": false,
+      "thesis_grade": "B",
+      "thesis_score": 59.0
+    },
+    {
+      "ticker": "ANET",
+      "price": 195.71,
+      "ma50": 189.63,
+      "ret_5d": 9.8,
+      "ret_20d": 19.2,
+      "score": 0.0998,
       "gap_up": false,
       "thesis_grade": "B",
       "thesis_score": 57.0
-    },
-    {
-      "ticker": "AAPL",
-      "price": 354.0,
-      "ma50": 343.64,
-      "ret_5d": 3.3,
-      "ret_20d": 2.8,
-      "score": 0.0305,
-      "gap_up": false,
-      "thesis_grade": "A",
-      "thesis_score": 71.0
     }
   ]
 }

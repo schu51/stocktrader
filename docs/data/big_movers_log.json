@@ -4413,7 +4413,8 @@
    "why": "SELLAS gapped up about 220% after reporting positive Phase 3 REGAL results for its AML cancer vaccine galinpepimut-S, which cut the risk of death by about 41%.",
    "lesson": "Only a known pending Phase 3 readout was visible; the stock was down 25% in a month, 53% below its high and failed the momentum gate, so price data gave no signal.",
    "drift": {
-    "d5": -0.3052
+    "d5": -0.3052,
+    "d10": -0.1574
    }
   },
   {
@@ -5615,7 +5616,10 @@
     "Biggest movers of the November 23, 2026 session"
    ],
    "why": "AXTQ is a 2x short AXT Inc (AXTI) ETF; the optical-substrate maker fell about 16% as AI-hardware stocks gave back the prior day's Nvidia-led rebound.",
-   "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads."
+   "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+   "drift": {
+    "d5": -0.5022
+   }
   },
   {
    "symbol": "IREZ",
@@ -5649,7 +5653,10 @@
     "IREZ Dec 2026 7.000 put (IREZ261218P00007000) stock price, news, quote and history"
    ],
    "why": "IREZ is a 2x short IREN ETF; IREN and other AI neocloud/miner names fell as the prior day's Nvidia rebound faded.",
-   "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads."
+   "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+   "drift": {
+    "d5": -0.5176
+   }
   },
   {
    "symbol": "LITZ",
@@ -5681,7 +5688,10 @@
     "Gold Futures (DEC6) Price Trend Today | Quotes & News"
    ],
    "why": "LITZ is a 2x short Lumentum (LITE) ETF; LITE fell as AI optical suppliers sold off with the chip pullback (the gold-futures headline is unrelated).",
-   "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads."
+   "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+   "drift": {
+    "d5": -0.4663
+   }
   },
   {
    "symbol": "MUZ",
@@ -5715,7 +5725,10 @@
     "MUZ Jan 2027 9.000 put (MUZ270115P00009000) interactive stock chart"
    ],
    "why": "MUZ is a 2x short Micron (MU) ETF; memory stocks fell as the prior day's chip rebound reversed.",
-   "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads."
+   "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+   "drift": {
+    "d5": -0.4156
+   }
   },
   {
    "symbol": "SNDQ",
@@ -5749,7 +5762,10 @@
     "SNDQ Nov 2026 25.000 call (SNDQ261127C00025000) Stock Price, News, Quote & History"
    ],
    "why": "SNDQ is a 2x short SanDisk (SNDK) ETF; SNDK fell about 10% as memory and storage stocks reversed the prior day's rally.",
-   "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads."
+   "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+   "drift": {
+    "d5": -0.4615
+   }
   },
   {
    "symbol": "SOXS",
@@ -5782,7 +5798,10 @@
     "SOXS Dec 2026 57.500 put (SOXS261224P00057500) interactive stock chart"
    ],
    "why": "SOXS is a 3x bear semiconductor ETF; chip stocks fell as Nvidia's prior-day surge faded and traders piled into bearish chip bets. The rule's 'news' label just counted headlines about the ETF itself.",
-   "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads."
+   "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+   "drift": {
+    "d5": -0.4078
+   }
   },
   {
    "symbol": "AEHL",
@@ -5936,15 +5955,15 @@
      "tone": 0.167
     }
    },
-   "catalyst": "earnings",
+   "catalyst": "news",
    "catalyst_rule": "earnings",
    "evidence": [
     "Guidance Is the Big Risk for Kroger. Is the Stock a Buy, Sell or Hold Before Earnings?",
     "Guidance Is the Big Risk for Kroger. Is the Stock a Buy, Sell or Hold Before Earnings?",
     "Rubrik stock is rising before earnings as options market predict a big swing"
    ],
-   "why": null,
-   "lesson": null
+   "why": "Bloom Energy (BE) gapped and closed about 17% higher on a report that SpaceX plans a 4.3GW fuel-cell installation; BEG (Leverage Shares) is a 2x long BE ETF, so it roughly doubled that (the Kroger/Rubrik/Lundbeck headlines are false matches).",
+   "lesson": "Leveraged single-stock ETF: the move is just 2x BE's day. BE had the same setup yesterday (+18% on UBS) and was ~38% off a month earlier; no signal beforehand for a report-driven gap. Exclude leveraged ETFs from mover stats."
   },
   {
    "symbol": "BEX",
@@ -5968,13 +5987,13 @@
      "tone": 0.0
     }
    },
-   "catalyst": "regulatory",
+   "catalyst": "news",
    "catalyst_rule": "regulatory",
    "evidence": [
     "Drugmaker Lundbeck jumps on epilepsy trial data, plans U.S. approval filing in 2027"
    ],
-   "why": null,
-   "lesson": null
+   "why": "Bloom Energy (BE) gapped and closed about 17% higher on a report that SpaceX plans a 4.3GW fuel-cell installation; BEX (Tradr) is a 2x long BE ETF, so it roughly doubled that (the Kroger/Rubrik/Lundbeck headlines are false matches).",
+   "lesson": "Leveraged single-stock ETF: the move is just 2x BE's day. BE had the same setup yesterday (+18% on UBS) and was ~38% off a month earlier; no signal beforehand for a report-driven gap. Exclude leveraged ETFs from mover stats."
   },
   {
    "symbol": "BNAI",
@@ -5994,13 +6013,13 @@
     "vol_surge": 1.08,
     "theme_heat": null
    },
-   "catalyst": "contract",
+   "catalyst": "news",
    "catalyst_rule": "contract",
    "evidence": [
     "2026-12-01: 8-K material agreement (item 1.01)"
    ],
-   "why": null,
-   "lesson": null
+   "why": "Brand Engagement Network, a tiny AI-chat stock already up ~150% in a month, spiked about 54% intraday after an 8-K raising its stake in Accelevate to 20% (about $1.3M total) \u2014 a small deal amplified by retail momentum.",
+   "lesson": "Visible only as speculative momentum (rs_rank 99, +154% in a month) on a microcap far from its high; not something the momentum gate would take."
   },
   {
    "symbol": "FCEL",
@@ -6024,14 +6043,14 @@
      "tone": 0.148
     }
    },
-   "catalyst": "earnings",
+   "catalyst": "theme_move",
    "catalyst_rule": "earnings",
    "evidence": [
     "FuelCell Energy to Release Fourth Quarter and Fiscal Year 2026 Results Conference Call on December 17, 2026",
     "FuelCell Energy to Report Fourth Quarter and Fiscal Year 2026 Results on December 17"
    ],
-   "why": null,
-   "lesson": null
+   "why": "FuelCell Energy jumped about 24% in a fuel-cell sympathy rally after the SpaceX 4.3GW fuel-cell report lifted Bloom Energy; it was not earnings (results are scheduled for December 17, the headlines only announce the date).",
+   "lesson": "Nothing specific beforehand: rs_rank 89 but down 31% in a month, no momentum gate; it sat on the watch list via a wrong earnings estimate (Dec 2 vs actual Dec 17), so the 'hit' was luck."
   },
   {
    "symbol": "SLGL",
@@ -6061,6 +6080,72 @@
     "Sol-Gel (NASDAQ:SLGL) Jumps 16% on Phase 3 Gorlin Syndrome Results and a USD 15 Million Warrant Exercise: What Investors Should Know",
     "Why Sol-Gel (NASDAQ:SLGL) More Than Tripled on the Nasdaq Composite After a Phase 3 Trial Win",
     "How a Phase 3 Win Made Sol-Gel (NASDAQ:SLGL) One of the Biggest Movers on the Nasdaq Composite"
+   ],
+   "why": "Sol-Gel extended its run on its Phase 3 Gorlin-syndrome trial win and a $15M warrant exercise, rising about 37% with no new company news today.",
+   "lesson": "Visible as follow-through: at a 52-week high, +182% in a month, 64x normal volume the day before; a post-trial biotech momentum chase, not a momentum-gate setup."
+  },
+  {
+   "symbol": "JEM",
+   "date": "2026-12-02",
+   "ret": 1.2766,
+   "gap": 0.5167,
+   "in_universe": false,
+   "sector": "other",
+   "themes": [],
+   "pre": {
+    "rs_rank": 99,
+    "ret_1m": 3.756,
+    "ret_3m": 2.278,
+    "dist_52w_high": -0.896,
+    "trend_up": false,
+    "momentum_gate": false,
+    "vol_surge": 847.55,
+    "theme_heat": null,
+    "news_before": {
+     "n_7d": 10,
+     "tone": 0.1
+    }
+   },
+   "catalyst": "news",
+   "catalyst_rule": "news",
+   "evidence": [
+    "9 headlines the same day",
+    "HBI vs JEM stock comparison - side by side",
+    "This Hong Kong-Based Stock Has Surged Over 7X \u2014 What\u2019s Fueling the Gain?",
+    "707 Cayman stock surges 658.38% to $14.03; daily RSI at 86.56"
+   ],
+   "why": null,
+   "lesson": null
+  },
+  {
+   "symbol": "RETO",
+   "date": "2026-12-02",
+   "ret": 1.7694,
+   "gap": 0.0,
+   "in_universe": false,
+   "sector": "other",
+   "themes": [],
+   "pre": {
+    "rs_rank": 1,
+    "ret_1m": 1.512,
+    "ret_3m": -0.944,
+    "dist_52w_high": -0.997,
+    "trend_up": false,
+    "momentum_gate": false,
+    "vol_surge": 1.47,
+    "theme_heat": null,
+    "news_before": {
+     "n_7d": 11,
+     "tone": 0.0
+    }
+   },
+   "catalyst": "news",
+   "catalyst_rule": "news",
+   "evidence": [
+    "4 headlines the same day",
+    "Today's US Market Movers: Top Gainers and Losers",
+    "Unusual Volume Stocks for Dec. 2, 2026",
+    "US Session Top Gainers and Losers: BYAH and IMCC Lead"
    ],
    "why": null,
    "lesson": null
@@ -7298,6 +7383,101 @@
      "symbol": "SAIC",
      "pattern": "earnings_leader",
      "ret": 0.0038,
+     "hit": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "results": [
+    {
+     "symbol": "AGX",
+     "pattern": "earnings_far_from_high",
+     "ret": 0.0356,
+     "hit": false
+    },
+    {
+     "symbol": "AVAV",
+     "pattern": "earnings_far_from_high",
+     "ret": 0.0076,
+     "hit": false
+    },
+    {
+     "symbol": "CIEN",
+     "pattern": "earnings_far_from_high",
+     "ret": -0.0161,
+     "hit": false
+    },
+    {
+     "symbol": "FCEL",
+     "pattern": "earnings_far_from_high",
+     "ret": 0.0613,
+     "hit": false
+    },
+    {
+     "symbol": "LULU",
+     "pattern": "earnings_far_from_high",
+     "ret": 0.0002,
+     "hit": false
+    },
+    {
+     "symbol": "PL",
+     "pattern": "earnings_far_from_high",
+     "ret": -0.0017,
+     "hit": false
+    },
+    {
+     "symbol": "ASO",
+     "pattern": "earnings_leader",
+     "ret": -0.0117,
+     "hit": false
+    },
+    {
+     "symbol": "BRZE",
+     "pattern": "earnings_leader",
+     "ret": -0.0002,
+     "hit": false
+    },
+    {
+     "symbol": "CBRL",
+     "pattern": "earnings_leader",
+     "ret": -0.012,
+     "hit": false
+    },
+    {
+     "symbol": "DG",
+     "pattern": "earnings_leader",
+     "ret": -0.0083,
+     "hit": false
+    },
+    {
+     "symbol": "DOCU",
+     "pattern": "earnings_leader",
+     "ret": 0.042,
+     "hit": false
+    },
+    {
+     "symbol": "GME",
+     "pattern": "earnings_leader",
+     "ret": 0.0031,
+     "hit": false
+    },
+    {
+     "symbol": "NTSK",
+     "pattern": "earnings_leader",
+     "ret": 0.0228,
+     "hit": false
+    },
+    {
+     "symbol": "PVH",
+     "pattern": "earnings_leader",
+     "ret": -0.0298,
+     "hit": false
+    },
+    {
+     "symbol": "S",
+     "pattern": "earnings_leader",
+     "ret": -0.0131,
      "hit": false
     }
    ]
@@ -21620,7 +21800,8 @@
    "n_1d": 10,
    "pace": 3.0,
    "surge": 3.33,
-   "tone": -0.2
+   "tone": -0.2,
+   "next_ret": -0.0131
   },
   {
    "date": "2026-12-01",
@@ -21629,7 +21810,8 @@
    "n_1d": 6,
    "pace": 2.17,
    "surge": 2.77,
-   "tone": 0.5
+   "tone": 0.5,
+   "next_ret": -0.0139
   },
   {
    "date": "2026-12-01",
@@ -21638,7 +21820,8 @@
    "n_1d": 10,
    "pace": 0.5,
    "surge": 10.0,
-   "tone": 0.1
+   "tone": 0.1,
+   "next_ret": -0.0182
   },
   {
    "date": "2026-12-01",
@@ -21647,7 +21830,8 @@
    "n_1d": 9,
    "pace": 2.83,
    "surge": 3.18,
-   "tone": 0.444
+   "tone": 0.444,
+   "next_ret": 0.0613
   },
   {
    "date": "2026-12-01",
@@ -21656,7 +21840,8 @@
    "n_1d": 20,
    "pace": 6.33,
    "surge": 3.16,
-   "tone": 0.35
+   "tone": 0.35,
+   "next_ret": -0.0869
   },
   {
    "date": "2026-12-01",
@@ -21665,7 +21850,8 @@
    "n_1d": 2,
    "pace": 3.67,
    "surge": 0.55,
-   "tone": 0.5
+   "tone": 0.5,
+   "next_ret": 0.0356
   },
   {
    "date": "2026-12-01",
@@ -21674,7 +21860,8 @@
    "n_1d": 5,
    "pace": 15.83,
    "surge": 0.32,
-   "tone": -0.2
+   "tone": -0.2,
+   "next_ret": -0.0161
   },
   {
    "date": "2026-12-01",
@@ -21683,7 +21870,8 @@
    "n_1d": 12,
    "pace": 2.17,
    "surge": 5.54,
-   "tone": 0.056
+   "tone": 0.056,
+   "next_ret": -0.0017
   },
   {
    "date": "2026-12-01",
@@ -21692,7 +21880,8 @@
    "n_1d": 7,
    "pace": 1.5,
    "surge": 4.67,
-   "tone": -0.429
+   "tone": -0.429,
+   "next_ret": -0.0117
   },
   {
    "date": "2026-12-01",
@@ -21701,7 +21890,8 @@
    "n_1d": 3,
    "pace": 1.5,
    "surge": 2.0,
-   "tone": 0.333
+   "tone": 0.333,
+   "next_ret": -0.0002
   },
   {
    "date": "2026-12-01",
@@ -21710,7 +21900,8 @@
    "n_1d": 0,
    "pace": 1.33,
    "surge": 0.0,
-   "tone": null
+   "tone": null,
+   "next_ret": -0.012
   },
   {
    "date": "2026-12-01",
@@ -21719,7 +21910,8 @@
    "n_1d": 7,
    "pace": 15.5,
    "surge": 0.45,
-   "tone": 0.286
+   "tone": 0.286,
+   "next_ret": 0.042
   },
   {
    "date": "2026-12-01",
@@ -21728,7 +21920,8 @@
    "n_1d": 12,
    "pace": 14.67,
    "surge": 0.82,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0031
   },
   {
    "date": "2026-12-01",
@@ -21737,7 +21930,8 @@
    "n_1d": 1,
    "pace": 2.17,
    "surge": 0.46,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0228
   },
   {
    "date": "2026-12-01",
@@ -21746,7 +21940,8 @@
    "n_1d": 0,
    "pace": 1.0,
    "surge": 0.0,
-   "tone": null
+   "tone": null,
+   "next_ret": -0.0298
   },
   {
    "date": "2026-12-01",
@@ -21755,7 +21950,8 @@
    "n_1d": 8,
    "pace": 1.17,
    "surge": 6.86,
-   "tone": 0.125
+   "tone": 0.125,
+   "next_ret": -0.0131
   },
   {
    "date": "2026-12-01",
@@ -21764,7 +21960,8 @@
    "n_1d": 70,
    "pace": 5.0,
    "surge": 14.0,
-   "tone": 0.229
+   "tone": 0.229,
+   "next_ret": 0.0167
   },
   {
    "date": "2026-12-01",
@@ -21773,7 +21970,8 @@
    "n_1d": 51,
    "pace": 8.17,
    "surge": 6.24,
-   "tone": 0.268
+   "tone": 0.268,
+   "next_ret": -0.0044
   },
   {
    "date": "2026-12-01",
@@ -21782,7 +21980,8 @@
    "n_1d": 7,
    "pace": 5.83,
    "surge": 1.2,
-   "tone": -0.143
+   "tone": -0.143,
+   "next_ret": -0.0142
   },
   {
    "date": "2026-12-01",
@@ -21791,7 +21990,8 @@
    "n_1d": 6,
    "pace": 1.5,
    "surge": 4.0,
-   "tone": -0.333
+   "tone": -0.333,
+   "next_ret": 0.0168
   },
   {
    "date": "2026-12-01",
@@ -21800,7 +22000,8 @@
    "n_1d": 6,
    "pace": 3.33,
    "surge": 1.8,
-   "tone": -0.333
+   "tone": -0.333,
+   "next_ret": 0.0149
   },
   {
    "date": "2026-12-01",
@@ -21809,7 +22010,8 @@
    "n_1d": 9,
    "pace": 10.33,
    "surge": 0.87,
-   "tone": 0.111
+   "tone": 0.111,
+   "next_ret": 0.0086
   },
   {
    "date": "2026-12-01",
@@ -21818,7 +22020,8 @@
    "n_1d": 42,
    "pace": 7.17,
    "surge": 5.86,
-   "tone": 0.024
+   "tone": 0.024,
+   "next_ret": -0.0109
   },
   {
    "date": "2026-12-01",
@@ -21827,7 +22030,8 @@
    "n_1d": 22,
    "pace": 7.17,
    "surge": 3.07,
-   "tone": 0.227
+   "tone": 0.227,
+   "next_ret": -0.028
   },
   {
    "date": "2026-12-01",
@@ -21836,7 +22040,8 @@
    "n_1d": 14,
    "pace": 10.5,
    "surge": 1.33,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.1291
   },
   {
    "date": "2026-12-01",
@@ -21845,7 +22050,8 @@
    "n_1d": 1,
    "pace": 1.67,
    "surge": 0.6,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.002
   },
   {
    "date": "2026-12-01",
@@ -21854,7 +22060,8 @@
    "n_1d": 4,
    "pace": 2.5,
    "surge": 1.6,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0535
   },
   {
    "date": "2026-12-01",
@@ -21863,7 +22070,8 @@
    "n_1d": 6,
    "pace": 3.5,
    "surge": 1.71,
-   "tone": -0.167
+   "tone": -0.167,
+   "next_ret": 0.0095
   },
   {
    "date": "2026-12-01",
@@ -21872,7 +22080,8 @@
    "n_1d": 57,
    "pace": 3.33,
    "surge": 17.1,
-   "tone": 0.193
+   "tone": 0.193,
+   "next_ret": -0.1538
   },
   {
    "date": "2026-12-01",
@@ -21881,7 +22090,8 @@
    "n_1d": 23,
    "pace": 7.83,
    "surge": 2.94,
-   "tone": 0.087
+   "tone": 0.087,
+   "next_ret": -0.0678
   },
   {
    "date": "2026-12-01",
@@ -21890,7 +22100,8 @@
    "n_1d": 4,
    "pace": 2.17,
    "surge": 1.85,
-   "tone": 0.5
+   "tone": 0.5,
+   "next_ret": 0.0066
   },
   {
    "date": "2026-12-01",
@@ -21899,7 +22110,8 @@
    "n_1d": 7,
    "pace": 4.33,
    "surge": 1.62,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0302
   },
   {
    "date": "2026-12-01",
@@ -21908,7 +22120,8 @@
    "n_1d": 4,
    "pace": 2.83,
    "surge": 1.41,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.015
   },
   {
    "date": "2026-12-01",
@@ -21917,7 +22130,8 @@
    "n_1d": 14,
    "pace": 5.5,
    "surge": 2.55,
-   "tone": 0.143
+   "tone": 0.143,
+   "next_ret": -0.0034
   },
   {
    "date": "2026-12-01",
@@ -21926,7 +22140,8 @@
    "n_1d": 24,
    "pace": 6.17,
    "surge": 3.89,
-   "tone": 0.25
+   "tone": 0.25,
+   "next_ret": -0.0032
   },
   {
    "date": "2026-12-01",
@@ -21935,7 +22150,8 @@
    "n_1d": 8,
    "pace": 4.0,
    "surge": 2.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0198
   },
   {
    "date": "2026-12-01",
@@ -21944,7 +22160,8 @@
    "n_1d": 13,
    "pace": 4.17,
    "surge": 3.12,
-   "tone": -0.154
+   "tone": -0.154,
+   "next_ret": -0.0132
   },
   {
    "date": "2026-12-01",
@@ -21953,7 +22170,8 @@
    "n_1d": 4,
    "pace": 2.0,
    "surge": 2.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0284
   },
   {
    "date": "2026-12-01",
@@ -21962,7 +22180,8 @@
    "n_1d": 3,
    "pace": 3.5,
    "surge": 0.86,
-   "tone": 0.333
+   "tone": 0.333,
+   "next_ret": 0.0003
   },
   {
    "date": "2026-12-01",
@@ -21971,7 +22190,8 @@
    "n_1d": 4,
    "pace": 6.33,
    "surge": 0.63,
-   "tone": 0.5
+   "tone": 0.5,
+   "next_ret": 0.007
   },
   {
    "date": "2026-12-01",
@@ -21980,7 +22200,8 @@
    "n_1d": 6,
    "pace": 1.67,
    "surge": 3.6,
-   "tone": 0.167
+   "tone": 0.167,
+   "next_ret": -0.0245
   },
   {
    "date": "2026-12-01",
@@ -21989,7 +22210,8 @@
    "n_1d": 8,
    "pace": 3.17,
    "surge": 2.53,
-   "tone": 0.208
+   "tone": 0.208,
+   "next_ret": -0.0111
   },
   {
    "date": "2026-12-01",
@@ -21998,7 +22220,8 @@
    "n_1d": 0,
    "pace": 0.5,
    "surge": 0.0,
-   "tone": null
+   "tone": null,
+   "next_ret": 0.0376
   },
   {
    "date": "2026-12-01",
@@ -22007,7 +22230,8 @@
    "n_1d": 5,
    "pace": 4.67,
    "surge": 1.07,
-   "tone": 0.2
+   "tone": 0.2,
+   "next_ret": 0.0282
   },
   {
    "date": "2026-12-01",
@@ -22016,7 +22240,8 @@
    "n_1d": 9,
    "pace": 6.5,
    "surge": 1.38,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0476
   },
   {
    "date": "2026-12-01",
@@ -22025,7 +22250,8 @@
    "n_1d": 8,
    "pace": 4.5,
    "surge": 1.78,
-   "tone": 0.417
+   "tone": 0.417,
+   "next_ret": 0.0194
   },
   {
    "date": "2026-12-01",
@@ -22034,7 +22260,8 @@
    "n_1d": 3,
    "pace": 4.17,
    "surge": 0.72,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0028
   },
   {
    "date": "2026-12-01",
@@ -22043,7 +22270,8 @@
    "n_1d": 11,
    "pace": 5.17,
    "surge": 2.13,
-   "tone": 0.455
+   "tone": 0.455,
+   "next_ret": -0.083
   },
   {
    "date": "2026-12-01",
@@ -22052,7 +22280,8 @@
    "n_1d": 6,
    "pace": 6.33,
    "surge": 0.95,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0255
   },
   {
    "date": "2026-12-01",
@@ -22061,7 +22290,8 @@
    "n_1d": 0,
    "pace": 1.67,
    "surge": 0.0,
-   "tone": null
+   "tone": null,
+   "next_ret": 0.0008
   },
   {
    "date": "2026-12-01",
@@ -22070,7 +22300,8 @@
    "n_1d": 55,
    "pace": 7.5,
    "surge": 7.33,
-   "tone": 0.164
+   "tone": 0.164,
+   "next_ret": -0.0128
   },
   {
    "date": "2026-12-01",
@@ -22079,7 +22310,8 @@
    "n_1d": 4,
    "pace": 4.0,
    "surge": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0338
   },
   {
    "date": "2026-12-01",
@@ -22088,7 +22320,8 @@
    "n_1d": 10,
    "pace": 6.67,
    "surge": 1.5,
-   "tone": 0.3
+   "tone": 0.3,
+   "next_ret": 0.0162
   },
   {
    "date": "2026-12-01",
@@ -22097,7 +22330,8 @@
    "n_1d": 8,
    "pace": 14.67,
    "surge": 0.55,
-   "tone": -0.125
+   "tone": -0.125,
+   "next_ret": -0.0223
   },
   {
    "date": "2026-12-01",
@@ -22106,7 +22340,8 @@
    "n_1d": 11,
    "pace": 6.33,
    "surge": 1.74,
-   "tone": 0.091
+   "tone": 0.091,
+   "next_ret": 0.0088
   },
   {
    "date": "2026-12-01",
@@ -22115,7 +22350,8 @@
    "n_1d": 11,
    "pace": 2.0,
    "surge": 5.5,
-   "tone": 0.182
+   "tone": 0.182,
+   "next_ret": -0.0127
   },
   {
    "date": "2026-12-01",
@@ -22124,7 +22360,8 @@
    "n_1d": 16,
    "pace": 7.17,
    "surge": 2.23,
-   "tone": 0.125
+   "tone": 0.125,
+   "next_ret": -0.0003
   },
   {
    "date": "2026-12-01",
@@ -22133,7 +22370,8 @@
    "n_1d": 3,
    "pace": 0.67,
    "surge": 3.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.161
   },
   {
    "date": "2026-12-01",
@@ -22142,7 +22380,8 @@
    "n_1d": 2,
    "pace": 0.83,
    "surge": 2.0,
-   "tone": -0.5
+   "tone": -0.5,
+   "next_ret": 0.2003
   },
   {
    "date": "2026-12-01",
@@ -22151,7 +22390,8 @@
    "n_1d": 2,
    "pace": 1.67,
    "surge": 1.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0859
   },
   {
    "date": "2026-12-01",
@@ -22160,7 +22400,8 @@
    "n_1d": 8,
    "pace": 13.33,
    "surge": 0.6,
-   "tone": 0.375
+   "tone": 0.375,
+   "next_ret": 0.0196
   },
   {
    "date": "2026-12-01",
@@ -22169,7 +22410,8 @@
    "n_1d": 14,
    "pace": 1.33,
    "surge": 10.5,
-   "tone": 0.071
+   "tone": 0.071,
+   "next_ret": 0.0109
   },
   {
    "date": "2026-12-01",
@@ -22178,7 +22420,8 @@
    "n_1d": 10,
    "pace": 15.0,
    "surge": 0.67,
-   "tone": 0.2
+   "tone": 0.2,
+   "next_ret": -0.0387
   },
   {
    "date": "2026-12-01",
@@ -22187,7 +22430,8 @@
    "n_1d": 0,
    "pace": 0.0,
    "surge": 0.0,
-   "tone": null
+   "tone": null,
+   "next_ret": 0.0711
   },
   {
    "date": "2026-12-01",
@@ -22196,7 +22440,8 @@
    "n_1d": 21,
    "pace": 13.17,
    "surge": 1.59,
-   "tone": 0.048
+   "tone": 0.048,
+   "next_ret": 0.0114
   },
   {
    "date": "2026-12-01",
@@ -22205,7 +22450,8 @@
    "n_1d": 7,
    "pace": 15.5,
    "surge": 0.45,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0022
   },
   {
    "date": "2026-12-01",
@@ -22214,7 +22460,8 @@
    "n_1d": 79,
    "pace": 3.5,
    "surge": 22.57,
-   "tone": 0.43
+   "tone": 0.43,
+   "next_ret": -0.0063
   },
   {
    "date": "2026-12-01",
@@ -22223,7 +22470,8 @@
    "n_1d": 7,
    "pace": 2.33,
    "surge": 3.0,
-   "tone": -0.286
+   "tone": -0.286,
+   "next_ret": 0.0611
   },
   {
    "date": "2026-12-01",
@@ -22232,7 +22480,8 @@
    "n_1d": 1,
    "pace": 3.83,
    "surge": 0.26,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.016
   },
   {
    "date": "2026-12-01",
@@ -22241,7 +22490,8 @@
    "n_1d": 4,
    "pace": 3.83,
    "surge": 1.04,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0213
   },
   {
    "date": "2026-12-01",
@@ -22250,7 +22500,8 @@
    "n_1d": 3,
    "pace": 3.83,
    "surge": 0.78,
-   "tone": 0.667
+   "tone": 0.667,
+   "next_ret": -0.0065
   },
   {
    "date": "2026-12-01",
@@ -22259,7 +22510,8 @@
    "n_1d": 17,
    "pace": 6.33,
    "surge": 2.68,
-   "tone": 0.176
+   "tone": 0.176,
+   "next_ret": 0.0028
   },
   {
    "date": "2026-12-01",
@@ -22268,7 +22520,8 @@
    "n_1d": 7,
    "pace": 8.33,
    "surge": 0.84,
-   "tone": 0.143
+   "tone": 0.143,
+   "next_ret": 0.0053
   },
   {
    "date": "2026-12-01",
@@ -22277,7 +22530,8 @@
    "n_1d": 19,
    "pace": 1.17,
    "surge": 16.29,
-   "tone": 0.474
+   "tone": 0.474,
+   "next_ret": 0.139
   },
   {
    "date": "2026-12-01",
@@ -22286,7 +22540,8 @@
    "n_1d": 10,
    "pace": 3.83,
    "surge": 2.61,
-   "tone": -0.6
+   "tone": -0.6,
+   "next_ret": 0.0012
   },
   {
    "date": "2026-12-01",
@@ -22295,7 +22550,8 @@
    "n_1d": 4,
    "pace": 16.0,
    "surge": 0.25,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.016
   },
   {
    "date": "2026-12-01",
@@ -22304,7 +22560,8 @@
    "n_1d": 3,
    "pace": 1.0,
    "surge": 3.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0054
   },
   {
    "date": "2026-12-01",
@@ -22313,7 +22570,8 @@
    "n_1d": 2,
    "pace": 2.17,
    "surge": 0.92,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0431
   },
   {
    "date": "2026-12-01",
@@ -22322,7 +22580,8 @@
    "n_1d": 11,
    "pace": 3.0,
    "surge": 3.67,
-   "tone": 0.091
+   "tone": 0.091,
+   "next_ret": 0.008
   },
   {
    "date": "2026-12-01",
@@ -22331,7 +22590,8 @@
    "n_1d": 4,
    "pace": 7.0,
    "surge": 0.57,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.006
   },
   {
    "date": "2026-12-01",
@@ -22340,7 +22600,8 @@
    "n_1d": 10,
    "pace": 4.17,
    "surge": 2.4,
-   "tone": 0.3
+   "tone": 0.3,
+   "next_ret": 0.0244
   },
   {
    "date": "2026-12-01",
@@ -22349,7 +22610,8 @@
    "n_1d": 0,
    "pace": 1.0,
    "surge": 0.0,
-   "tone": null
+   "tone": null,
+   "next_ret": 0.0168
   },
   {
    "date": "2026-12-01",
@@ -22358,7 +22620,8 @@
    "n_1d": 5,
    "pace": 3.83,
    "surge": 1.3,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.016
   },
   {
    "date": "2026-12-01",
@@ -22367,7 +22630,8 @@
    "n_1d": 11,
    "pace": 7.67,
    "surge": 1.43,
-   "tone": -0.091
+   "tone": -0.091,
+   "next_ret": 0.0141
   },
   {
    "date": "2026-12-01",
@@ -22376,7 +22640,8 @@
    "n_1d": 1,
    "pace": 2.0,
    "surge": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0018
   },
   {
    "date": "2026-12-01",
@@ -22385,7 +22650,8 @@
    "n_1d": 6,
    "pace": 7.33,
    "surge": 0.82,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0082
   },
   {
    "date": "2026-12-01",
@@ -22394,7 +22660,8 @@
    "n_1d": 1,
    "pace": 3.0,
    "surge": 0.33,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0
   },
   {
    "date": "2026-12-01",
@@ -22403,7 +22670,8 @@
    "n_1d": 3,
    "pace": 3.5,
    "surge": 0.86,
-   "tone": 0.333
+   "tone": 0.333,
+   "next_ret": 0.0048
   },
   {
    "date": "2026-12-01",
@@ -22412,7 +22680,8 @@
    "n_1d": 11,
    "pace": 6.0,
    "surge": 1.83,
-   "tone": 0.091
+   "tone": 0.091,
+   "next_ret": -0.0369
   },
   {
    "date": "2026-12-01",
@@ -22421,7 +22690,8 @@
    "n_1d": 9,
    "pace": 8.5,
    "surge": 1.06,
-   "tone": 0.111
+   "tone": 0.111,
+   "next_ret": -0.022
   },
   {
    "date": "2026-12-01",
@@ -22430,7 +22700,8 @@
    "n_1d": 2,
    "pace": 0.83,
    "surge": 2.0,
-   "tone": 1.0
+   "tone": 1.0,
+   "next_ret": 0.0256
   },
   {
    "date": "2026-12-01",
@@ -22439,7 +22710,8 @@
    "n_1d": 6,
    "pace": 7.83,
    "surge": 0.77,
-   "tone": 0.333
+   "tone": 0.333,
+   "next_ret": -0.0091
   },
   {
    "date": "2026-12-01",
@@ -22448,7 +22720,8 @@
    "n_1d": 6,
    "pace": 10.83,
    "surge": 0.55,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0029
   },
   {
    "date": "2026-12-01",
@@ -22457,7 +22730,8 @@
    "n_1d": 9,
    "pace": 8.0,
    "surge": 1.12,
-   "tone": 0.111
+   "tone": 0.111,
+   "next_ret": -0.0268
   },
   {
    "date": "2026-12-01",
@@ -22466,7 +22740,8 @@
    "n_1d": 15,
    "pace": 6.5,
    "surge": 2.31,
-   "tone": 0.133
+   "tone": 0.133,
+   "next_ret": 0.0273
   },
   {
    "date": "2026-12-01",
@@ -22475,7 +22750,8 @@
    "n_1d": 8,
    "pace": 7.0,
    "surge": 1.14,
-   "tone": -0.125
+   "tone": -0.125,
+   "next_ret": 0.0181
   },
   {
    "date": "2026-12-01",
@@ -22484,7 +22760,8 @@
    "n_1d": 7,
    "pace": 2.5,
    "surge": 2.8,
-   "tone": 0.143
+   "tone": 0.143,
+   "next_ret": 0.011
   },
   {
    "date": "2026-12-01",
@@ -22493,7 +22770,8 @@
    "n_1d": 8,
    "pace": 2.67,
    "surge": 3.0,
-   "tone": 0.125
+   "tone": 0.125,
+   "next_ret": -0.002
   },
   {
    "date": "2026-12-01",
@@ -22502,7 +22780,8 @@
    "n_1d": 6,
    "pace": 4.33,
    "surge": 1.38,
-   "tone": 0.5
+   "tone": 0.5,
+   "next_ret": -0.003
   },
   {
    "date": "2026-12-01",
@@ -22511,7 +22790,8 @@
    "n_1d": 17,
    "pace": 3.67,
    "surge": 4.64,
-   "tone": -0.059
+   "tone": -0.059,
+   "next_ret": -0.0067
   },
   {
    "date": "2026-12-01",
@@ -22520,7 +22800,8 @@
    "n_1d": 25,
    "pace": 12.5,
    "surge": 2.0,
-   "tone": 0.16
+   "tone": 0.16,
+   "next_ret": 0.0161
   },
   {
    "date": "2026-12-01",
@@ -22529,7 +22810,8 @@
    "n_1d": 10,
    "pace": 2.83,
    "surge": 3.53,
-   "tone": -0.1
+   "tone": -0.1,
+   "next_ret": 0.006
   },
   {
    "date": "2026-12-01",
@@ -22538,7 +22820,8 @@
    "n_1d": 6,
    "pace": 7.0,
    "surge": 0.86,
-   "tone": 0.222
+   "tone": 0.222,
+   "next_ret": 0.0393
   },
   {
    "date": "2026-12-01",
@@ -22547,7 +22830,8 @@
    "n_1d": 5,
    "pace": 7.5,
    "surge": 0.67,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.003
   },
   {
    "date": "2026-12-01",
@@ -22556,7 +22840,8 @@
    "n_1d": 6,
    "pace": 3.17,
    "surge": 1.89,
-   "tone": 0.167
+   "tone": 0.167,
+   "next_ret": 0.0076
   },
   {
    "date": "2026-12-01",
@@ -22565,7 +22850,8 @@
    "n_1d": 3,
    "pace": 1.5,
    "surge": 2.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0248
   },
   {
    "date": "2026-12-01",
@@ -22574,7 +22860,8 @@
    "n_1d": 4,
    "pace": 2.0,
    "surge": 2.0,
-   "tone": 0.25
+   "tone": 0.25,
+   "next_ret": 0.0006
   },
   {
    "date": "2026-12-01",
@@ -22583,7 +22870,8 @@
    "n_1d": 0,
    "pace": 1.5,
    "surge": 0.0,
-   "tone": null
+   "tone": null,
+   "next_ret": 0.0064
   },
   {
    "date": "2026-12-01",
@@ -22592,7 +22880,8 @@
    "n_1d": 18,
    "pace": 10.5,
    "surge": 1.71,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.004
   },
   {
    "date": "2026-12-01",
@@ -22601,7 +22890,8 @@
    "n_1d": 3,
    "pace": 4.0,
    "surge": 0.75,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0013
   },
   {
    "date": "2026-12-01",
@@ -22610,6 +22900,997 @@
    "n_1d": 2,
    "pace": 3.5,
    "surge": 0.57,
+   "tone": 0.0,
+   "next_ret": 0.0151
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "JEM",
+   "group": "mover",
+   "n_1d": 9,
+   "pace": 1.67,
+   "surge": 5.4,
+   "tone": 0.222
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "RETO",
+   "group": "mover",
+   "n_1d": 4,
+   "pace": 1.83,
+   "surge": 2.18,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "CHWY",
+   "group": "watch",
+   "n_1d": 7,
+   "pace": 2.0,
+   "surge": 3.5,
+   "tone": 0.286
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "ORCL",
+   "group": "watch",
+   "n_1d": 29,
+   "pace": 3.83,
+   "surge": 7.57,
+   "tone": -0.069
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "PL",
+   "group": "watch",
+   "n_1d": 2,
+   "pace": 16.33,
+   "surge": 0.12,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "ASO",
+   "group": "watch",
+   "n_1d": 2,
+   "pace": 2.67,
+   "surge": 0.75,
+   "tone": 0.5
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "BRZE",
+   "group": "watch",
+   "n_1d": 3,
+   "pace": 1.67,
+   "surge": 1.8,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "CBRL",
+   "group": "watch",
+   "n_1d": 13,
+   "pace": 3.17,
+   "surge": 4.11,
+   "tone": 0.385
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "DG",
+   "group": "watch",
+   "n_1d": 5,
+   "pace": 3.33,
+   "surge": 1.5,
+   "tone": -0.4
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "DOCU",
+   "group": "watch",
+   "n_1d": 7,
+   "pace": 2.67,
+   "surge": 2.62,
+   "tone": 0.143
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "GME",
+   "group": "watch",
+   "n_1d": 6,
+   "pace": 3.83,
+   "surge": 1.57,
+   "tone": -0.167
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "NAVN",
+   "group": "watch",
+   "n_1d": 3,
+   "pace": 2.33,
+   "surge": 1.29,
+   "tone": 0.333
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "ADBE",
+   "group": "earnings_soon",
+   "n_1d": 43,
+   "pace": 7.83,
+   "surge": 5.49,
+   "tone": 0.023
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "AEO",
+   "group": "earnings_soon",
+   "n_1d": 8,
+   "pace": 1.67,
+   "surge": 4.8,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "AZO",
+   "group": "earnings_soon",
+   "n_1d": 4,
+   "pace": 4.0,
+   "surge": 1.0,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "BF-B",
+   "group": "earnings_soon",
+   "n_1d": 2,
+   "pace": 2.33,
+   "surge": 0.86,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "CASY",
+   "group": "earnings_soon",
+   "n_1d": 9,
+   "pace": 3.0,
+   "surge": 3.0,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "COO",
+   "group": "earnings_soon",
+   "n_1d": 21,
+   "pace": 8.33,
+   "surge": 2.52,
+   "tone": -0.286
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "CPB",
+   "group": "earnings_soon",
+   "n_1d": 7,
+   "pace": 2.17,
+   "surge": 3.23,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "DCI",
+   "group": "earnings_soon",
+   "n_1d": 26,
+   "pace": 2.17,
+   "surge": 12.0,
+   "tone": 0.462
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "HRL",
+   "group": "earnings_soon",
+   "n_1d": 1,
+   "pace": 2.5,
+   "surge": 0.4,
+   "tone": 1.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "IOT",
+   "group": "earnings_soon",
+   "n_1d": 6,
+   "pace": 9.0,
+   "surge": 0.67,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "KR",
+   "group": "earnings_soon",
+   "n_1d": 10,
+   "pace": 13.33,
+   "surge": 0.75,
+   "tone": 0.1
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "MTN",
+   "group": "earnings_soon",
+   "n_1d": 15,
+   "pace": 5.17,
+   "surge": 2.9,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "NDSN",
+   "group": "earnings_soon",
+   "n_1d": 3,
+   "pace": 1.83,
+   "surge": 1.64,
+   "tone": -0.333
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "OLLI",
+   "group": "earnings_soon",
+   "n_1d": 1,
+   "pace": 2.17,
+   "surge": 0.46,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "S",
+   "group": "earnings_soon",
+   "n_1d": 8,
+   "pace": 1.67,
+   "surge": 4.8,
+   "tone": 0.125
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "SAIC",
+   "group": "earnings_soon",
+   "n_1d": 5,
+   "pace": 2.33,
+   "surge": 2.14,
+   "tone": -0.2
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "SAIL",
+   "group": "earnings_soon",
+   "n_1d": 5,
+   "pace": 3.17,
+   "surge": 1.58,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "SIG",
+   "group": "earnings_soon",
+   "n_1d": 30,
+   "pace": 4.0,
+   "surge": 7.5,
+   "tone": -0.367
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "SNPS",
+   "group": "earnings_soon",
+   "n_1d": 9,
+   "pace": 5.67,
+   "surge": 1.59,
+   "tone": -0.111
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "TOL",
+   "group": "earnings_soon",
+   "n_1d": 2,
+   "pace": 3.17,
+   "surge": 0.63,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "TTAN",
+   "group": "earnings_soon",
+   "n_1d": 5,
+   "pace": 3.5,
+   "surge": 1.43,
+   "tone": 0.2
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "TTC",
+   "group": "earnings_soon",
+   "n_1d": 7,
+   "pace": 4.17,
+   "surge": 1.68,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "ULTA",
+   "group": "earnings_soon",
+   "n_1d": 2,
+   "pace": 7.33,
+   "surge": 0.27,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "VSXY",
+   "group": "earnings_soon",
+   "n_1d": 1,
+   "pace": 5.0,
+   "surge": 0.2,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "AAL",
+   "group": "theme",
+   "n_1d": 9,
+   "pace": 11.5,
+   "surge": 0.78,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "AAOZ",
+   "group": "theme",
+   "n_1d": 1,
+   "pace": 0.17,
+   "surge": 1.0,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "AFRM",
+   "group": "theme",
+   "n_1d": 27,
+   "pace": 12.17,
+   "surge": 2.22,
+   "tone": 0.111
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "AI",
+   "group": "theme",
+   "n_1d": 39,
+   "pace": 10.17,
+   "surge": 3.84,
+   "tone": 0.051
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "AIT",
+   "group": "theme",
+   "n_1d": 5,
+   "pace": 3.17,
+   "surge": 1.58,
+   "tone": 0.4
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "ALK",
+   "group": "theme",
+   "n_1d": 8,
+   "pace": 3.17,
+   "surge": 2.53,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "ALNY",
+   "group": "theme",
+   "n_1d": 2,
+   "pace": 0.83,
+   "surge": 2.0,
+   "tone": 0.5
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "AMD",
+   "group": "theme",
+   "n_1d": 21,
+   "pace": 13.17,
+   "surge": 1.59,
+   "tone": 0.286
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "AMGN",
+   "group": "theme",
+   "n_1d": 19,
+   "pace": 13.5,
+   "surge": 1.41,
+   "tone": 0.386
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "ANET",
+   "group": "theme",
+   "n_1d": 18,
+   "pace": 13.67,
+   "surge": 1.32,
+   "tone": 0.056
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "ANF",
+   "group": "theme",
+   "n_1d": 3,
+   "pace": 5.33,
+   "surge": 0.56,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "APA",
+   "group": "theme",
+   "n_1d": 3,
+   "pace": 7.83,
+   "surge": 0.38,
+   "tone": 0.333
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "APLD",
+   "group": "theme",
+   "n_1d": 22,
+   "pace": 13.0,
+   "surge": 1.69,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "APP",
+   "group": "theme",
+   "n_1d": 6,
+   "pace": 2.83,
+   "surge": 2.12,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "AR",
+   "group": "theme",
+   "n_1d": 7,
+   "pace": 3.17,
+   "surge": 2.21,
+   "tone": 0.286
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "ARGX",
+   "group": "theme",
+   "n_1d": 13,
+   "pace": 1.5,
+   "surge": 8.67,
+   "tone": 0.308
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "ARRY",
+   "group": "theme",
+   "n_1d": 5,
+   "pace": 1.67,
+   "surge": 3.0,
+   "tone": -0.2
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "ASTS",
+   "group": "theme",
+   "n_1d": 11,
+   "pace": 9.0,
+   "surge": 1.22,
+   "tone": 0.455
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "ATI",
+   "group": "theme",
+   "n_1d": 8,
+   "pace": 2.33,
+   "surge": 3.43,
+   "tone": 0.125
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "AU",
+   "group": "theme",
+   "n_1d": 6,
+   "pace": 9.0,
+   "surge": 0.67,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "AVGO",
+   "group": "theme",
+   "n_1d": 26,
+   "pace": 12.33,
+   "surge": 2.11,
+   "tone": 0.115
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "AXTI",
+   "group": "theme",
+   "n_1d": 15,
+   "pace": 14.17,
+   "surge": 1.06,
+   "tone": 0.067
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "AXTQ",
+   "group": "theme",
+   "n_1d": 0,
+   "pace": 0.0,
+   "surge": 0.0,
+   "tone": null
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "B",
+   "group": "theme",
+   "n_1d": 29,
+   "pace": 11.83,
+   "surge": 2.45,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "BE",
+   "group": "theme",
+   "n_1d": 15,
+   "pace": 14.17,
+   "surge": 1.06,
+   "tone": 0.133
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "BIIB",
+   "group": "theme",
+   "n_1d": 13,
+   "pace": 8.0,
+   "surge": 1.62,
+   "tone": -0.077
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "BJ",
+   "group": "theme",
+   "n_1d": 11,
+   "pace": 6.5,
+   "surge": 1.69,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "BKR",
+   "group": "theme",
+   "n_1d": 6,
+   "pace": 3.5,
+   "surge": 1.71,
+   "tone": 0.111
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "BLDR",
+   "group": "theme",
+   "n_1d": 6,
+   "pace": 2.83,
+   "surge": 2.12,
+   "tone": -0.333
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "BMNZ",
+   "group": "theme",
+   "n_1d": 1,
+   "pace": 0.0,
+   "surge": 1.0,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "BMRN",
+   "group": "theme",
+   "n_1d": 2,
+   "pace": 1.0,
+   "surge": 2.0,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "BOKF",
+   "group": "theme",
+   "n_1d": 2,
+   "pace": 1.17,
+   "surge": 1.71,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "BTDR",
+   "group": "theme",
+   "n_1d": 3,
+   "pace": 4.83,
+   "surge": 0.62,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "BURL",
+   "group": "theme",
+   "n_1d": 4,
+   "pace": 4.17,
+   "surge": 0.96,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "CINF",
+   "group": "control",
+   "n_1d": 2,
+   "pace": 1.0,
+   "surge": 2.0,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "ATR",
+   "group": "control",
+   "n_1d": 10,
+   "pace": 3.33,
+   "surge": 3.0,
+   "tone": 0.3
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "CLX",
+   "group": "control",
+   "n_1d": 4,
+   "pace": 2.0,
+   "surge": 2.0,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "BRKR",
+   "group": "control",
+   "n_1d": 1,
+   "pace": 1.83,
+   "surge": 0.55,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "GVA",
+   "group": "control",
+   "n_1d": 6,
+   "pace": 3.33,
+   "surge": 1.8,
+   "tone": 0.5
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "LTH",
+   "group": "control",
+   "n_1d": 4,
+   "pace": 2.83,
+   "surge": 1.41,
+   "tone": -0.25
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "EXPE",
+   "group": "control",
+   "n_1d": 4,
+   "pace": 2.33,
+   "surge": 1.71,
+   "tone": 0.25
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "RJF",
+   "group": "control",
+   "n_1d": 8,
+   "pace": 2.33,
+   "surge": 3.43,
+   "tone": 0.125
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "NSIT",
+   "group": "control",
+   "n_1d": 4,
+   "pace": 2.67,
+   "surge": 1.5,
+   "tone": 0.25
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "BNTX",
+   "group": "control",
+   "n_1d": 1,
+   "pace": 1.17,
+   "surge": 0.86,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "L",
+   "group": "control",
+   "n_1d": 21,
+   "pace": 13.17,
+   "surge": 1.59,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "ONB",
+   "group": "control",
+   "n_1d": 1,
+   "pace": 1.0,
+   "surge": 1.0,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "GKOS",
+   "group": "control",
+   "n_1d": 1,
+   "pace": 1.0,
+   "surge": 1.0,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "RRX",
+   "group": "control",
+   "n_1d": 2,
+   "pace": 1.0,
+   "surge": 2.0,
+   "tone": 0.5
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "HTHT",
+   "group": "control",
+   "n_1d": 0,
+   "pace": 1.5,
+   "surge": 0.0,
+   "tone": null
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "QXO",
+   "group": "control",
+   "n_1d": 6,
+   "pace": 7.5,
+   "surge": 0.8,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "CARR",
+   "group": "control",
+   "n_1d": 6,
+   "pace": 3.83,
+   "surge": 1.57,
+   "tone": -0.167
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "PAAS",
+   "group": "control",
+   "n_1d": 8,
+   "pace": 9.83,
+   "surge": 0.81,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "DOCS",
+   "group": "control",
+   "n_1d": 6,
+   "pace": 8.5,
+   "surge": 0.71,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "KNSL",
+   "group": "control",
+   "n_1d": 2,
+   "pace": 1.33,
+   "surge": 1.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "ULS",
+   "group": "control",
+   "n_1d": 4,
+   "pace": 2.0,
+   "surge": 2.0,
+   "tone": -0.25
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "USFD",
+   "group": "control",
+   "n_1d": 0,
+   "pace": 1.33,
+   "surge": 0.0,
+   "tone": null
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "CDW",
+   "group": "control",
+   "n_1d": 5,
+   "pace": 5.67,
+   "surge": 0.88,
+   "tone": 0.2
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "EPD",
+   "group": "control",
+   "n_1d": 1,
+   "pace": 0.83,
+   "surge": 1.0,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "PJT",
+   "group": "control",
+   "n_1d": 2,
+   "pace": 2.0,
+   "surge": 1.0,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "WFRD",
+   "group": "control",
+   "n_1d": 1,
+   "pace": 1.5,
+   "surge": 0.67,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "COMP",
+   "group": "control",
+   "n_1d": 4,
+   "pace": 4.33,
+   "surge": 0.92,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "VRNS",
+   "group": "control",
+   "n_1d": 1,
+   "pace": 1.33,
+   "surge": 0.75,
+   "tone": 1.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "ON",
+   "group": "control",
+   "n_1d": 22,
+   "pace": 6.0,
+   "surge": 3.67,
+   "tone": 0.182
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "NTLA",
+   "group": "control",
+   "n_1d": 4,
+   "pace": 1.67,
+   "surge": 2.4,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "GL",
+   "group": "control",
+   "n_1d": 11,
+   "pace": 6.67,
+   "surge": 1.65,
+   "tone": -0.091
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "VYLR",
+   "group": "control",
+   "n_1d": 3,
+   "pace": 1.33,
+   "surge": 2.25,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "ALKS",
+   "group": "control",
+   "n_1d": 5,
+   "pace": 2.0,
+   "surge": 2.5,
+   "tone": -0.2
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "GEO",
+   "group": "control",
+   "n_1d": 5,
+   "pace": 3.17,
+   "surge": 1.58,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "BWA",
+   "group": "control",
+   "n_1d": 10,
+   "pace": 2.0,
+   "surge": 5.0,
+   "tone": -0.1
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "PSA",
+   "group": "control",
+   "n_1d": 5,
+   "pace": 2.5,
+   "surge": 2.0,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "SOLV",
+   "group": "control",
+   "n_1d": 4,
+   "pace": 3.0,
+   "surge": 1.33,
+   "tone": 0.25
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "KLIC",
+   "group": "control",
+   "n_1d": 0,
+   "pace": 1.67,
+   "surge": 0.0,
+   "tone": null
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "MEDP",
+   "group": "control",
+   "n_1d": 2,
+   "pace": 3.17,
+   "surge": 0.63,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "SONY",
+   "group": "control",
+   "n_1d": 12,
+   "pace": 6.67,
+   "surge": 1.8,
    "tone": 0.0
   }
  ]

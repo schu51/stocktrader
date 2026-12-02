@@ -1,567 +1,567 @@
 {
- "CRWV@2026-11-11": {
-  "catalyst": "earnings",
-  "why": "CoreWeave reported a Q3 revenue beat and raised its full-year outlook, easing financing fears and reviving the AI-compute trade.",
-  "lesson": "An earnings date was known, but the stock was 65% below its 52-week high, down 39% in a month, rs_rank 3 and failed the momentum gate, so only an earnings-far-from-high watch would have flagged it.",
-  "by": "claude",
-  "date": "2026-11-11"
- },
- "NBIL@2026-11-11": {
-  "catalyst": "theme_move",
-  "why": "NBIL is a 2x leveraged Nebius (NBIS) ETF; NBIS jumped as CoreWeave's beat lifted AI-cloud names ahead of Nebius's own results due Thursday.",
-  "lesson": "Leveraged single-stock ETF, not a company: the move is 2x the underlying NBIS, whose earnings were due the next day; the bot should exclude these from mover stats.",
-  "by": "claude",
-  "date": "2026-11-11"
- },
- "NEBX@2026-11-11": {
-  "catalyst": "theme_move",
-  "why": "NEBX is a 2x leveraged Nebius (NBIS) ETF; NBIS rallied on CoreWeave's beat-and-raise ahead of Nebius's Thursday earnings.",
-  "lesson": "Leveraged single-stock ETF duplicating NBIL; exclude from mover stats and track the underlying NBIS instead.",
-  "by": "claude",
-  "date": "2026-11-11"
- },
- "AXTX@2026-11-11": {
-  "catalyst": "sector_move",
-  "why": "AXTX is a 2x leveraged AXT Inc (AXTI) ETF; AXTI jumped about 23% in a broad tech rally with no company-specific news found (the evidence headlines about Austria's ATX index are a false match).",
-  "lesson": "Nothing visible beforehand; the ETF was down 69% in a month and the headline matcher confused AXTX with the ATX index.",
-  "by": "claude",
-  "date": "2026-11-11"
- },
- "THEME@2026-11-11": {
-  "proposed_theme": "ai_optical",
-  "members": [
-   "LITE",
-   "COHR",
-   "CIEN"
-  ],
-  "why": "Optical networking and transceiver suppliers for AI data centers moved together today on the AI-hardware rally; MPWR and TER in the flagged group are power/test names and don't belong.",
-  "by": "claude",
-  "date": "2026-11-11"
- },
- "NBIZ@2026-11-12": {
-  "catalyst": "earnings",
-  "why": "NBIZ is a 2x short Nebius (NBIS) ETF; NBIS fell roughly 18% after its Q3 report, when it trimmed its 2026 outlook to the low end of the range despite beating revenue estimates.",
-  "lesson": "The underlying NBIS had earnings due today (flagged in yesterday's NBIL/NEBX reads), but this is an inverse leveraged single-stock ETF, not a company; exclude these from mover stats.",
-  "by": "claude",
-  "date": "2026-11-12"
- },
- "SMCZ@2026-11-12": {
-  "catalyst": "regulatory",
-  "why": "SMCZ is a 2x short Super Micro (SMCI) ETF; SMCI fell about 11% on reports that the DOJ probe extends beyond its indicted co-founder.",
-  "lesson": "Nothing visible beforehand (no headlines in the prior week); inverse leveraged ETF whose -95% distance from the 52-week high is decay, not a setup, so exclude it.",
-  "by": "claude",
-  "date": "2026-11-12"
- },
- "LFTO@2026-11-13": {
-  "catalyst": "earnings",
-  "why": "Liftoff Mobile gapped up 27% after its Q3 results (8-K filed Nov 12) beat estimates, and BTIG raised its price target to $31.",
-  "lesson": "The results were filed the evening before with volume already 1.8x normal, but LFTO sits outside the bot's universe (no rs_rank) and was 13% down over 3 months, so the bot could not have traded it.",
-  "by": "claude",
-  "date": "2026-11-13"
- },
- "MOD@2026-11-13": {
-  "catalyst": "mna",
-  "why": "Modine gapped up 34% on reports that Samsung Electronics is in talks to buy the data-center cooling maker.",
-  "lesson": "Nothing visible beforehand: MOD was rs_rank 10, down 33% in a month, 64% below its 52-week high and failed the momentum gate; takeover talk can't be anticipated.",
-  "by": "claude",
-  "date": "2026-11-13"
- },
- "NBIZ@2026-11-13": {
-  "catalyst": "theme_move",
-  "why": "NBIZ is a 2x short Nebius (NBIS) ETF; NBIS slid again as AI-compute stocks sold off on reports that Nvidia CEO Jensen Huang is resigning, on top of Nebius's trimmed outlook from Thursday's results.",
-  "lesson": "Inverse leveraged single-stock ETF (a -99% distance from the 52-week high is decay, not a setup) and a second straight day on the list; exclude these from mover stats.",
-  "by": "claude",
-  "date": "2026-11-13"
- },
- "OFRM@2026-11-16": {
-  "catalyst": "unknown",
-  "why": "Once Upon a Farm rebounded about 21% intraday (flat open) after a roughly 44% one-month slide on its choking-hazard recall and cut Q3 outlook; no fresh company news found, only a Barclays target cut to $11 and law-firm investor notices, so this reads as an oversold relief bounce.",
-  "lesson": "nothing visible beforehand beyond a deeply beaten-down recent IPO (down 44% in a month, momentum gate failed, volume 1.7x normal); not a setup the momentum bot targets.",
-  "by": "claude",
-  "date": "2026-11-16"
- },
- "SLS@2026-11-17": {
-  "catalyst": "news",
-  "why": "SELLAS gapped up about 220% after reporting positive Phase 3 REGAL results for its AML cancer vaccine galinpepimut-S, which cut the risk of death by about 41%.",
-  "lesson": "Only a known pending Phase 3 readout was visible; the stock was down 25% in a month, 53% below its high and failed the momentum gate, so price data gave no signal.",
-  "theme": "biotech",
-  "by": "claude",
-  "date": "2026-11-17"
- },
- "THEME@2026-11-18": {
-  "proposed_theme": "cybersecurity",
-  "members": [
-   "NTSK",
-   "SAIL",
-   "AKAM",
-   "FSLY",
-   "FROG"
-  ],
-  "why": "Security and edge/delivery-infrastructure software names moved together with the cybersecurity theme (the only theme up this week); they look like missing members of the existing cybersecurity theme rather than a new trend. The healthcare group (WGS, WRBY, SYRE) spans genomics, eyewear and biotech and is not one trend.",
-  "by": "claude",
-  "date": "2026-11-18"
- },
- "INSM@2026-11-19": {
-  "catalyst": "mna",
-  "why": "Insmed jumped about 21% after Bloomberg reported Sanofi is weighing a takeover bid for the respiratory drugmaker and its Brinsupri franchise to offset Dupixent's patent cliff.",
-  "lesson": "Nothing visible beforehand: RS rank 10, failed the momentum gate, 44% below its 52-week high; a deal-rumor jump the momentum bot cannot target (M&A jumps here have faded on average over 5-20 days).",
-  "by": "claude",
-  "date": "2026-11-19"
- },
- "UVIX@2026-11-19": {
-  "catalyst": "market_move",
-  "why": "UVIX is a 2x long VIX-futures ETF; it rose about 24% as the VIX jumped roughly 16% to the high 20s in a tech-led selloff with the S&P 500 down about 2%. The captured headlines (TVS family dispute) are unrelated noise.",
-  "lesson": "Leveraged volatility ETF (an -83% distance from the high is decay, not a setup); exclude these from mover stats like the inverse single-stock ETFs.",
-  "by": "claude",
-  "date": "2026-11-19"
- },
- "AAOZ@2026-11-20": {
-  "catalyst": "theme_move",
-  "why": "AAOZ is a 2x short Applied Optoelectronics (AAOI) ETF; AAOI fell as AI-hardware and optical names sold off with the Nasdaq down about 5%.",
-  "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
-  "theme": "ai_optical",
-  "by": "claude",
-  "date": "2026-11-20"
- },
- "BEZ@2026-11-20": {
-  "catalyst": "mna",
-  "why": "Berentzen-Gruppe rose 30% after Sazerac raised its takeover offer to EUR 6.65 per share and dropped the minimum acceptance threshold.",
-  "lesson": "A prior takeover offer was already public (5 headlines in the week), so a bump was possible but not predictable; BEZ is outside the bot's universe.",
-  "by": "claude",
-  "date": "2026-11-20"
- },
- "BMNZ@2026-11-20": {
-  "catalyst": "theme_move",
-  "why": "BMNZ is a 2x short BitMine Immersion (BMNR) ETF; BMNR fell about 14% as crypto-linked stocks joined the broad risk-off selloff.",
-  "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
-  "theme": "crypto",
-  "by": "claude",
-  "date": "2026-11-20"
- },
- "DAMD@2026-11-20": {
-  "catalyst": "theme_move",
-  "why": "DAMD is a 2x short AMD ETF; AMD fell with the AI-chip rout as Nvidia's SEC accounting probe deepened the selloff.",
-  "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
-  "theme": "ai_compute",
-  "by": "claude",
-  "date": "2026-11-20"
- },
- "IREZ@2026-11-20": {
-  "catalyst": "theme_move",
-  "why": "IREZ is a 2x short IREN ETF; the AI neocloud miner fell with the AI-compute selloff.",
-  "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
-  "theme": "ai_compute",
-  "by": "claude",
-  "date": "2026-11-20"
- },
- "LITZ@2026-11-20": {
-  "catalyst": "theme_move",
-  "why": "LITZ is a 2x short Lumentum (LITE) ETF; LITE fell as optical suppliers for AI data centers sold off.",
-  "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
-  "theme": "ai_optical",
-  "by": "claude",
-  "date": "2026-11-20"
- },
- "MUZ@2026-11-20": {
-  "catalyst": "theme_move",
-  "why": "MUZ is a 2x short Micron (MU) ETF; memory-chip stocks crashed as part of the AI-hardware rout.",
-  "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
-  "theme": "memory_storage",
-  "by": "claude",
-  "date": "2026-11-20"
- },
- "NBIZ@2026-11-20": {
-  "catalyst": "theme_move",
-  "why": "NBIZ is a 2x short Nebius (NBIS) ETF; NBIS slid for another day as AI-compute stocks sold off.",
-  "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
-  "theme": "ai_compute",
-  "by": "claude",
-  "date": "2026-11-20"
- },
- "NVD@2026-11-20": {
-  "catalyst": "regulatory",
-  "why": "NVD is a 2x short Nvidia ETF; NVDA fell about 13-14% after an SEC accounting probe was reported, deepening the AI selloff that took the Nasdaq down about 5%. The rule's 'earnings' label came from stale results headlines.",
-  "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
-  "theme": "ai_compute",
-  "by": "claude",
-  "date": "2026-11-20"
- },
- "NVDQ@2026-11-20": {
-  "catalyst": "regulatory",
-  "why": "NVDQ is a 2x inverse Nvidia ETF; NVDA fell about 13-14% on the reported SEC accounting probe amid the AI selloff.",
-  "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
-  "theme": "ai_compute",
-  "by": "claude",
-  "date": "2026-11-20"
- },
- "SKDD@2026-11-20": {
-  "catalyst": "theme_move",
-  "why": "SKDD is a 2x short SK Hynix ETF; SK Hynix fell as memory-chip stocks crashed in the AI-hardware rout.",
-  "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
-  "theme": "memory_storage",
-  "by": "claude",
-  "date": "2026-11-20"
- },
- "SNDQ@2026-11-20": {
-  "catalyst": "theme_move",
-  "why": "SNDQ is a 2x short SanDisk (SNDK) ETF; SNDK fell as memory and storage stocks crashed.",
-  "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
-  "theme": "memory_storage",
-  "by": "claude",
-  "date": "2026-11-20"
- },
- "SOXS@2026-11-20": {
-  "catalyst": "sector_move",
-  "why": "SOXS is a 3x bear semiconductor ETF; chip stocks plunged with Nvidia's drop and the Nasdaq's roughly 5% fall. The rule's 'index' label came from a market-commentary headline, not an index change.",
-  "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
-  "by": "claude",
-  "date": "2026-11-20"
- },
- "UVIX@2026-11-20": {
-  "catalyst": "market_move",
-  "why": "UVIX is a 2x long VIX-futures ETF; it rose about 28% as volatility spiked in a second day of the tech-led selloff. The captured TVS-family headline is unrelated noise.",
-  "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
-  "by": "claude",
-  "date": "2026-11-20"
- },
- "THEME@2026-11-20": {
-  "proposed_theme": "none",
-  "members": [],
-  "why": "The flagged 'other' group (IREZ, NBIZ, AAOZ, SOXS, SNDQ, LITZ, BMNZ, MUZ, UVIX, NVD, NVDQ, DAMD, SKDD, SMCZ) is not a new trend: it is inverse/volatility ETFs rising in the AI-hardware selloff (Nasdaq about -5%, NVDA about -14% on an SEC accounting probe). BEZ is an unrelated takeover. Suggest auto-excluding inverse and leveraged ETFs from the mover list.",
-  "by": "claude",
-  "date": "2026-11-20"
- },
- "NVDA@2026-11-23": {
-  "catalyst": "news",
-  "why": "Nvidia jumped about 31%, its biggest one-day gain since 2003, after the board reinstated Jensen Huang as CEO, reversing last week's selloff and lifting the Nasdaq about 6%.",
-  "lesson": "Nothing visible beforehand: the reinstatement was a weekend surprise; NVDA was RS rank 8, 41% down in a month and failed the momentum gate.",
-  "by": "claude",
-  "date": "2026-11-23"
- },
- "NVDL@2026-11-23": {
-  "catalyst": "news",
-  "why": "NVDL is a 2x long Nvidia ETF; it rose about 62% as NVDA jumped 31% on Jensen Huang's reinstatement as CEO.",
-  "lesson": "Nothing visible beforehand; it is a leveraged mirror of NVDA. Leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the inverse ETF reads.",
-  "theme": "ai_compute",
-  "by": "claude",
-  "date": "2026-11-23"
- },
- "NVDU@2026-11-23": {
-  "catalyst": "news",
-  "why": "NVDU is a 2x long Nvidia ETF; it rose about 61% as NVDA jumped 31% on Jensen Huang's reinstatement as CEO.",
-  "lesson": "Nothing visible beforehand; it is a leveraged mirror of NVDA. Leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the inverse ETF reads.",
-  "theme": "ai_compute",
-  "by": "claude",
-  "date": "2026-11-23"
- },
- "NVDX@2026-11-23": {
-  "catalyst": "news",
-  "why": "NVDX is a 2x long Nvidia ETF; it rose about 63% as NVDA jumped 31% on Jensen Huang's reinstatement as CEO. The rule's 'market_move' label only reflects SPY's rally.",
-  "lesson": "Nothing visible beforehand; it is a leveraged mirror of NVDA. Leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the inverse ETF reads.",
-  "theme": "ai_compute",
-  "by": "claude",
-  "date": "2026-11-23"
- },
- "CRWV@2026-11-23": {
-  "catalyst": "theme_move",
-  "why": "CoreWeave rose about 22% as AI-compute names rebounded on Nvidia's CEO reinstatement; the 'index' label came from a market-rally headline, not an index change.",
-  "lesson": "Nothing visible beforehand: RS rank 4, 54% down in three months, failed the momentum gate; a relief rally from a beaten-down theme.",
-  "by": "claude",
-  "date": "2026-11-23"
- },
- "NBIS@2026-11-23": {
-  "catalyst": "theme_move",
-  "why": "Nebius rose about 20% in the AI-compute rebound after Nvidia reinstated Jensen Huang; the 'earnings' label came from a stale Q3 headline.",
-  "lesson": "Nothing visible beforehand: RS rank 35, 49% down in a month, failed the momentum gate.",
-  "by": "claude",
-  "date": "2026-11-23"
- },
- "IREN@2026-11-23": {
-  "catalyst": "theme_move",
-  "why": "IREN rose about 24% in the AI-compute rebound after Nvidia reinstated Jensen Huang; the analyst price-target headline was incidental.",
-  "lesson": "Nothing visible beforehand: RS rank 1, 54% down in a month, failed the momentum gate.",
-  "by": "claude",
-  "date": "2026-11-23"
- },
- "APLD@2026-11-23": {
-  "catalyst": "theme_move",
-  "why": "Applied Digital rose about 20% in the AI-compute rebound after Nvidia reinstated Jensen Huang; the hyperscaler-lease headline could not be confirmed as new today.",
-  "lesson": "Nothing visible beforehand: RS rank 7, 40% down in a month, failed the momentum gate.",
-  "by": "claude",
-  "date": "2026-11-23"
- },
- "CRDO@2026-11-23": {
-  "catalyst": "theme_move",
-  "why": "Credo rose about 23% as AI networking chips rebounded with Nvidia; the 'analyst' label came from a generic forecast page, not a rating change.",
-  "lesson": "Nothing visible beforehand: RS rank 12, 39% down in a month, failed the momentum gate.",
-  "by": "claude",
-  "date": "2026-11-23"
- },
- "ALAB@2026-11-23": {
-  "catalyst": "theme_move",
-  "why": "Astera Labs rose about 23% as AI connectivity chips rebounded with Nvidia; the 'earnings' label came from a stale Q3 headline.",
-  "lesson": "Nothing visible beforehand: RS rank 86 but 30% down in a month and failed the momentum gate.",
-  "by": "claude",
-  "date": "2026-11-23"
- },
- "DELL@2026-11-23": {
-  "catalyst": "theme_move",
-  "why": "Dell rose about 20% in the AI-hardware rebound the day before its earnings report (due Nov 24), with AI-server demand in focus.",
-  "lesson": "Visible: DELL was on the watch list (earnings due, 40%+ below its 52-week high) and scored a hit, though the move came from the market-wide rebound rather than the report itself.",
-  "by": "claude",
-  "date": "2026-11-23"
- },
- "AXTI@2026-11-23": {
-  "catalyst": "theme_move",
-  "why": "AXT rose about 24% as AI optical and compound-semiconductor names rebounded with Nvidia; the 'earnings' label came from a valuation article.",
-  "lesson": "Nothing visible beforehand: RS rank 99 but 41% down in a month and failed the momentum gate.",
-  "by": "claude",
-  "date": "2026-11-23"
- },
- "AEHR@2026-11-23": {
-  "catalyst": "sector_move",
-  "why": "Aehr rose about 22% as semiconductor test and equipment stocks rebounded with Nvidia; the 'earnings' label came from an older results headline.",
-  "lesson": "Nothing visible beforehand: RS rank 98 but 28% down in a month, 73% below its high, failed the momentum gate.",
-  "by": "claude",
-  "date": "2026-11-23"
- },
- "ASX@2026-11-23": {
-  "catalyst": "sector_move",
-  "why": "ASE Technology rose about 21% as chip packaging and semiconductor stocks rebounded with Nvidia; the 'earnings' label came from Australian Securities Exchange (ASX:) headlines about other companies, a ticker collision.",
-  "lesson": "Nothing visible beforehand: RS rank 90 but 30% down in a month, failed the momentum gate; the rule should ignore 'ASX:' exchange prefixes for this ticker.",
-  "by": "claude",
-  "date": "2026-11-23"
- },
- "MXL@2026-11-23": {
-  "catalyst": "sector_move",
-  "why": "MaxLinear rose about 21% as semiconductor stocks rebounded broadly after Nvidia reinstated Jensen Huang.",
-  "lesson": "Nothing visible beforehand: RS rank 99 but 37% down in a month, failed the momentum gate.",
-  "by": "claude",
-  "date": "2026-11-23"
- },
- "NVTS@2026-11-23": {
-  "catalyst": "sector_move",
-  "why": "Navitas rose about 21% as semiconductor stocks rebounded broadly after Nvidia reinstated Jensen Huang.",
-  "lesson": "Nothing visible beforehand: 28% down in a month, 82% below its high, failed the momentum gate.",
-  "by": "claude",
-  "date": "2026-11-23"
- },
- "SITM@2026-11-23": {
-  "catalyst": "sector_move",
-  "why": "SiTime rose about 21% as semiconductor stocks rebounded with Nvidia; the Rosenblatt note only reiterated an existing Buy and target.",
-  "lesson": "Nothing visible beforehand: RS rank 76, 22% down in a month, failed the momentum gate.",
-  "by": "claude",
-  "date": "2026-11-23"
- },
- "KYMR@2026-11-23": {
-  "catalyst": "news",
-  "why": "Kymera rose about 30% on upbeat KT-621 atopic dermatitis trial data, followed by price-target raises from Truist and Stifel; the analyst notes reacted to the data.",
-  "lesson": "Nothing visible in price (failed the momentum gate, RS rank 92); only a pending trial readout and 4 headlines in the prior week.",
-  "by": "claude",
-  "date": "2026-11-23"
- },
- "THEME@2026-11-23": {
-  "proposed_theme": "semi_equipment",
-  "members": [
-   "AMAT",
-   "LRCX",
-   "KLAC",
-   "ONTO",
-   "CAMT",
-   "FORM",
-   "COHU",
-   "KLIC",
-   "UCTT",
-   "MKSI",
-   "NVMI",
-   "TER",
-   "AEHR",
-   "AEIS"
-  ],
-  "why": "Wafer-fab, test and process-equipment makers form a recurring group with no theme yet; today they rose together in the broad chip rebound after Nvidia reinstated Jensen Huang, so the move itself was market-wide. The industrials group (PRIM, STRL, MTZ, MYRG, IESC, POWL, AGX, FIX, NVT) looks like missing ai_power data-center builders rather than a new theme; NVDX/NVDL/NVDU are 2x Nvidia ETFs, and the other sector groups are general rebound.",
-  "by": "claude",
-  "date": "2026-11-23"
- },
- "AXTQ@2026-11-24": {
-  "catalyst": "theme_move",
-  "why": "AXTQ is a 2x short AXT Inc (AXTI) ETF; the optical-substrate maker fell about 16% as AI-hardware stocks gave back the prior day's Nvidia-led rebound.",
-  "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
-  "theme": "ai_optical",
-  "by": "claude",
-  "date": "2026-11-24"
- },
- "IREZ@2026-11-24": {
-  "catalyst": "theme_move",
-  "why": "IREZ is a 2x short IREN ETF; IREN and other AI neocloud/miner names fell as the prior day's Nvidia rebound faded.",
-  "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
-  "theme": "ai_compute",
-  "by": "claude",
-  "date": "2026-11-24"
- },
- "LITZ@2026-11-24": {
-  "catalyst": "theme_move",
-  "why": "LITZ is a 2x short Lumentum (LITE) ETF; LITE fell as AI optical suppliers sold off with the chip pullback (the gold-futures headline is unrelated).",
-  "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
-  "theme": "ai_optical",
-  "by": "claude",
-  "date": "2026-11-24"
- },
- "MUZ@2026-11-24": {
-  "catalyst": "theme_move",
-  "why": "MUZ is a 2x short Micron (MU) ETF; memory stocks fell as the prior day's chip rebound reversed.",
-  "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
-  "theme": "memory_storage",
-  "by": "claude",
-  "date": "2026-11-24"
- },
- "SNDQ@2026-11-24": {
-  "catalyst": "theme_move",
-  "why": "SNDQ is a 2x short SanDisk (SNDK) ETF; SNDK fell about 10% as memory and storage stocks reversed the prior day's rally.",
-  "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
-  "theme": "memory_storage",
-  "by": "claude",
-  "date": "2026-11-24"
- },
- "SOXS@2026-11-24": {
-  "catalyst": "sector_move",
-  "why": "SOXS is a 3x bear semiconductor ETF; chip stocks fell as Nvidia's prior-day surge faded and traders piled into bearish chip bets. The rule's 'news' label just counted headlines about the ETF itself.",
-  "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
-  "by": "claude",
-  "date": "2026-11-24"
- },
- "THEME@2026-11-24": {
-  "proposed_theme": "none",
-  "members": [],
-  "why": "The flagged 'other' group (AXTQ, SOXS, BEZ) is not a trend: AXTQ and SOXS are inverse ETFs that rose as chip stocks fell, and BEZ is unrelated. The consumer_cyclical (KSS, DKS, CPNG) and healthcare groups are earnings reactions and the existing biotech theme, not new themes. Again suggest auto-excluding inverse/leveraged ETFs from mover stats.",
-  "by": "claude",
-  "date": "2026-11-24"
- },
- "AEHL@2026-11-27": {
-  "catalyst": "unknown",
-  "why": "Thin-float Chinese micro-cap (98% below its 52-week high, with a $100M shelf offering in place) spiked about 81% in the holiday half-session with no company news found; only top-gainer lists covered it.",
-  "lesson": "nothing visible beforehand: volume was a fraction of normal and there were no headlines in the prior week.",
-  "by": "claude",
-  "date": "2026-11-27"
- },
- "THEME@2026-11-27": {
-  "proposed_theme": "gold_miners",
-  "members": [
-   "EXK",
-   "EGO",
-   "AG",
-   "CDE",
-   "EQX",
-   "IAG",
-   "AUGO"
-  ],
-  "why": "Silver and gold miners rose together with the gold_miners theme (up about 9.5% this week); these look like missing members of the existing gold_miners theme (or a silver sub-theme for EXK, AG, CDE) rather than a new trend. ALM is a tungsten miner and doesn't belong. The tech group (AAOI, SIMO, INFQ, TTMI) is not one trend: AAOI looks like a missing ai_optical member, while SIMO (storage controllers), INFQ (quantum) and TTMI (circuit boards) are unrelated.",
-  "by": "claude",
-  "date": "2026-11-27"
- },
- "BEG@2026-11-30": {
-  "catalyst": "news",
-  "why": "Bloom Energy (BE) rose about 18% after UBS reiterated Buy ($350 target) on the November pullback and a $367M Quanta power deal came into focus; BEG (Leverage Shares) is a 2x long BE ETF, so it doubled that.",
-  "lesson": "Leveraged single-stock ETF: the move is just 2x BE's day; BE itself was down ~35% in a month (ai_power washout), no specific signal beforehand. Exclude leveraged ETFs from mover stats.",
-  "by": "claude",
-  "date": "2026-11-30"
- },
- "BEX@2026-11-30": {
-  "catalyst": "news",
-  "why": "Bloom Energy (BE) rose about 18% after UBS reiterated Buy ($350 target) on the November pullback and a $367M Quanta power deal came into focus; BEX (Tradr) is a 2x long BE ETF, so it doubled that.",
-  "lesson": "Leveraged single-stock ETF: the move is just 2x BE's day; BE itself was down ~35% in a month (ai_power washout), no specific signal beforehand. Exclude leveraged ETFs from mover stats.",
-  "by": "claude",
-  "date": "2026-11-30"
- },
- "SMMT@2026-11-30": {
-  "catalyst": "regulatory",
-  "theme": "biotech",
-  "why": "Summit Therapeutics nearly doubled after Phase 3 data showed its lung-cancer drug ivonescimab beating Keytruda.",
-  "lesson": "A Phase 3 readout was a known pending binary event, but timing wasn't flagged and SMMT was a laggard (rs_rank 6, -33% in a month, momentum gate failed).",
-  "by": "claude",
-  "date": "2026-11-30"
- },
- "THEME@2026-11-30": {
-  "proposed_theme": "none",
-  "members": [],
-  "why": "Neither flagged group is one trend: healthcare (SMMT, WGS, BLLN) is a trial readout plus unrelated names, and tech (LSCC, SIMO, CLS, FORM, VIAV) is the broad chip/AI-hardware rebound already covered by ai_compute, ai_optical and the proposed semi_equipment theme.",
-  "by": "claude",
-  "date": "2026-11-30"
- },
- "BEG@2026-12-01": {
-  "catalyst": "news",
-  "why": "Bloom Energy (BE) gapped and closed about 17% higher on a report that SpaceX plans a 4.3GW fuel-cell installation; BEG (Leverage Shares) is a 2x long BE ETF, so it roughly doubled that (the Kroger/Rubrik/Lundbeck headlines are false matches).",
-  "lesson": "Leveraged single-stock ETF: the move is just 2x BE's day. BE had the same setup yesterday (+18% on UBS) and was ~38% off a month earlier; no signal beforehand for a report-driven gap. Exclude leveraged ETFs from mover stats.",
-  "by": "claude",
-  "date": "2026-12-01"
- },
- "BEX@2026-12-01": {
-  "catalyst": "news",
-  "why": "Bloom Energy (BE) gapped and closed about 17% higher on a report that SpaceX plans a 4.3GW fuel-cell installation; BEX (Tradr) is a 2x long BE ETF, so it roughly doubled that (the Kroger/Rubrik/Lundbeck headlines are false matches).",
-  "lesson": "Leveraged single-stock ETF: the move is just 2x BE's day. BE had the same setup yesterday (+18% on UBS) and was ~38% off a month earlier; no signal beforehand for a report-driven gap. Exclude leveraged ETFs from mover stats.",
-  "by": "claude",
-  "date": "2026-12-01"
- },
- "FCEL@2026-12-01": {
-  "catalyst": "theme_move",
-  "why": "FuelCell Energy jumped about 24% in a fuel-cell sympathy rally after the SpaceX 4.3GW fuel-cell report lifted Bloom Energy; it was not earnings (results are scheduled for December 17, the headlines only announce the date).",
-  "lesson": "Nothing specific beforehand: rs_rank 89 but down 31% in a month, no momentum gate; it sat on the watch list via a wrong earnings estimate (Dec 2 vs actual Dec 17), so the 'hit' was luck.",
-  "theme": "ai_power",
-  "by": "claude",
-  "date": "2026-12-01"
- },
- "BNAI@2026-12-01": {
-  "catalyst": "news",
-  "why": "Brand Engagement Network, a tiny AI-chat stock already up ~150% in a month, spiked about 54% intraday after an 8-K raising its stake in Accelevate to 20% (about $1.3M total) — a small deal amplified by retail momentum.",
-  "lesson": "Visible only as speculative momentum (rs_rank 99, +154% in a month) on a microcap far from its high; not something the momentum gate would take.",
-  "by": "claude",
-  "date": "2026-12-01"
- },
- "SLGL@2026-12-01": {
-  "catalyst": "regulatory",
-  "why": "Sol-Gel extended its run on its Phase 3 Gorlin-syndrome trial win and a $15M warrant exercise, rising about 37% with no new company news today.",
-  "lesson": "Visible as follow-through: at a 52-week high, +182% in a month, 64x normal volume the day before; a post-trial biotech momentum chase, not a momentum-gate setup.",
-  "by": "claude",
-  "date": "2026-12-01"
- },
- "THEME@2026-12-01": {
-  "proposed_theme": "ai_power",
-  "members": [
-   "FCEL",
-   "MTZ",
-   "PRIM",
-   "POWL",
-   "STRL",
-   "SEI",
-   "LGN",
-   "FPS"
-  ],
-  "why": "Grid construction, electrical gear and on-site power names rose together on the SpaceX fuel-cell report and data-center power demand; they look like missing members of the existing ai_power theme rather than a new one (OUST is lidar and doesn't belong). The 'other' group is leveraged BE ETFs plus unrelated microcaps, and the tech group mixes power semis, PCB/optics and software — neither is one trend.",
-  "by": "claude",
-  "date": "2026-12-01"
- },
- "JEM@2026-12-02": {
-  "catalyst": "news",
-  "why": "707 Cayman, a Hong Kong microcap, extended a speculative run (up ~7x in a month after headlines that it is exploring a $50M AI-infrastructure deal and an expansion pilot) with a 52% gap and +128% close on retail momentum, not a fundamental event.",
-  "lesson": "Visible but not tradable for the bot: rs_rank 99, +376% in a month and 848x normal volume the day before, yet still 90% below its 52-week high, outside the universe and failing the momentum gate; a microcap pump continuation.",
-  "by": "claude",
-  "date": "2026-12-02"
- },
- "RETO@2026-12-02": {
-  "catalyst": "unknown",
-  "why": "ReTo Eco-Solutions, a beaten-down Chinese microcap that recently did a share consolidation, kept spiking after a reported ~676% one-day surge on Dec 1; the only headlines are generic top-gainer and unusual-volume lists, with no company announcement found.",
-  "lesson": "Nothing usable beforehand: rs_rank 1, 99.7% below its 52-week high, no momentum gate; the 0.0 gap alongside a +177% day suggests the bar data may be off, so treat this event with caution.",
-  "by": "claude",
-  "date": "2026-12-02"
- },
- "THEME@2026-12-02": {
-  "proposed_theme": null,
-  "members": [
-   "RETO",
-   "JEM",
-   "LFTO"
-  ],
-  "why": "Not a trend: RETO and JEM are unrelated speculative foreign microcaps and LFTO's jump was its Nov 12 earnings; the healthcare (WGS, CDNA, ELVN) and tech (INFQ, GTLB, PI, TXG, HNGE, BOX) groups are ~10% median moves across unrelated businesses, also not one theme. No new theme proposed.",
-  "by": "claude",
-  "date": "2026-12-02"
- }
+  "CRWV@2026-11-11": {
+    "catalyst": "earnings",
+    "why": "CoreWeave reported a Q3 revenue beat and raised its full-year outlook, easing financing fears and reviving the AI-compute trade.",
+    "lesson": "An earnings date was known, but the stock was 65% below its 52-week high, down 39% in a month, rs_rank 3 and failed the momentum gate, so only an earnings-far-from-high watch would have flagged it.",
+    "by": "claude",
+    "date": "2026-11-11"
+  },
+  "NBIL@2026-11-11": {
+    "catalyst": "theme_move",
+    "why": "NBIL is a 2x leveraged Nebius (NBIS) ETF; NBIS jumped as CoreWeave's beat lifted AI-cloud names ahead of Nebius's own results due Thursday.",
+    "lesson": "Leveraged single-stock ETF, not a company: the move is 2x the underlying NBIS, whose earnings were due the next day; the bot should exclude these from mover stats.",
+    "by": "claude",
+    "date": "2026-11-11"
+  },
+  "NEBX@2026-11-11": {
+    "catalyst": "theme_move",
+    "why": "NEBX is a 2x leveraged Nebius (NBIS) ETF; NBIS rallied on CoreWeave's beat-and-raise ahead of Nebius's Thursday earnings.",
+    "lesson": "Leveraged single-stock ETF duplicating NBIL; exclude from mover stats and track the underlying NBIS instead.",
+    "by": "claude",
+    "date": "2026-11-11"
+  },
+  "AXTX@2026-11-11": {
+    "catalyst": "sector_move",
+    "why": "AXTX is a 2x leveraged AXT Inc (AXTI) ETF; AXTI jumped about 23% in a broad tech rally with no company-specific news found (the evidence headlines about Austria's ATX index are a false match).",
+    "lesson": "Nothing visible beforehand; the ETF was down 69% in a month and the headline matcher confused AXTX with the ATX index.",
+    "by": "claude",
+    "date": "2026-11-11"
+  },
+  "THEME@2026-11-11": {
+    "proposed_theme": "ai_optical",
+    "members": [
+      "LITE",
+      "COHR",
+      "CIEN"
+    ],
+    "why": "Optical networking and transceiver suppliers for AI data centers moved together today on the AI-hardware rally; MPWR and TER in the flagged group are power/test names and don't belong.",
+    "by": "claude",
+    "date": "2026-11-11"
+  },
+  "NBIZ@2026-11-12": {
+    "catalyst": "earnings",
+    "why": "NBIZ is a 2x short Nebius (NBIS) ETF; NBIS fell roughly 18% after its Q3 report, when it trimmed its 2026 outlook to the low end of the range despite beating revenue estimates.",
+    "lesson": "The underlying NBIS had earnings due today (flagged in yesterday's NBIL/NEBX reads), but this is an inverse leveraged single-stock ETF, not a company; exclude these from mover stats.",
+    "by": "claude",
+    "date": "2026-11-12"
+  },
+  "SMCZ@2026-11-12": {
+    "catalyst": "regulatory",
+    "why": "SMCZ is a 2x short Super Micro (SMCI) ETF; SMCI fell about 11% on reports that the DOJ probe extends beyond its indicted co-founder.",
+    "lesson": "Nothing visible beforehand (no headlines in the prior week); inverse leveraged ETF whose -95% distance from the 52-week high is decay, not a setup, so exclude it.",
+    "by": "claude",
+    "date": "2026-11-12"
+  },
+  "LFTO@2026-11-13": {
+    "catalyst": "earnings",
+    "why": "Liftoff Mobile gapped up 27% after its Q3 results (8-K filed Nov 12) beat estimates, and BTIG raised its price target to $31.",
+    "lesson": "The results were filed the evening before with volume already 1.8x normal, but LFTO sits outside the bot's universe (no rs_rank) and was 13% down over 3 months, so the bot could not have traded it.",
+    "by": "claude",
+    "date": "2026-11-13"
+  },
+  "MOD@2026-11-13": {
+    "catalyst": "mna",
+    "why": "Modine gapped up 34% on reports that Samsung Electronics is in talks to buy the data-center cooling maker.",
+    "lesson": "Nothing visible beforehand: MOD was rs_rank 10, down 33% in a month, 64% below its 52-week high and failed the momentum gate; takeover talk can't be anticipated.",
+    "by": "claude",
+    "date": "2026-11-13"
+  },
+  "NBIZ@2026-11-13": {
+    "catalyst": "theme_move",
+    "why": "NBIZ is a 2x short Nebius (NBIS) ETF; NBIS slid again as AI-compute stocks sold off on reports that Nvidia CEO Jensen Huang is resigning, on top of Nebius's trimmed outlook from Thursday's results.",
+    "lesson": "Inverse leveraged single-stock ETF (a -99% distance from the 52-week high is decay, not a setup) and a second straight day on the list; exclude these from mover stats.",
+    "by": "claude",
+    "date": "2026-11-13"
+  },
+  "OFRM@2026-11-16": {
+    "catalyst": "unknown",
+    "why": "Once Upon a Farm rebounded about 21% intraday (flat open) after a roughly 44% one-month slide on its choking-hazard recall and cut Q3 outlook; no fresh company news found, only a Barclays target cut to $11 and law-firm investor notices, so this reads as an oversold relief bounce.",
+    "lesson": "nothing visible beforehand beyond a deeply beaten-down recent IPO (down 44% in a month, momentum gate failed, volume 1.7x normal); not a setup the momentum bot targets.",
+    "by": "claude",
+    "date": "2026-11-16"
+  },
+  "SLS@2026-11-17": {
+    "catalyst": "news",
+    "why": "SELLAS gapped up about 220% after reporting positive Phase 3 REGAL results for its AML cancer vaccine galinpepimut-S, which cut the risk of death by about 41%.",
+    "lesson": "Only a known pending Phase 3 readout was visible; the stock was down 25% in a month, 53% below its high and failed the momentum gate, so price data gave no signal.",
+    "theme": "biotech",
+    "by": "claude",
+    "date": "2026-11-17"
+  },
+  "THEME@2026-11-18": {
+    "proposed_theme": "cybersecurity",
+    "members": [
+      "NTSK",
+      "SAIL",
+      "AKAM",
+      "FSLY",
+      "FROG"
+    ],
+    "why": "Security and edge/delivery-infrastructure software names moved together with the cybersecurity theme (the only theme up this week); they look like missing members of the existing cybersecurity theme rather than a new trend. The healthcare group (WGS, WRBY, SYRE) spans genomics, eyewear and biotech and is not one trend.",
+    "by": "claude",
+    "date": "2026-11-18"
+  },
+  "INSM@2026-11-19": {
+    "catalyst": "mna",
+    "why": "Insmed jumped about 21% after Bloomberg reported Sanofi is weighing a takeover bid for the respiratory drugmaker and its Brinsupri franchise to offset Dupixent's patent cliff.",
+    "lesson": "Nothing visible beforehand: RS rank 10, failed the momentum gate, 44% below its 52-week high; a deal-rumor jump the momentum bot cannot target (M&A jumps here have faded on average over 5-20 days).",
+    "by": "claude",
+    "date": "2026-11-19"
+  },
+  "UVIX@2026-11-19": {
+    "catalyst": "market_move",
+    "why": "UVIX is a 2x long VIX-futures ETF; it rose about 24% as the VIX jumped roughly 16% to the high 20s in a tech-led selloff with the S&P 500 down about 2%. The captured headlines (TVS family dispute) are unrelated noise.",
+    "lesson": "Leveraged volatility ETF (an -83% distance from the high is decay, not a setup); exclude these from mover stats like the inverse single-stock ETFs.",
+    "by": "claude",
+    "date": "2026-11-19"
+  },
+  "AAOZ@2026-11-20": {
+    "catalyst": "theme_move",
+    "why": "AAOZ is a 2x short Applied Optoelectronics (AAOI) ETF; AAOI fell as AI-hardware and optical names sold off with the Nasdaq down about 5%.",
+    "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+    "theme": "ai_optical",
+    "by": "claude",
+    "date": "2026-11-20"
+  },
+  "BEZ@2026-11-20": {
+    "catalyst": "mna",
+    "why": "Berentzen-Gruppe rose 30% after Sazerac raised its takeover offer to EUR 6.65 per share and dropped the minimum acceptance threshold.",
+    "lesson": "A prior takeover offer was already public (5 headlines in the week), so a bump was possible but not predictable; BEZ is outside the bot's universe.",
+    "by": "claude",
+    "date": "2026-11-20"
+  },
+  "BMNZ@2026-11-20": {
+    "catalyst": "theme_move",
+    "why": "BMNZ is a 2x short BitMine Immersion (BMNR) ETF; BMNR fell about 14% as crypto-linked stocks joined the broad risk-off selloff.",
+    "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+    "theme": "crypto",
+    "by": "claude",
+    "date": "2026-11-20"
+  },
+  "DAMD@2026-11-20": {
+    "catalyst": "theme_move",
+    "why": "DAMD is a 2x short AMD ETF; AMD fell with the AI-chip rout as Nvidia's SEC accounting probe deepened the selloff.",
+    "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+    "theme": "ai_compute",
+    "by": "claude",
+    "date": "2026-11-20"
+  },
+  "IREZ@2026-11-20": {
+    "catalyst": "theme_move",
+    "why": "IREZ is a 2x short IREN ETF; the AI neocloud miner fell with the AI-compute selloff.",
+    "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+    "theme": "ai_compute",
+    "by": "claude",
+    "date": "2026-11-20"
+  },
+  "LITZ@2026-11-20": {
+    "catalyst": "theme_move",
+    "why": "LITZ is a 2x short Lumentum (LITE) ETF; LITE fell as optical suppliers for AI data centers sold off.",
+    "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+    "theme": "ai_optical",
+    "by": "claude",
+    "date": "2026-11-20"
+  },
+  "MUZ@2026-11-20": {
+    "catalyst": "theme_move",
+    "why": "MUZ is a 2x short Micron (MU) ETF; memory-chip stocks crashed as part of the AI-hardware rout.",
+    "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+    "theme": "memory_storage",
+    "by": "claude",
+    "date": "2026-11-20"
+  },
+  "NBIZ@2026-11-20": {
+    "catalyst": "theme_move",
+    "why": "NBIZ is a 2x short Nebius (NBIS) ETF; NBIS slid for another day as AI-compute stocks sold off.",
+    "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+    "theme": "ai_compute",
+    "by": "claude",
+    "date": "2026-11-20"
+  },
+  "NVD@2026-11-20": {
+    "catalyst": "regulatory",
+    "why": "NVD is a 2x short Nvidia ETF; NVDA fell about 13-14% after an SEC accounting probe was reported, deepening the AI selloff that took the Nasdaq down about 5%. The rule's 'earnings' label came from stale results headlines.",
+    "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+    "theme": "ai_compute",
+    "by": "claude",
+    "date": "2026-11-20"
+  },
+  "NVDQ@2026-11-20": {
+    "catalyst": "regulatory",
+    "why": "NVDQ is a 2x inverse Nvidia ETF; NVDA fell about 13-14% on the reported SEC accounting probe amid the AI selloff.",
+    "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+    "theme": "ai_compute",
+    "by": "claude",
+    "date": "2026-11-20"
+  },
+  "SKDD@2026-11-20": {
+    "catalyst": "theme_move",
+    "why": "SKDD is a 2x short SK Hynix ETF; SK Hynix fell as memory-chip stocks crashed in the AI-hardware rout.",
+    "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+    "theme": "memory_storage",
+    "by": "claude",
+    "date": "2026-11-20"
+  },
+  "SNDQ@2026-11-20": {
+    "catalyst": "theme_move",
+    "why": "SNDQ is a 2x short SanDisk (SNDK) ETF; SNDK fell as memory and storage stocks crashed.",
+    "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+    "theme": "memory_storage",
+    "by": "claude",
+    "date": "2026-11-20"
+  },
+  "SOXS@2026-11-20": {
+    "catalyst": "sector_move",
+    "why": "SOXS is a 3x bear semiconductor ETF; chip stocks plunged with Nvidia's drop and the Nasdaq's roughly 5% fall. The rule's 'index' label came from a market-commentary headline, not an index change.",
+    "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+    "by": "claude",
+    "date": "2026-11-20"
+  },
+  "UVIX@2026-11-20": {
+    "catalyst": "market_move",
+    "why": "UVIX is a 2x long VIX-futures ETF; it rose about 28% as volatility spiked in a second day of the tech-led selloff. The captured TVS-family headline is unrelated noise.",
+    "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+    "by": "claude",
+    "date": "2026-11-20"
+  },
+  "THEME@2026-11-20": {
+    "proposed_theme": "none",
+    "members": [],
+    "why": "The flagged 'other' group (IREZ, NBIZ, AAOZ, SOXS, SNDQ, LITZ, BMNZ, MUZ, UVIX, NVD, NVDQ, DAMD, SKDD, SMCZ) is not a new trend: it is inverse/volatility ETFs rising in the AI-hardware selloff (Nasdaq about -5%, NVDA about -14% on an SEC accounting probe). BEZ is an unrelated takeover. Suggest auto-excluding inverse and leveraged ETFs from the mover list.",
+    "by": "claude",
+    "date": "2026-11-20"
+  },
+  "NVDA@2026-11-23": {
+    "catalyst": "news",
+    "why": "Nvidia jumped about 31%, its biggest one-day gain since 2003, after the board reinstated Jensen Huang as CEO, reversing last week's selloff and lifting the Nasdaq about 6%.",
+    "lesson": "Nothing visible beforehand: the reinstatement was a weekend surprise; NVDA was RS rank 8, 41% down in a month and failed the momentum gate.",
+    "by": "claude",
+    "date": "2026-11-23"
+  },
+  "NVDL@2026-11-23": {
+    "catalyst": "news",
+    "why": "NVDL is a 2x long Nvidia ETF; it rose about 62% as NVDA jumped 31% on Jensen Huang's reinstatement as CEO.",
+    "lesson": "Nothing visible beforehand; it is a leveraged mirror of NVDA. Leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the inverse ETF reads.",
+    "theme": "ai_compute",
+    "by": "claude",
+    "date": "2026-11-23"
+  },
+  "NVDU@2026-11-23": {
+    "catalyst": "news",
+    "why": "NVDU is a 2x long Nvidia ETF; it rose about 61% as NVDA jumped 31% on Jensen Huang's reinstatement as CEO.",
+    "lesson": "Nothing visible beforehand; it is a leveraged mirror of NVDA. Leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the inverse ETF reads.",
+    "theme": "ai_compute",
+    "by": "claude",
+    "date": "2026-11-23"
+  },
+  "NVDX@2026-11-23": {
+    "catalyst": "news",
+    "why": "NVDX is a 2x long Nvidia ETF; it rose about 63% as NVDA jumped 31% on Jensen Huang's reinstatement as CEO. The rule's 'market_move' label only reflects SPY's rally.",
+    "lesson": "Nothing visible beforehand; it is a leveraged mirror of NVDA. Leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the inverse ETF reads.",
+    "theme": "ai_compute",
+    "by": "claude",
+    "date": "2026-11-23"
+  },
+  "CRWV@2026-11-23": {
+    "catalyst": "theme_move",
+    "why": "CoreWeave rose about 22% as AI-compute names rebounded on Nvidia's CEO reinstatement; the 'index' label came from a market-rally headline, not an index change.",
+    "lesson": "Nothing visible beforehand: RS rank 4, 54% down in three months, failed the momentum gate; a relief rally from a beaten-down theme.",
+    "by": "claude",
+    "date": "2026-11-23"
+  },
+  "NBIS@2026-11-23": {
+    "catalyst": "theme_move",
+    "why": "Nebius rose about 20% in the AI-compute rebound after Nvidia reinstated Jensen Huang; the 'earnings' label came from a stale Q3 headline.",
+    "lesson": "Nothing visible beforehand: RS rank 35, 49% down in a month, failed the momentum gate.",
+    "by": "claude",
+    "date": "2026-11-23"
+  },
+  "IREN@2026-11-23": {
+    "catalyst": "theme_move",
+    "why": "IREN rose about 24% in the AI-compute rebound after Nvidia reinstated Jensen Huang; the analyst price-target headline was incidental.",
+    "lesson": "Nothing visible beforehand: RS rank 1, 54% down in a month, failed the momentum gate.",
+    "by": "claude",
+    "date": "2026-11-23"
+  },
+  "APLD@2026-11-23": {
+    "catalyst": "theme_move",
+    "why": "Applied Digital rose about 20% in the AI-compute rebound after Nvidia reinstated Jensen Huang; the hyperscaler-lease headline could not be confirmed as new today.",
+    "lesson": "Nothing visible beforehand: RS rank 7, 40% down in a month, failed the momentum gate.",
+    "by": "claude",
+    "date": "2026-11-23"
+  },
+  "CRDO@2026-11-23": {
+    "catalyst": "theme_move",
+    "why": "Credo rose about 23% as AI networking chips rebounded with Nvidia; the 'analyst' label came from a generic forecast page, not a rating change.",
+    "lesson": "Nothing visible beforehand: RS rank 12, 39% down in a month, failed the momentum gate.",
+    "by": "claude",
+    "date": "2026-11-23"
+  },
+  "ALAB@2026-11-23": {
+    "catalyst": "theme_move",
+    "why": "Astera Labs rose about 23% as AI connectivity chips rebounded with Nvidia; the 'earnings' label came from a stale Q3 headline.",
+    "lesson": "Nothing visible beforehand: RS rank 86 but 30% down in a month and failed the momentum gate.",
+    "by": "claude",
+    "date": "2026-11-23"
+  },
+  "DELL@2026-11-23": {
+    "catalyst": "theme_move",
+    "why": "Dell rose about 20% in the AI-hardware rebound the day before its earnings report (due Nov 24), with AI-server demand in focus.",
+    "lesson": "Visible: DELL was on the watch list (earnings due, 40%+ below its 52-week high) and scored a hit, though the move came from the market-wide rebound rather than the report itself.",
+    "by": "claude",
+    "date": "2026-11-23"
+  },
+  "AXTI@2026-11-23": {
+    "catalyst": "theme_move",
+    "why": "AXT rose about 24% as AI optical and compound-semiconductor names rebounded with Nvidia; the 'earnings' label came from a valuation article.",
+    "lesson": "Nothing visible beforehand: RS rank 99 but 41% down in a month and failed the momentum gate.",
+    "by": "claude",
+    "date": "2026-11-23"
+  },
+  "AEHR@2026-11-23": {
+    "catalyst": "sector_move",
+    "why": "Aehr rose about 22% as semiconductor test and equipment stocks rebounded with Nvidia; the 'earnings' label came from an older results headline.",
+    "lesson": "Nothing visible beforehand: RS rank 98 but 28% down in a month, 73% below its high, failed the momentum gate.",
+    "by": "claude",
+    "date": "2026-11-23"
+  },
+  "ASX@2026-11-23": {
+    "catalyst": "sector_move",
+    "why": "ASE Technology rose about 21% as chip packaging and semiconductor stocks rebounded with Nvidia; the 'earnings' label came from Australian Securities Exchange (ASX:) headlines about other companies, a ticker collision.",
+    "lesson": "Nothing visible beforehand: RS rank 90 but 30% down in a month, failed the momentum gate; the rule should ignore 'ASX:' exchange prefixes for this ticker.",
+    "by": "claude",
+    "date": "2026-11-23"
+  },
+  "MXL@2026-11-23": {
+    "catalyst": "sector_move",
+    "why": "MaxLinear rose about 21% as semiconductor stocks rebounded broadly after Nvidia reinstated Jensen Huang.",
+    "lesson": "Nothing visible beforehand: RS rank 99 but 37% down in a month, failed the momentum gate.",
+    "by": "claude",
+    "date": "2026-11-23"
+  },
+  "NVTS@2026-11-23": {
+    "catalyst": "sector_move",
+    "why": "Navitas rose about 21% as semiconductor stocks rebounded broadly after Nvidia reinstated Jensen Huang.",
+    "lesson": "Nothing visible beforehand: 28% down in a month, 82% below its high, failed the momentum gate.",
+    "by": "claude",
+    "date": "2026-11-23"
+  },
+  "SITM@2026-11-23": {
+    "catalyst": "sector_move",
+    "why": "SiTime rose about 21% as semiconductor stocks rebounded with Nvidia; the Rosenblatt note only reiterated an existing Buy and target.",
+    "lesson": "Nothing visible beforehand: RS rank 76, 22% down in a month, failed the momentum gate.",
+    "by": "claude",
+    "date": "2026-11-23"
+  },
+  "KYMR@2026-11-23": {
+    "catalyst": "news",
+    "why": "Kymera rose about 30% on upbeat KT-621 atopic dermatitis trial data, followed by price-target raises from Truist and Stifel; the analyst notes reacted to the data.",
+    "lesson": "Nothing visible in price (failed the momentum gate, RS rank 92); only a pending trial readout and 4 headlines in the prior week.",
+    "by": "claude",
+    "date": "2026-11-23"
+  },
+  "THEME@2026-11-23": {
+    "proposed_theme": "semi_equipment",
+    "members": [
+      "AMAT",
+      "LRCX",
+      "KLAC",
+      "ONTO",
+      "CAMT",
+      "FORM",
+      "COHU",
+      "KLIC",
+      "UCTT",
+      "MKSI",
+      "NVMI",
+      "TER",
+      "AEHR",
+      "AEIS"
+    ],
+    "why": "Wafer-fab, test and process-equipment makers form a recurring group with no theme yet; today they rose together in the broad chip rebound after Nvidia reinstated Jensen Huang, so the move itself was market-wide. The industrials group (PRIM, STRL, MTZ, MYRG, IESC, POWL, AGX, FIX, NVT) looks like missing ai_power data-center builders rather than a new theme; NVDX/NVDL/NVDU are 2x Nvidia ETFs, and the other sector groups are general rebound.",
+    "by": "claude",
+    "date": "2026-11-23"
+  },
+  "AXTQ@2026-11-24": {
+    "catalyst": "theme_move",
+    "why": "AXTQ is a 2x short AXT Inc (AXTI) ETF; the optical-substrate maker fell about 16% as AI-hardware stocks gave back the prior day's Nvidia-led rebound.",
+    "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+    "theme": "ai_optical",
+    "by": "claude",
+    "date": "2026-11-24"
+  },
+  "IREZ@2026-11-24": {
+    "catalyst": "theme_move",
+    "why": "IREZ is a 2x short IREN ETF; IREN and other AI neocloud/miner names fell as the prior day's Nvidia rebound faded.",
+    "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+    "theme": "ai_compute",
+    "by": "claude",
+    "date": "2026-11-24"
+  },
+  "LITZ@2026-11-24": {
+    "catalyst": "theme_move",
+    "why": "LITZ is a 2x short Lumentum (LITE) ETF; LITE fell as AI optical suppliers sold off with the chip pullback (the gold-futures headline is unrelated).",
+    "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+    "theme": "ai_optical",
+    "by": "claude",
+    "date": "2026-11-24"
+  },
+  "MUZ@2026-11-24": {
+    "catalyst": "theme_move",
+    "why": "MUZ is a 2x short Micron (MU) ETF; memory stocks fell as the prior day's chip rebound reversed.",
+    "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+    "theme": "memory_storage",
+    "by": "claude",
+    "date": "2026-11-24"
+  },
+  "SNDQ@2026-11-24": {
+    "catalyst": "theme_move",
+    "why": "SNDQ is a 2x short SanDisk (SNDK) ETF; SNDK fell about 10% as memory and storage stocks reversed the prior day's rally.",
+    "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+    "theme": "memory_storage",
+    "by": "claude",
+    "date": "2026-11-24"
+  },
+  "SOXS@2026-11-24": {
+    "catalyst": "sector_move",
+    "why": "SOXS is a 3x bear semiconductor ETF; chip stocks fell as Nvidia's prior-day surge faded and traders piled into bearish chip bets. The rule's 'news' label just counted headlines about the ETF itself.",
+    "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF (distance from the 52-week high is decay, not a setup); exclude it from mover stats like the earlier inverse single-stock ETF reads.",
+    "by": "claude",
+    "date": "2026-11-24"
+  },
+  "THEME@2026-11-24": {
+    "proposed_theme": "none",
+    "members": [],
+    "why": "The flagged 'other' group (AXTQ, SOXS, BEZ) is not a trend: AXTQ and SOXS are inverse ETFs that rose as chip stocks fell, and BEZ is unrelated. The consumer_cyclical (KSS, DKS, CPNG) and healthcare groups are earnings reactions and the existing biotech theme, not new themes. Again suggest auto-excluding inverse/leveraged ETFs from mover stats.",
+    "by": "claude",
+    "date": "2026-11-24"
+  },
+  "AEHL@2026-11-27": {
+    "catalyst": "unknown",
+    "why": "Thin-float Chinese micro-cap (98% below its 52-week high, with a $100M shelf offering in place) spiked about 81% in the holiday half-session with no company news found; only top-gainer lists covered it.",
+    "lesson": "nothing visible beforehand: volume was a fraction of normal and there were no headlines in the prior week.",
+    "by": "claude",
+    "date": "2026-11-27"
+  },
+  "THEME@2026-11-27": {
+    "proposed_theme": "gold_miners",
+    "members": [
+      "EXK",
+      "EGO",
+      "AG",
+      "CDE",
+      "EQX",
+      "IAG",
+      "AUGO"
+    ],
+    "why": "Silver and gold miners rose together with the gold_miners theme (up about 9.5% this week); these look like missing members of the existing gold_miners theme (or a silver sub-theme for EXK, AG, CDE) rather than a new trend. ALM is a tungsten miner and doesn't belong. The tech group (AAOI, SIMO, INFQ, TTMI) is not one trend: AAOI looks like a missing ai_optical member, while SIMO (storage controllers), INFQ (quantum) and TTMI (circuit boards) are unrelated.",
+    "by": "claude",
+    "date": "2026-11-27"
+  },
+  "BEG@2026-11-30": {
+    "catalyst": "news",
+    "why": "Bloom Energy (BE) rose about 18% after UBS reiterated Buy ($350 target) on the November pullback and a $367M Quanta power deal came into focus; BEG (Leverage Shares) is a 2x long BE ETF, so it doubled that.",
+    "lesson": "Leveraged single-stock ETF: the move is just 2x BE's day; BE itself was down ~35% in a month (ai_power washout), no specific signal beforehand. Exclude leveraged ETFs from mover stats.",
+    "by": "claude",
+    "date": "2026-11-30"
+  },
+  "BEX@2026-11-30": {
+    "catalyst": "news",
+    "why": "Bloom Energy (BE) rose about 18% after UBS reiterated Buy ($350 target) on the November pullback and a $367M Quanta power deal came into focus; BEX (Tradr) is a 2x long BE ETF, so it doubled that.",
+    "lesson": "Leveraged single-stock ETF: the move is just 2x BE's day; BE itself was down ~35% in a month (ai_power washout), no specific signal beforehand. Exclude leveraged ETFs from mover stats.",
+    "by": "claude",
+    "date": "2026-11-30"
+  },
+  "SMMT@2026-11-30": {
+    "catalyst": "regulatory",
+    "theme": "biotech",
+    "why": "Summit Therapeutics nearly doubled after Phase 3 data showed its lung-cancer drug ivonescimab beating Keytruda.",
+    "lesson": "A Phase 3 readout was a known pending binary event, but timing wasn't flagged and SMMT was a laggard (rs_rank 6, -33% in a month, momentum gate failed).",
+    "by": "claude",
+    "date": "2026-11-30"
+  },
+  "THEME@2026-11-30": {
+    "proposed_theme": "none",
+    "members": [],
+    "why": "Neither flagged group is one trend: healthcare (SMMT, WGS, BLLN) is a trial readout plus unrelated names, and tech (LSCC, SIMO, CLS, FORM, VIAV) is the broad chip/AI-hardware rebound already covered by ai_compute, ai_optical and the proposed semi_equipment theme.",
+    "by": "claude",
+    "date": "2026-11-30"
+  },
+  "BEG@2026-12-01": {
+    "catalyst": "news",
+    "why": "Bloom Energy (BE) gapped and closed about 17% higher on a report that SpaceX plans a 4.3GW fuel-cell installation; BEG (Leverage Shares) is a 2x long BE ETF, so it roughly doubled that (the Kroger/Rubrik/Lundbeck headlines are false matches).",
+    "lesson": "Leveraged single-stock ETF: the move is just 2x BE's day. BE had the same setup yesterday (+18% on UBS) and was ~38% off a month earlier; no signal beforehand for a report-driven gap. Exclude leveraged ETFs from mover stats.",
+    "by": "claude",
+    "date": "2026-12-01"
+  },
+  "BEX@2026-12-01": {
+    "catalyst": "news",
+    "why": "Bloom Energy (BE) gapped and closed about 17% higher on a report that SpaceX plans a 4.3GW fuel-cell installation; BEX (Tradr) is a 2x long BE ETF, so it roughly doubled that (the Kroger/Rubrik/Lundbeck headlines are false matches).",
+    "lesson": "Leveraged single-stock ETF: the move is just 2x BE's day. BE had the same setup yesterday (+18% on UBS) and was ~38% off a month earlier; no signal beforehand for a report-driven gap. Exclude leveraged ETFs from mover stats.",
+    "by": "claude",
+    "date": "2026-12-01"
+  },
+  "FCEL@2026-12-01": {
+    "catalyst": "theme_move",
+    "why": "FuelCell Energy jumped about 24% in a fuel-cell sympathy rally after the SpaceX 4.3GW fuel-cell report lifted Bloom Energy; it was not earnings (results are scheduled for December 17, the headlines only announce the date).",
+    "lesson": "Nothing specific beforehand: rs_rank 89 but down 31% in a month, no momentum gate; it sat on the watch list via a wrong earnings estimate (Dec 2 vs actual Dec 17), so the 'hit' was luck.",
+    "theme": "ai_power",
+    "by": "claude",
+    "date": "2026-12-01"
+  },
+  "BNAI@2026-12-01": {
+    "catalyst": "news",
+    "why": "Brand Engagement Network, a tiny AI-chat stock already up ~150% in a month, spiked about 54% intraday after an 8-K raising its stake in Accelevate to 20% (about $1.3M total) — a small deal amplified by retail momentum.",
+    "lesson": "Visible only as speculative momentum (rs_rank 99, +154% in a month) on a microcap far from its high; not something the momentum gate would take.",
+    "by": "claude",
+    "date": "2026-12-01"
+  },
+  "SLGL@2026-12-01": {
+    "catalyst": "regulatory",
+    "why": "Sol-Gel extended its run on its Phase 3 Gorlin-syndrome trial win and a $15M warrant exercise, rising about 37% with no new company news today.",
+    "lesson": "Visible as follow-through: at a 52-week high, +182% in a month, 64x normal volume the day before; a post-trial biotech momentum chase, not a momentum-gate setup.",
+    "by": "claude",
+    "date": "2026-12-01"
+  },
+  "THEME@2026-12-01": {
+    "proposed_theme": "ai_power",
+    "members": [
+      "FCEL",
+      "MTZ",
+      "PRIM",
+      "POWL",
+      "STRL",
+      "SEI",
+      "LGN",
+      "FPS"
+    ],
+    "why": "Grid construction, electrical gear and on-site power names rose together on the SpaceX fuel-cell report and data-center power demand; they look like missing members of the existing ai_power theme rather than a new one (OUST is lidar and doesn't belong). The 'other' group is leveraged BE ETFs plus unrelated microcaps, and the tech group mixes power semis, PCB/optics and software — neither is one trend.",
+    "by": "claude",
+    "date": "2026-12-01"
+  },
+  "JEM@2026-12-02": {
+    "catalyst": "news",
+    "why": "707 Cayman, a Hong Kong microcap, extended a speculative run (up ~7x in a month after headlines that it is exploring a $50M AI-infrastructure deal and an expansion pilot) with a 52% gap and +128% close on retail momentum, not a fundamental event.",
+    "lesson": "Visible but not tradable for the bot: rs_rank 99, +376% in a month and 848x normal volume the day before, yet still 90% below its 52-week high, outside the universe and failing the momentum gate; a microcap pump continuation.",
+    "by": "claude",
+    "date": "2026-12-02"
+  },
+  "RETO@2026-12-02": {
+    "catalyst": "unknown",
+    "why": "ReTo Eco-Solutions, a beaten-down Chinese microcap that recently did a share consolidation, kept spiking after a reported ~676% one-day surge on Dec 1; the only headlines are generic top-gainer and unusual-volume lists, with no company announcement found.",
+    "lesson": "Nothing usable beforehand: rs_rank 1, 99.7% below its 52-week high, no momentum gate; the 0.0 gap alongside a +177% day suggests the bar data may be off, so treat this event with caution.",
+    "by": "claude",
+    "date": "2026-12-02"
+  },
+  "THEME@2026-12-02": {
+    "proposed_theme": null,
+    "members": [
+      "RETO",
+      "JEM",
+      "LFTO"
+    ],
+    "why": "Not a trend: RETO and JEM are unrelated speculative foreign microcaps and LFTO's jump was its Nov 12 earnings; the healthcare (WGS, CDNA, ELVN) and tech (INFQ, GTLB, PI, TXG, HNGE, BOX) groups are ~10% median moves across unrelated businesses, also not one theme. No new theme proposed.",
+    "by": "claude",
+    "date": "2026-12-02"
+  }
 }

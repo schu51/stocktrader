@@ -563,5 +563,47 @@
     "why": "Not a trend: RETO and JEM are unrelated speculative foreign microcaps and LFTO's jump was its Nov 12 earnings; the healthcare (WGS, CDNA, ELVN) and tech (INFQ, GTLB, PI, TXG, HNGE, BOX) groups are ~10% median moves across unrelated businesses, also not one theme. No new theme proposed.",
     "by": "claude",
     "date": "2026-12-02"
+  },
+  "IONQ@2026-12-03": {
+    "catalyst": "theme_move",
+    "why": "IonQ rose about 20% as quantum stocks rallied together on an NSA post-quantum encryption warning (echoed by Cloudflare's CEO), extending a week-long rebound in the group; the 'earnings' label came from a headline revisiting Q3 results, not a new report.",
+    "lesson": "Visible as a hot theme: quantum peers were up ~38% in a week (theme_heat 0.378, the theme_hot pattern), but rs_rank 15, 61% below its high and no momentum gate, so the bot's rules would not take it.",
+    "by": "claude",
+    "date": "2026-12-03"
+  },
+  "IONL@2026-12-03": {
+    "catalyst": "theme_move",
+    "why": "GraniteShares 2x long IONQ ETF, so it roughly doubled IonQ's ~20% quantum-rally day (the headlines are only quote and option-chain pages).",
+    "lesson": "Leveraged single-stock ETF: the move is just 2x IONQ; nothing of its own beforehand — exclude leveraged ETFs from mover stats.",
+    "by": "claude",
+    "date": "2026-12-03"
+  },
+  "IONX@2026-12-03": {
+    "catalyst": "theme_move",
+    "why": "Defiance 2x long IONQ ETF, so it roughly doubled IonQ's ~20% quantum-rally day; the 'contract' label came from a false-match Inox India headline.",
+    "lesson": "Leveraged single-stock ETF: the move is just 2x IONQ; nothing of its own beforehand — exclude leveraged ETFs from mover stats.",
+    "by": "claude",
+    "date": "2026-12-03"
+  },
+  "NTSK@2026-12-03": {
+    "catalyst": "earnings",
+    "why": "Netskope reported better-than-expected Q3 results after the Dec 2 close (8-K item 2.02), drew raised analyst targets, and gapped ~11% to close ~31% higher at a record as security stocks also caught a bid from the post-quantum encryption warning.",
+    "lesson": "Clearly visible: rs_rank 99, momentum gate passed, 3% from its high, +29% in a month, 2.2x volume the day before and earnings due — a textbook earnings_leader setup, yet it was not on the watch list, so check the earnings-date source for recent IPOs.",
+    "theme": "cybersecurity",
+    "by": "claude",
+    "date": "2026-12-03"
+  },
+  "THEME@2026-12-03": {
+    "proposed_theme": "cybersecurity",
+    "members": [
+      "NTSK",
+      "CHKP",
+      "FFIV",
+      "SAIL",
+      "FSLY"
+    ],
+    "why": "Security and network-security names rose together on the NSA post-quantum encryption warning plus Netskope's beat; they look like missing members of the existing cybersecurity theme rather than a new one (INFQ fits quantum). The rest of the tech group (LSCC, NXPI, MCHP, SAIC, IBM) is mixed semis/services, and the 'other' group is just leveraged ETFs (2x IONQ and 2x AXTI), not a trend.",
+    "by": "claude",
+    "date": "2026-12-03"
   }
 }

@@ -1,0 +1,29 @@
+{
+  "agent": "thesis_strategy",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T22:38:40+00:00",
+  "status": "green",
+  "headline": "cap98_tight passes every backtest gate for a second straight night (PF 1.59 vs 1.35, DD -14.6% vs -18.8%) but no rule set, champion included, has a single forward trade yet, so nothing can start a promotion streak.",
+  "calls": [
+    {
+      "subject": "challenger:cap98_tight",
+      "direction": "neutral",
+      "horizon_days": 20,
+      "confidence": "low",
+      "evidence": [
+        "eval_latest.json:tournament.challengers.cap98_tight.gates",
+        "eval_latest.json:tournament.challengers.cap98_tight.forward",
+        "eval_history.json:2026-11-30..2026-12-03"
+      ],
+      "why": "best backtest on PF and drawdown and steadier the last two nights, but it cannot start a streak until the forward window collects 15 trades, which the shut SPY filter is preventing."
+    }
+  ],
+  "notes": [
+    "No change to challengers.json: no 10-eval PF-gate failure of 0.3+ (be3 0.29, spy1 0.21), no errors, list full at 11, no untested weakness with 10+ trades (stop_gapped 8, sleeve 4).",
+    "Live: 0 closed today; still 1 closed trade under sma200_exit. Account behind SPY over 30d (-2.8% vs -1.7%) but ahead since 2026-11-12 (-1.4% vs -2.7%, lead 1.9pt -> 1.4pt); rollback_watch not watching/triggered at 16 trading days. Drawdown -9.4% from peak.",
+    "Tracking gap narrowed to -2.5pt; same-window and matched-trade comparisons still point to period/rules, not execution. Stop fills: median -0.1%, 8 of 10 recorded.",
+    "Crossovers vs champion: death_cross_exit PF 1.32 / DD -18.8% (trails slightly); sma50_exit PF 1.27 / DD -17.5% / win 57% vs 59%; golden20 PF 1.65 on 72 trades, PF 0.50 ex-best-5 (concentrated). Share closed within 3 days per challenger is still not reported by daily_eval.py.",
+    "spy3 fails second-half PF (1.37 vs 1.46) plus forward; risk40 only +0.01 PF over champion.",
+    "Theses: 5 active, validated 2026-11-28 (re-check due by 2026-12-06); macro_brief clean. No proposal or rollback PR needed."
+  ]
+}

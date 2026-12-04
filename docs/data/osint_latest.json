@@ -1,12 +1,12 @@
 {
- "date": "2026-12-03",
- "generated_at": "2026-12-03T13:02:05+00:00",
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T13:01:51+00:00",
  "window_days": 4,
  "covered": 31,
- "with_signals": 11,
+ "with_signals": 12,
  "summary": {
   "headline": "OSINT: 5 companies with new signals",
-  "summary": "ETON -1: Heavy discretionary insider selling: $6,545,913 outside 10b5-1 plans, 3 seller(s) | TRGP +1: 8-K: MATERIAL AGREEMENT signed; other event | DG +0: periodic report filed | KVYO +0: News surge: 7 headlines in 24h vs 1.5/day, 7 outlets, tone +0.14 | MAR +0: News surge: 11 headlines in 24h vs 1.7/day, 5 outlets, tone +0.18",
+  "summary": "ETON -1: Heavy discretionary insider selling: $6,585,765 outside 10b5-1 plans, 3 seller(s) | MAR -1: Heavy discretionary insider selling: $37,235,711 outside 10b5-1 plans, 7 seller(s) | REAL +1: News surge: 17 headlines in 24h vs 1.7/day, 16 outlets, tone +0.24 | KYMR +1: activist-style stake (13D) filed | TRGP +1: 8-K: MATERIAL AGREEMENT signed; other event",
   "actions": [],
   "generated_by": "rules"
  },
@@ -24,9 +24,17 @@
     {
      "source": "sec",
      "kind": "insider",
-     "date": "2026-12-01",
+     "date": "2026-12-03",
      "polarity": -1,
-     "text": "Heavy discretionary insider selling: $6,545,913 outside 10b5-1 plans, 3 seller(s)",
+     "text": "Heavy discretionary insider selling: $6,585,765 outside 10b5-1 plans, 3 seller(s)",
+     "url": null
+    },
+    {
+     "source": "news",
+     "kind": "velocity",
+     "date": "2026-12-04",
+     "polarity": 0,
+     "text": "News surge: 9 headlines in 24h vs 3.0/day, 7 outlets, tone +0.11",
      "url": null
     }
    ],
@@ -34,53 +42,201 @@
     "insiders_30d": {
      "buy_value": 0,
      "buyers": [],
-     "sell_value": 6545913,
+     "sell_value": 6585765,
      "sellers": 3,
-     "discretionary_sell_value": 6545913
+     "discretionary_sell_value": 6585765
     },
     "headlines": [
      {
-      "title": "Eton Pharmaceuticals (NASDAQ:ETON): A Growth-at-a-Reasonable-Price Profile",
-      "publisher": "ChartMill",
-      "published": "2026-12-03T11:20"
-     },
-     {
-      "title": "Eton Pharmaceuticals Inc (ETON) Stock Up 3.5% but GF Value Says Overvalued -- GF Score: 67/100",
-      "publisher": "GuruFocus",
-      "published": "2026-12-03T01:15"
-     },
-     {
-      "title": "Form 4 Eton Pharmaceuticals Inc: Jennifer McKie Adams (Director) For: 31 July",
-      "publisher": "Investing.com UK",
-      "published": "2026-12-02T23:48"
-     },
-     {
-      "title": "ETON Dec 2026 50.000 call (ETON261218C00050000) interactive stock chart",
-      "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T07:57"
-     },
-     {
-      "title": "ETON261218C00050000 Interactive Stock Chart | ETON Dec 2026 50.000 call Stock",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-01T23:16"
-     },
-     {
-      "title": "Eton Pharmaceuticals officer sells $964,903 in company stock",
+      "title": "Eton Pharmaceuticals officer sells $39,852 in common stock",
       "publisher": "Investing.com",
-      "published": "2026-12-01T22:58"
+      "published": "2026-12-04T12:48"
      },
      {
-      "title": "ETON Dec 2026 70.000 put (ETON261218P00070000) Interactive Stock Chart - Yahoo Finance",
-      "publisher": "Yahoo! Finance Canada",
-      "published": "2026-12-01T22:44"
-     },
-     {
-      "title": "Eton Pharmaceuticals (NASDAQ:ETON) Insider Sells 15,000 Shares of Company Stock",
+      "title": "Eton Pharmaceuticals (NASDAQ:ETON) Insider Sells $39,852.27 in Stock",
       "publisher": "MarketBeat",
-      "published": "2026-12-01T22:11"
+      "published": "2026-12-04T00:27"
+     },
+     {
+      "title": "ETON Feb 2027 20.000 call (ETON270219C00020000) interactive stock chart",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-03T23:31"
+     },
+     {
+      "title": "To cover vesting, an Eton Pharmaceuticals (ETON) officer proposes selling 603 shares.",
+      "publisher": "Stock Titan",
+      "published": "2026-12-03T22:02"
+     },
+     {
+      "title": "ETON Dec 2026 40.000 put (ETON261218P00040000) interactive stock chart",
+      "publisher": "Yahoo Finance Australia",
+      "published": "2026-12-03T20:34"
+     },
+     {
+      "title": "These IBD 50 Components Are Shaking Off Weakness And Are Stocks To Watch",
+      "publisher": "Investor's Business Daily",
+      "published": "2026-12-03T19:02"
+     },
+     {
+      "title": "These 10 healthcare stocks carry the highest Strong Buy ratings before year-end",
+      "publisher": "TradingView",
+      "published": "2026-12-03T18:00"
+     },
+     {
+      "title": "Biotech Stock Nears All-Time High As Earnings Surge 2,550%",
+      "publisher": "Investor's Business Daily",
+      "published": "2026-12-03T17:44"
      }
     ],
-    "short_share_latest": 0.746
+    "short_share_latest": 0.799
+   },
+   "failed": [],
+   "read": null
+  },
+  {
+   "symbol": "MAR",
+   "name": "MARRIOTT INTERNATIONAL INC /MD/",
+   "why": [
+    "holding"
+   ],
+   "score": -1,
+   "osint_positive": false,
+   "osint_negative": false,
+   "events": [
+    {
+     "source": "sec",
+     "kind": "insider",
+     "date": "2026-12-02",
+     "polarity": -1,
+     "text": "Heavy discretionary insider selling: $37,235,711 outside 10b5-1 plans, 7 seller(s)",
+     "url": null
+    }
+   ],
+   "detail": {
+    "insiders_30d": {
+     "buy_value": 0,
+     "buyers": [],
+     "sell_value": 37235711,
+     "sellers": 7,
+     "discretionary_sell_value": 37235711
+    },
+    "headlines": [
+     {
+      "title": "Marriott International Stock: Is MAR Outperforming the Consumer Cyclical Sector?",
+      "publisher": "Barchart.com",
+      "published": "2026-12-04T11:02"
+     },
+     {
+      "title": "Marriott International (MAR) President, EMEA Neal Jones Sells 1,538 Shares",
+      "publisher": "GuruFocus",
+      "published": "2026-12-04T04:42"
+     },
+     {
+      "title": "Insider Selling: Marriott International (NASDAQ:MAR) Insider Sells 1,538 Shares of Stock",
+      "publisher": "MarketBeat",
+      "published": "2026-12-04T00:15"
+     },
+     {
+      "title": "Marriott\u2019s (MAR) Asset-Light Model Is Driving Global Expansion Without the Real Estate Risk",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-03T23:13"
+     },
+     {
+      "title": "Pharma Mar (BME:PHM) Stock May Trade At A Discount To Its Earnings",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-03T19:10"
+     },
+     {
+      "title": "Marriott (MAR) Stock Looks Stretched As Its 183% Five Year Run Continues",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-03T12:12"
+     },
+     {
+      "title": "Is Marriott International (MAR) Fully Valued After Strong Q3 Results And Raised 2026 Outlook?",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-03T09:12"
+     },
+     {
+      "title": "Is Raised 2026 Outlook Altering The Investment Case For Marriott Stock (MAR)?",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-03T08:16"
+     }
+    ],
+    "short_share_latest": 0.51
+   },
+   "failed": [],
+   "read": null
+  },
+  {
+   "symbol": "REAL",
+   "name": "TheRealReal, Inc.",
+   "why": [
+    "holding"
+   ],
+   "score": 1,
+   "osint_positive": false,
+   "osint_negative": false,
+   "events": [
+    {
+     "source": "news",
+     "kind": "velocity",
+     "date": "2026-12-04",
+     "polarity": 1,
+     "text": "News surge: 17 headlines in 24h vs 1.7/day, 16 outlets, tone +0.24",
+     "url": null
+    }
+   ],
+   "detail": {
+    "insiders_30d": {
+     "buy_value": 0,
+     "buyers": [],
+     "sell_value": 7996387,
+     "sellers": 5,
+     "discretionary_sell_value": 7996387
+    },
+    "headlines": [
+     {
+      "title": "Valverde signs new Real Madrid deal until 2031",
+      "publisher": "Reuters",
+      "published": "2026-12-04T12:02"
+     },
+     {
+      "title": "Citigroup (NYSE:C) Profit Soars Forty Percent as Its Turnaround Gains Real Momentum",
+      "publisher": "Kalkine Media",
+      "published": "2026-12-04T11:56"
+     },
+     {
+      "title": "3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-04T11:14"
+     },
+     {
+      "title": "SanDisk: The Cheapest Stock In The Market Has A Catch",
+      "publisher": "Real Investment Advice",
+      "published": "2026-12-04T09:44"
+     },
+     {
+      "title": "Teddy bears getting mauled by real bears",
+      "publisher": "marketscreener.com",
+      "published": "2026-12-04T09:01"
+     },
+     {
+      "title": "REG - Schroder Euro Real - Dividend Declaration",
+      "publisher": "TradingView",
+      "published": "2026-12-04T07:01"
+     },
+     {
+      "title": "Rising Bond Yields Aren't a Threat to Stocks: Real Yields, History and Growth - News and Statistics",
+      "publisher": "IndexBox",
+      "published": "2026-12-04T04:40"
+     },
+     {
+      "title": "3 Quantum Computing Stocks That Could Help Make You a Millionaire",
+      "publisher": "The Motley Fool",
+      "published": "2026-12-04T02:31"
+     }
+    ],
+    "short_share_latest": 0.403
    },
    "failed": [],
    "read": null
@@ -105,9 +261,29 @@
     },
     "headlines": [
      {
-      "title": "CRL261218P00195000 Interactive Stock Chart | CRL Dec 2026 195.000 put Stock",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T00:16"
+      "title": "CRL Dec 2026 115.000 put (CRL261218P00115000) interactive stock chart",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-03T18:12"
+     },
+     {
+      "title": "CRL Dec 2026 180.000 put (CRL261218P00180000) Interactive Stock Chart - Yahoo Finance",
+      "publisher": "Yahoo! Finance Canada",
+      "published": "2026-12-03T12:38"
+     },
+     {
+      "title": "CRL May 2027 440.000 put (CRL270521P00440000) interactive stock chart",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-03T11:52"
+     },
+     {
+      "title": "CRL May 2027 210.000 call (CRL270521C00210000) stock price, news, quote and history",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-03T04:29"
+     },
+     {
+      "title": "Charles River Laboratories International (CRL) Stock: Is It Significantly Overvalued?",
+      "publisher": "GuruFocus",
+      "published": "2026-12-03T00:47"
      },
      {
       "title": "Charles River Laboratories International Inc (CRL) Shares Surge 5.2% -- What GF Score of 62 Tells Investors",
@@ -123,29 +299,9 @@
       "title": "After a $1.96M sale, a Charles River (CRL) officer proposes selling shares from a stock option exercise.",
       "publisher": "Stock Titan",
       "published": "2026-12-02T21:09"
-     },
-     {
-      "title": "CRL270219P00220000 Interactive Stock Chart | CRL Feb 2027 220.000 put Stock",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-02T16:21"
-     },
-     {
-      "title": "CRL270219C00430000 Interactive Stock Chart | CRL Feb 2027 430.000 call Stock",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-02T16:15"
-     },
-     {
-      "title": "Charles River Laboratories (CRL) Stock Looks Reasonable Following A 97% Run",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-02T15:13"
-     },
-     {
-      "title": "CRL Feb 2027 440.000 put (CRL270219P00440000) interactive stock chart",
-      "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T12:36"
      }
     ],
-    "short_share_latest": 0.643
+    "short_share_latest": 0.69
    },
    "failed": [],
    "read": null
@@ -205,47 +361,47 @@
     },
     "headlines": [
      {
-      "title": "Dollar General Corporation Reports Third Quarter 2026 Results Updates Financial Guidance for Fiscal Year 2026; Provides Fiscal Year 2027 Real Estate Growth Plan",
-      "publisher": "Nasdaq",
-      "published": "2026-12-03T12:49"
-     },
-     {
-      "title": "Dollar General (DG) Updates FY2026 Guidance and Plans $700M Buyback",
-      "publisher": "GuruFocus",
-      "published": "2026-12-03T12:40"
-     },
-     {
-      "title": "Dollar General (DG) Q3 Revenue Hits $11.13B as Same-Store Sales Rise 3.1%",
-      "publisher": "GuruFocus",
-      "published": "2026-12-03T12:40"
-     },
-     {
-      "title": "Dollar General Sales Rise as Company Lays Out 2027 Growth Plan",
-      "publisher": "WSJ",
-      "published": "2026-12-03T12:21"
-     },
-     {
-      "title": "Dollar General Appoints Fleeman as Director Ahead of CEO Role",
-      "publisher": "TipRanks",
-      "published": "2026-12-03T12:20"
-     },
-     {
-      "title": "Dollar General stock slides despite earnings beat",
+      "title": "Dollar General stock rating reiterated by Telsey after Q3 earnings beat",
       "publisher": "Investing.com",
-      "published": "2026-12-03T12:11"
+      "published": "2026-12-04T10:29"
      },
      {
-      "title": "DG: Dollar General 10-Q: $1.08B buyback capacity remains",
-      "publisher": "Quantisnow",
-      "published": "2026-12-03T12:09"
+      "title": "Dollar General: 3 Key Takeaways for Long-Term Investors",
+      "publisher": "The Globe and Mail",
+      "published": "2026-12-04T09:24"
      },
      {
-      "title": "Dollar General raises FY26 EPS guidance to $7.90-$8.00 vs $7.92 est",
-      "publisher": "scanx.trade",
-      "published": "2026-12-03T12:05"
+      "title": "M, KR, DG Stocks Head For Red Week: Turnaround Playbooks Put To Test As Store Closures, Rural Expansion Take Center Stage Entering 2027",
+      "publisher": "TradingView",
+      "published": "2026-12-04T08:56"
+     },
+     {
+      "title": "DG Dec 2026 122.000 put (DG261211P00122000) Interactive Stock Chart - Yahoo Finance",
+      "publisher": "Yahoo! Finance Canada",
+      "published": "2026-12-04T07:26"
+     },
+     {
+      "title": "How Earnings Beat At Dollar General Stock Has Changed Its Investment Story",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-04T07:11"
+     },
+     {
+      "title": "Dollar General Corporation (DG) Stock Forecasts",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-04T04:30"
+     },
+     {
+      "title": "DG Dec 2026 147.000 put (DG261231P00147000) interactive stock chart",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-04T01:06"
+     },
+     {
+      "title": "Dollar General (DG) Q3 2026 Earnings Call Transcript",
+      "publisher": "The Motley Fool",
+      "published": "2026-12-03T23:23"
      }
     ],
-    "short_share_latest": 0.625
+    "short_share_latest": 0.479
    },
    "failed": [],
    "read": null
@@ -270,47 +426,47 @@
     },
     "headlines": [
      {
-      "title": "FactSet Research Systems Inc. (FDS) Stock Forecasts",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T08:26"
+      "title": "RBI Hikes Repo Rate by 50 Bps to 6%: Impact on Home Loan EMIs, FDs, Stock Market and Indian Economy",
+      "publisher": "TaxGuru",
+      "published": "2026-12-04T08:06"
      },
      {
-      "title": "FactSet Research Systems Inc. (FDS) Stock Forecasts",
-      "publisher": "Yahoo! Finance Canada",
-      "published": "2026-12-03T08:26"
+      "title": "At FactSet (FDS), legal chief McLoughlin had 731 shares withheld for taxes as his stock grant vested.",
+      "publisher": "Stock Titan",
+      "published": "2026-12-03T22:27"
      },
      {
-      "title": "FactSet Research Systems Inc. stock outperforms competitors on strong trading day",
+      "title": "FactSet Research Systems Inc. stock underperforms Thursday when compared to competitors",
       "publisher": "MarketWatch",
-      "published": "2026-12-02T22:15"
+      "published": "2026-12-03T22:16"
      },
      {
-      "title": "FDS Sep 2027 340.000 call (FDS270917C00340000) Interactive Stock Chart - Yahoo Finance",
-      "publisher": "Yahoo! Finance Canada",
-      "published": "2026-12-02T21:54"
-     },
-     {
-      "title": "FactSet Research Systems Inc. (FDS) stock price, news, quote and history",
+      "title": "FDS Feb 2027 270.000 call (FDS270219C00270000) stock price, news, quote and history",
       "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T13:43"
+      "published": "2026-12-03T19:33"
      },
      {
-      "title": "FDS Jan 2027 220.000 put (FDS270115P00220000) interactive stock chart",
+      "title": "Amundi Fds Glb Eq Resp A USD C (0P0000F2XT) stock price, news, quote and history",
       "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T13:02"
+      "published": "2026-12-03T18:12"
      },
      {
-      "title": "FDS Dec 2026 390.000 call (FDS261218C00390000) stock price, news, quote and history",
+      "title": "Fr.Temp.Inv.Fds-T.As.Growth FdN (XQ1Q.HA) interactive stock chart",
       "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T09:48"
+      "published": "2026-12-03T17:59"
      },
      {
-      "title": "Amundi Fds Em Mkts Eq Foc A USD C (0P0000A2A3) stock price, news, quote and history",
-      "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T07:09"
+      "title": "FDS270219P00270000 Interactive Stock Chart | FDS Feb 2027 270.000 put Stock",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-03T16:58"
+     },
+     {
+      "title": "Amundi Fds Volatil Euro G EUR C (0P00007WEA.F) interactive stock chart",
+      "publisher": "Yahoo Finance Australia",
+      "published": "2026-12-03T11:53"
      }
     ],
-    "short_share_latest": 0.738
+    "short_share_latest": 0.681
    },
    "failed": [],
    "read": null
@@ -333,51 +489,12 @@
      "sellers": 5,
      "discretionary_sell_value": 0
     },
-    "headlines": [
-     {
-      "title": "Gilead Sciences CFO sells $32.9M in company shares By Investing.com",
-      "publisher": "Investing.com Nigeria",
-      "published": "2026-12-03T05:32"
-     },
-     {
-      "title": "Gilead Sciences (NASDAQ:GILD) Stock: Insider Andrew Dickinson Sells 188,582 Shares",
-      "publisher": "MarketBeat",
-      "published": "2026-12-03T04:11"
-     },
-     {
-      "title": "Gilead Sciences CEO sells $2.62M in common stock",
-      "publisher": "Investing.com",
-      "published": "2026-12-03T03:38"
-     },
-     {
-      "title": "Gilead Sciences (GILD) CFO Dickinson sold 188,582 shares for $32.9M at an average $174.59 under a 10b5-1 plan",
-      "publisher": "Quantisnow",
-      "published": "2026-12-03T02:34"
-     },
-     {
-      "title": "Gilead Sciences (NASDAQ:GILD) CEO Daniel Patrick O'day Sells 15,000 Shares of Stock",
-      "publisher": "MarketBeat",
-      "published": "2026-12-03T00:14"
-     },
-     {
-      "title": "In three trades on Dec. 1, Gilead Sciences (GILD) CEO Daniel O\u2019Day sold 15,000 shares under a trading plan.",
-      "publisher": "Stock Titan",
-      "published": "2026-12-02T23:32"
-     },
-     {
-      "title": "If You Invested $1000 In Gilead Sciences Stock 5 Years Ago, You Would Have This Much Today",
-      "publisher": "Benzinga",
-      "published": "2026-12-02T23:30"
-     },
-     {
-      "title": "Gilead Sciences (GILD) Wins Priority Review For HIV Treatment In Infants And Children",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-02T16:22"
-     }
-    ],
-    "short_share_latest": 0.435
+    "headlines": [],
+    "short_share_latest": 0.338
    },
-   "failed": [],
+   "failed": [
+    "news"
+   ],
    "read": null
   },
   {
@@ -400,9 +517,29 @@
     },
     "headlines": [
      {
-      "title": "Hilton Worldwide stock: Truist keeps Hold as target rises to USD 317",
-      "publisher": "AD HOC NEWS",
-      "published": "2026-12-03T01:38"
+      "title": "HLT Global Completes Share Consolidation Ahead of 7 December Listing",
+      "publisher": "TipRanks",
+      "published": "2026-12-04T10:55"
+     },
+     {
+      "title": "Notable ETF Inflow Detected - XLY, MCD, LOW, HLT",
+      "publisher": "Nasdaq",
+      "published": "2026-12-03T15:48"
+     },
+     {
+      "title": "HLT Sep 2027 230.000 put (HLT270917P00230000) interactive stock chart",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-03T04:57"
+     },
+     {
+      "title": "HLT Sep 2027 230.000 put (HLT270917P00230000) stock price, news, quote and history",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-03T04:29"
+     },
+     {
+      "title": "Hilton Worldwide Holdings Inc. (HLT) Stock Price, News, Quote & History",
+      "publisher": "Yahoo! Finance Canada",
+      "published": "2026-12-02T23:00"
      },
      {
       "title": "Hilton Worldwide Holdings Inc (HLT) Stock News Today",
@@ -410,37 +547,17 @@
       "published": "2026-12-02T20:51"
      },
      {
-      "title": "WEL GL HLT GBP-T-AC (4413092.SW) latest stock news and headlines",
-      "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T13:13"
-     },
-     {
       "title": "HLT Sep 2027 250.000 call (HLT270917C00250000) stock price, news, quote and history",
       "publisher": "Yahoo Finance UK",
       "published": "2026-12-02T12:47"
      },
      {
-      "title": "Hilton Garden Inn Continues Rapid Growth with a New Opening in Vaughan, (Toronto) Canada",
-      "publisher": "Quantisnow",
-      "published": "2026-12-02T11:40"
-     },
-     {
       "title": "HLT Jan 2028 165.000 call (HLT280121C00165000) stock price, news, quote and history",
       "publisher": "Yahoo Finance UK",
       "published": "2026-12-02T07:28"
-     },
-     {
-      "title": "RHLT Coin: what is Hilton Worldwide Tokenized Stock (Reality)? Crypto token analysis and Overview (Rank: #14707)",
-      "publisher": "Holder.io",
-      "published": "2026-12-02T04:46"
-     },
-     {
-      "title": "HLT Nov 2026 345.000 call (HLT261127C00345000) stock price, news, quote and history",
-      "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T00:46"
      }
     ],
-    "short_share_latest": 0.266
+    "short_share_latest": 0.261
    },
    "failed": [],
    "read": null
@@ -456,11 +573,11 @@
    "osint_negative": false,
    "events": [
     {
-     "source": "news",
-     "kind": "velocity",
-     "date": "2026-12-03",
+     "source": "finra",
+     "kind": "short_volume",
+     "date": "2026-12-04",
      "polarity": 0,
-     "text": "News surge: 7 headlines in 24h vs 1.5/day, 7 outlets, tone +0.14",
+     "text": "Short volume collapsed: 51% vs 63% average (z -2.0)",
      "url": null
     }
    ],
@@ -474,9 +591,34 @@
     },
     "headlines": [
      {
+      "title": "KVYO Jan 2029 15.000 call (KVYO290119C00015000) stock price, news, quote and history",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-04T03:48"
+     },
+     {
+      "title": "A Look at Klaviyo Inc (KVYO) After 4.2% Decline -- GF Value $44.00 vs Price $23.49",
+      "publisher": "GuruFocus",
+      "published": "2026-12-04T00:21"
+     },
+     {
+      "title": "KVYO Dec 2026 20.000 put (KVYO261218P00020000) stock price, news, quote and history",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-03T22:06"
+     },
+     {
+      "title": "KVYO Apr 2027 19.000 call (KVYO270416C00019000) Stock Price, News, Quote & History",
+      "publisher": "Yahoo! Finance Canada",
+      "published": "2026-12-03T12:30"
+     },
+     {
       "title": "Klaviyo chief people officer sells $1.35 million in company stock",
       "publisher": "Investing.com",
       "published": "2026-12-03T09:25"
+     },
+     {
+      "title": "KVYO Dec 2026 22.500 call (KVYO261218C00022500) stock price, news, quote and history",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-03T03:01"
      },
      {
       "title": "Klaviyo (NYSE:KVYO) Insider Carmel Galvin Sells 53,903 Shares of Stock",
@@ -484,119 +626,12 @@
       "published": "2026-12-03T00:14"
      },
      {
-      "title": "Klaviyo, Inc. (KVYO) Stock Price, News, Quote & History",
-      "publisher": "Yahoo! Finance Canada",
-      "published": "2026-12-02T21:41"
-     },
-     {
-      "title": "This Hot Stock Is Up Nearly 25% Since Barchart\u2019s Trend Seeker Issued a \u2018Buy\u2019 Signal",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-02T19:25"
-     },
-     {
-      "title": "How Investors Are Reacting To Klaviyo (KVYO) Black Friday AI Revenue Boost",
-      "publisher": "Simply Wall St",
-      "published": "2026-12-02T19:13"
-     },
-     {
       "title": "Klaviyo, Inc. (KVYO) stock price, news, quote and history",
       "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T17:47"
-     },
-     {
-      "title": "KVYO Dec 2026 24.000 put (KVYO261218P00024000) stock price, news, quote and history",
-      "publisher": "Yahoo Finance Australia",
-      "published": "2026-12-02T13:04"
-     },
-     {
-      "title": "KVYO Dec 2026 24.000 call (KVYO261218C00024000) interactive stock chart",
-      "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T07:45"
+      "published": "2026-12-02T20:55"
      }
     ],
-    "short_share_latest": 0.619
-   },
-   "failed": [],
-   "read": null
-  },
-  {
-   "symbol": "MAR",
-   "name": "MARRIOTT INTERNATIONAL INC /MD/",
-   "why": [
-    "holding"
-   ],
-   "score": 0,
-   "osint_positive": false,
-   "osint_negative": false,
-   "events": [
-    {
-     "source": "news",
-     "kind": "velocity",
-     "date": "2026-12-03",
-     "polarity": 1,
-     "text": "News surge: 11 headlines in 24h vs 1.7/day, 5 outlets, tone +0.18",
-     "url": null
-    },
-    {
-     "source": "sec",
-     "kind": "insider",
-     "date": "2026-12-01",
-     "polarity": -1,
-     "text": "Heavy discretionary insider selling: $37,639,284 outside 10b5-1 plans, 6 seller(s)",
-     "url": null
-    }
-   ],
-   "detail": {
-    "insiders_30d": {
-     "buy_value": 0,
-     "buyers": [],
-     "sell_value": 37639284,
-     "sellers": 6,
-     "discretionary_sell_value": 37639284
-    },
-    "headlines": [
-     {
-      "title": "Marriott (MAR) Stock Looks Stretched As Its 183% Five Year Run Continues",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T12:12"
-     },
-     {
-      "title": "Is Marriott International (MAR) Fully Valued After Strong Q3 Results And Raised 2026 Outlook?",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T09:12"
-     },
-     {
-      "title": "Is Raised 2026 Outlook Altering The Investment Case For Marriott Stock (MAR)?",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T08:16"
-     },
-     {
-      "title": "Marriott International (MAR) EVP & Chief Customer Officer Peggy Roe Sells 2,361 Shares",
-      "publisher": "GuruFocus",
-      "published": "2026-12-03T03:00"
-     },
-     {
-      "title": "Marriott International (NASDAQ:MAR) Stock: Insider Peggy Roe Sells 2,361 Shares",
-      "publisher": "MarketBeat",
-      "published": "2026-12-03T02:13"
-     },
-     {
-      "title": "SPX270319P09600000 Interactive Stock Chart | I:SPX Mar 2027 9600.000 put Stock",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T01:32"
-     },
-     {
-      "title": "Deborah Marriott Harrison gifted 1,513 Marriott International (MAR) shares to Grandchildren Multi-Trust.",
-      "publisher": "Stock Titan",
-      "published": "2026-12-03T00:17"
-     },
-     {
-      "title": "At $426.93 a share, Peggy Roe sold 2,361 shares of Marriott (MAR).",
-      "publisher": "Stock Titan",
-      "published": "2026-12-03T00:17"
-     }
-    ],
-    "short_share_latest": 0.585
+    "short_share_latest": 0.51
    },
    "failed": [],
    "read": null
@@ -619,125 +654,12 @@
      "sellers": 0,
      "discretionary_sell_value": 0
     },
-    "headlines": [
-     {
-      "title": "How Is Altria Group's Stock Performance Compared to Other Consumer Defensive Stocks?",
-      "publisher": "Barchart.com",
-      "published": "2026-12-03T12:01"
-     },
-     {
-      "title": "Altria Group Inc. stock underperforms Wednesday when compared to competitors despite daily gains",
-      "publisher": "MarketWatch",
-      "published": "2026-12-02T21:37"
-     },
-     {
-      "title": "Altria Is One of the Highest-Yielding Dividend Aristocrats: Here's How Much $5,000 Has Grown in 10 Years",
-      "publisher": "24/7 Wall St.",
-      "published": "2026-12-02T14:47"
-     },
-     {
-      "title": "Is Most-Watched Stock Altria Group, Inc. (MO) Worth Betting on Now?",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-02T13:00"
-     },
-     {
-      "title": "Altria Group (MO), What Is Behind The Latest Attention?",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-02T05:18"
-     },
-     {
-      "title": "Altria (MO) Stock May Be 47% Undervalued As Bid Talks Emerge",
-      "publisher": "Simply Wall St",
-      "published": "2026-12-02T00:17"
-     },
-     {
-      "title": "Altria Group Inc. stock outperforms competitors despite losses on the day",
-      "publisher": "MarketWatch",
-      "published": "2026-12-01T21:38"
-     },
-     {
-      "title": "Can Altria's Expanding Export Business Unlock Earnings Growth?",
-      "publisher": "Yahoo Finance",
-      "published": "2026-11-30T12:30"
-     }
-    ],
-    "short_share_latest": 0.622
+    "headlines": [],
+    "short_share_latest": 0.558
    },
-   "failed": [],
-   "read": null
-  },
-  {
-   "symbol": "REAL",
-   "name": "TheRealReal, Inc.",
-   "why": [
-    "holding"
+   "failed": [
+    "news"
    ],
-   "score": 0,
-   "osint_positive": false,
-   "osint_negative": false,
-   "events": [
-    {
-     "source": "news",
-     "kind": "velocity",
-     "date": "2026-12-03",
-     "polarity": 0,
-     "text": "News surge: 16 headlines in 24h vs 2.2/day, 13 outlets, tone -0.06",
-     "url": null
-    }
-   ],
-   "detail": {
-    "insiders_30d": {
-     "buy_value": 0,
-     "buyers": [],
-     "sell_value": 7996387,
-     "sellers": 5,
-     "discretionary_sell_value": 7996387
-    },
-    "headlines": [
-     {
-      "title": "Ibit Stock: November\u2019s Record ETF Outflows Looked Like Real Capitulation",
-      "publisher": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-      "published": "2026-12-03T12:37"
-     },
-     {
-      "title": "Chip, Chip, Hooray: 3 Reasons to Buy AMD in December",
-      "publisher": "Nasdaq",
-      "published": "2026-12-03T12:27"
-     },
-     {
-      "title": "Real REMAX Group Inc. (REAX) Stock Price, News, Quote & History",
-      "publisher": "Yahoo! Finance Canada",
-      "published": "2026-12-03T11:54"
-     },
-     {
-      "title": "Manchester United and the grim night the relegation threat became real",
-      "publisher": "The New York Times",
-      "published": "2026-12-03T10:59"
-     },
-     {
-      "title": "New Democrats Want Fast Action on Stock Bans to Deliver on Their Wave",
-      "publisher": "NOTUS",
-      "published": "2026-12-03T10:25"
-     },
-     {
-      "title": "Insider Buying: Real Matters (TSE:REAL) Director Buys C$48,140.00 in Stock",
-      "publisher": "MarketBeat",
-      "published": "2026-12-03T04:11"
-     },
-     {
-      "title": "Adidas (XTRA:ADS) Stock Could Trade At A Discount On Its 31% Five Year Fall",
-      "publisher": "Simply Wall St",
-      "published": "2026-12-03T02:11"
-     },
-     {
-      "title": "'Real' rates at zero show Fed has room to hike",
-      "publisher": "Reuters",
-      "published": "2026-12-02T23:30"
-     }
-    ],
-    "short_share_latest": 0.311
-   },
-   "failed": [],
    "read": null
   },
   {
@@ -749,7 +671,16 @@
    "score": 0,
    "osint_positive": false,
    "osint_negative": false,
-   "events": [],
+   "events": [
+    {
+     "source": "wikipedia",
+     "kind": "attention",
+     "date": "2026-12-04",
+     "polarity": 0,
+     "text": "Attention spike: Wikipedia views 3.6x normal (834/day vs 230)",
+     "url": "https://en.wikipedia.org/wiki/The_J.M._Smucker_Company"
+    }
+   ],
    "detail": {
     "insiders_30d": {
      "buy_value": 0,
@@ -759,7 +690,7 @@
      "discretionary_sell_value": 0
     },
     "headlines": [],
-    "short_share_latest": 0.701
+    "short_share_latest": 0.584
    },
    "failed": [
     "news"
@@ -786,14 +717,29 @@
     },
     "headlines": [
      {
-      "title": "Long Term Capital Gain Tax Free Limit For FY 2026-27",
-      "publisher": "CAclubindia",
-      "published": "2026-12-03T10:01"
+      "title": "Power Integrations, Inc. (POWI) stock price, news, quote and history",
+      "publisher": "Yahoo Finance Singapore",
+      "published": "2026-12-04T10:05"
+     },
+     {
+      "title": "South Korea Triggers KOSDAQ Sidecar, Halting Program Trading for Five Minutes",
+      "publisher": "www.tokenpost.com",
+      "published": "2026-12-04T05:18"
+     },
+     {
+      "title": "Week 13 Yahoo Fantasy x Arena Club Slab Packs: GOAT SZN is here, chase Tom Brady, Walter Payton and Randy Moss grails",
+      "publisher": "Yahoo Sports",
+      "published": "2026-12-04T00:59"
      },
      {
       "title": "MCHP vs SLAB stock comparison - side by side",
       "publisher": "Quantisnow",
       "published": "2026-12-03T04:59"
+     },
+     {
+      "title": "SLAB Dec 2028 150.000 put (SLAB281215P00150000) stock price, news, quote and history",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-03T04:30"
      },
      {
       "title": "Rs 1 Crore In FD: How Much Monthly Interest Can You Receive After Tax?",
@@ -809,28 +755,11 @@
       "title": "Turtle Town: A Handcrafted Candy Shop in South Dakota",
       "publisher": "Only In Your State",
       "published": "2026-12-02T22:56"
-     },
-     {
-      "title": "NXPI vs SITM stock comparison - side by side",
-      "publisher": "Quantisnow",
-      "published": "2026-12-02T20:11"
-     },
-     {
-      "title": "Former Ilva site: the Council of State confirms that Snam may cut off the gas supply. Slab processing now at risk",
-      "publisher": "Il Sole 24 ORE",
-      "published": "2026-12-02T16:53"
-     },
-     {
-      "title": "SLAB Mar 2027 220.000 put (SLAB270319P00220000) interactive stock chart",
-      "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T12:04"
      }
     ],
-    "short_share_latest": 0.566
+    "short_share_latest": 0.367
    },
-   "failed": [
-    "wikipedia"
-   ],
+   "failed": [],
    "read": null
   },
   {
@@ -842,7 +771,24 @@
    "score": 0,
    "osint_positive": false,
    "osint_negative": false,
-   "events": [],
+   "events": [
+    {
+     "source": "news",
+     "kind": "velocity",
+     "date": "2026-12-04",
+     "polarity": 0,
+     "text": "News surge: 24 headlines in 24h vs 5.0/day, 14 outlets, tone +0.04",
+     "url": null
+    },
+    {
+     "source": "sec",
+     "kind": "8-K",
+     "date": "2026-12-03",
+     "polarity": 0,
+     "text": "8-K: results announced",
+     "url": "https://www.sec.gov/Archives/edgar/data/1638826/000163882626000122/ttan-20261203.htm"
+    }
+   ],
    "detail": {
     "insiders_30d": {
      "buy_value": 0,
@@ -851,12 +797,51 @@
      "sellers": 1,
      "discretionary_sell_value": 0
     },
-    "headlines": [],
-    "short_share_latest": 0.402
+    "headlines": [
+     {
+      "title": "TTAN Reiterated Buy by BTIG, Price Target Maintained at $110",
+      "publisher": "GuruFocus",
+      "published": "2026-12-04T12:49"
+     },
+     {
+      "title": "ServiceTitan stock rating reiterated by Needham on Q3 results, Max adoption",
+      "publisher": "Investing.com",
+      "published": "2026-12-04T11:28"
+     },
+     {
+      "title": "ServiceTitan, Inc. Stock 12\u2010Month Price Target Cut to $96.44, Implies 35% Upside",
+      "publisher": "TradingView",
+      "published": "2026-12-04T10:20"
+     },
+     {
+      "title": "ServiceTitan, Inc.: 12-Monats-Kursziel auf $96,44 gesenkt, Aufw\u00e4rtspotenzial von 35%",
+      "publisher": "TradingView",
+      "published": "2026-12-04T10:20"
+     },
+     {
+      "title": "New Analyst Forecast: $TTAN Given $105 Price Target",
+      "publisher": "Quiver Quantitative",
+      "published": "2026-12-04T10:20"
+     },
+     {
+      "title": "TTAN Price Target Cut to $105 by Piper Sandler",
+      "publisher": "GuruFocus",
+      "published": "2026-12-04T10:00"
+     },
+     {
+      "title": "ServiceTitan, Inc. (TTAN) Stock Price, News, Quote & History",
+      "publisher": "Yahoo! Finance Canada",
+      "published": "2026-12-04T08:25"
+     },
+     {
+      "title": "ServiceTitan (TTAN) Q3 Revenue Rises 19%; Max Locations Target Raised to 800",
+      "publisher": "GuruFocus",
+      "published": "2026-12-04T07:05"
+     }
+    ],
+    "short_share_latest": 0.53
    },
-   "failed": [
-    "news"
-   ],
+   "failed": [],
    "read": null
   },
   {
@@ -879,9 +864,19 @@
     },
     "headlines": [
      {
+      "title": "Trading Systems Reacting to (VCEL) Volatility",
+      "publisher": "Stock Traders Daily",
+      "published": "2026-12-03T22:22"
+     },
+     {
       "title": "Vericel: A Good Business Priced For Far More Than Its Own Plan (NASDAQ:VCEL)",
       "publisher": "Seeking Alpha",
       "published": "2026-12-03T04:14"
+     },
+     {
+      "title": "VCEL Dec 2026 70.000 call (VCEL261218C00070000) Stock Price, News, Quote & History",
+      "publisher": "Yahoo! Finance Canada",
+      "published": "2026-12-03T02:18"
      },
      {
       "title": "Vericel stock hits 52-week high at 62.4 USD",
@@ -907,19 +902,9 @@
       "title": "Why Is Vericel (NASDAQ:VCEL) Stock Edging Lower Today Near Its 52-Week High?",
       "publisher": "kalkine.com",
       "published": "2026-11-30T19:46"
-     },
-     {
-      "title": "After exercising options, Vericel (VCEL) director Heidi Hagen sold 10,000 shares under a trading plan.",
-      "publisher": "Stock Titan",
-      "published": "2026-11-27T18:18"
-     },
-     {
-      "title": "The day he exercised options, Vericel (VCEL) director Zerbe sold 4,375 shares under a trading plan.",
-      "publisher": "Stock Titan",
-      "published": "2026-11-27T18:10"
      }
     ],
-    "short_share_latest": 0.411
+    "short_share_latest": 0.334
    },
    "failed": [
     "wikipedia"
@@ -944,53 +929,89 @@
      "sellers": 1,
      "discretionary_sell_value": 134180
     },
-    "headlines": [
-     {
-      "title": "Arvind SmartSpaces surges 10%, hits 52-wk high; MOFSL initiates 'Buy' call",
-      "publisher": "Business Standard",
-      "published": "2026-12-03T05:22"
-     },
-     {
-      "title": "Workiva Director Martin J. Vanderploeg Executes 200,204 Stock Options on November 30, 2026",
-      "publisher": "Kalkine Media",
-      "published": "2026-12-03T02:30"
-     },
-     {
-      "title": "What Makes Workiva (NYSE:WK) Relevant To NYSE Composite Index Today?",
-      "publisher": "Kalkine Media",
-      "published": "2026-12-03T01:02"
-     },
-     {
-      "title": "Workiva (NYSE:WK) Director Robert Herz Sells 2,000 Shares of Stock",
-      "publisher": "MarketBeat",
-      "published": "2026-12-02T22:14"
-     },
-     {
-      "title": "A trust sold 2,000 Workiva (WK) shares at $67.09 apiece, director Robert H. Herz reported.",
-      "publisher": "Stock Titan",
-      "published": "2026-12-02T21:42"
-     },
-     {
-      "title": "After exercising options at $12.40 a share, Workiva (WK) director Vanderploeg reported none left.",
-      "publisher": "Stock Titan",
-      "published": "2026-12-02T21:33"
-     },
-     {
-      "title": "Delivery Hero SE: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution",
-      "publisher": "TradingView",
-      "published": "2026-12-02T15:27"
-     },
-     {
-      "title": "Edelweiss Overnight Reg Wk IDCW-R (0P0001I3A2.BO) interactive stock chart",
-      "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T13:03"
-     }
-    ],
-    "short_share_latest": 0.633
+    "headlines": [],
+    "short_share_latest": 0.641
    },
    "failed": [
+    "news",
     "wikipedia"
    ],
+   "read": null
+  },
+  {
+   "symbol": "KYMR",
+   "name": "Kymera Therapeutics, Inc.",
+   "why": [
+    "candidate"
+   ],
+   "score": 1,
+   "osint_positive": false,
+   "osint_negative": false,
+   "events": [
+    {
+     "source": "sec",
+     "kind": "SCHEDULE 13D/A",
+     "date": "2026-11-30",
+     "polarity": 1,
+     "text": "activist-style stake (13D) filed",
+     "url": "https://www.sec.gov/Archives/edgar/data/1815442/000110465926132873/xslSCHEDULE_13D_X02/primary_doc.xml"
+    }
+   ],
+   "detail": {
+    "insiders_30d": {
+     "buy_value": 624999973,
+     "buyers": [
+      "BAKER BROS. ADVISORS LP"
+     ],
+     "sell_value": 134951818,
+     "sellers": 3,
+     "discretionary_sell_value": 134951818
+    },
+    "headlines": [
+     {
+      "title": "Have Kymera Therapeutics Insiders Been Selling Stock?",
+      "publisher": "Simply Wall St",
+      "published": "2026-12-04T11:33"
+     },
+     {
+      "title": "KYMR Dec 2026 165.000 call (KYMR261218C00165000) stock price, news, quote and history",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-03T17:23"
+     },
+     {
+      "title": "Kymera Therapeutics stock hits all-time high at 180.6 USD",
+      "publisher": "Investing.com",
+      "published": "2026-12-03T15:22"
+     },
+     {
+      "title": "Form 4 Kymera Therapeutics Inc: Bruce N. Jacobs (CFO) For: 1 December",
+      "publisher": "Investing.com UK",
+      "published": "2026-12-03T04:06"
+     },
+     {
+      "title": "Kymera Therapeutics CFO sells $1.09M in stock for tax obligations",
+      "publisher": "Investing.com UK",
+      "published": "2026-12-03T04:02"
+     },
+     {
+      "title": "Kymera Therapeutics stock advances as KT-621 clears Phase 2b",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-03T02:27"
+     },
+     {
+      "title": "Kymera therapeutics CEO sells $1.48M in stock to cover taxes",
+      "publisher": "Investing.com",
+      "published": "2026-12-03T00:33"
+     },
+     {
+      "title": "Kymera Therapeutics (NASDAQ:KYMR) CEO Nello Mainolfi Sells 8,502 Shares of Stock",
+      "publisher": "MarketBeat",
+      "published": "2026-12-03T00:14"
+     }
+    ],
+    "short_share_latest": 0.558
+   },
+   "failed": [],
    "read": null
   },
   {
@@ -1020,11 +1041,51 @@
      "sellers": 0,
      "discretionary_sell_value": 0
     },
-    "headlines": [],
-    "short_share_latest": 0.57
+    "headlines": [
+     {
+      "title": "Understanding the Setup: (TRGP) and Scalable Risk",
+      "publisher": "Stock Traders Daily",
+      "published": "2026-12-03T17:32"
+     },
+     {
+      "title": "TRGP Maintained Overweight by Wells Fargo, Price Target Raised to $337",
+      "publisher": "GuruFocus",
+      "published": "2026-12-02T15:19"
+     },
+     {
+      "title": "Targa Resources (NYSE:TRGP) Stock Gets Price Target Increase from Wells Fargo & Company",
+      "publisher": "MarketBeat",
+      "published": "2026-12-02T14:20"
+     },
+     {
+      "title": "Targa Resources Corp. (TRGP) Stock Price, News, Quote & History",
+      "publisher": "Yahoo! Finance Canada",
+      "published": "2026-12-02T10:13"
+     },
+     {
+      "title": "Targa Resources Corp. stock outperforms competitors on strong trading day",
+      "publisher": "MarketWatch",
+      "published": "2026-12-01T21:48"
+     },
+     {
+      "title": "Here's How Much $1000 Invested In Targa Resources 5 Years Ago Would Be Worth Today",
+      "publisher": "Benzinga",
+      "published": "2026-12-01T20:30"
+     },
+     {
+      "title": "Targa's $13.3 Billion Kinetik Deal Could Fuel Its Next Phase of Cash Flow Growth",
+      "publisher": "MarketBeat",
+      "published": "2026-12-01T16:40"
+     },
+     {
+      "title": "TRGP Maintained Overweight by Barclays -- Price Target Raised to $311",
+      "publisher": "GuruFocus",
+      "published": "2026-12-01T15:14"
+     }
+    ],
+    "short_share_latest": 0.672
    },
    "failed": [
-    "news",
     "wikipedia"
    ],
    "read": null
@@ -1047,11 +1108,51 @@
      "sellers": 0,
      "discretionary_sell_value": 0
     },
-    "headlines": [],
-    "short_share_latest": 0.502
+    "headlines": [
+     {
+      "title": "Zacks.com featured highlights include Kohl's, APA, ConocoPhillips and GigaCloud",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-04T06:26"
+     },
+     {
+      "title": "APA Group (ASX:APA): ASX 100 Pipeline Group Faces a Fresh Test of Its Growth Plans",
+      "publisher": "Kalkine Media",
+      "published": "2026-12-04T05:15"
+     },
+     {
+      "title": "APA Group stock faces scrutiny as Keralup hub enters review",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-04T01:18"
+     },
+     {
+      "title": "APA Corp (APA) Valuation Check: Is the Stock Significantly Overvalued?",
+      "publisher": "GuruFocus",
+      "published": "2026-12-03T23:45"
+     },
+     {
+      "title": "APA Corp (APA) Stock Down 5.9% but Still Overvalued -- GF Score: 57/100",
+      "publisher": "GuruFocus",
+      "published": "2026-12-03T23:23"
+     },
+     {
+      "title": "APA slides as crude weakness appears to weigh on energy shares",
+      "publisher": "Quiver Quantitative",
+      "published": "2026-12-03T21:21"
+     },
+     {
+      "title": "Can APA (APA) Run Higher on Rising Earnings Estimates?",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-03T16:20"
+     },
+     {
+      "title": "Best Momentum Stock to Buy for December 3rd",
+      "publisher": "Nasdaq",
+      "published": "2026-12-03T14:00"
+     }
+    ],
+    "short_share_latest": 0.582
    },
    "failed": [
-    "news",
     "wikipedia"
    ],
    "read": null
@@ -1070,55 +1171,15 @@
     "insiders_30d": {
      "buy_value": 0,
      "buyers": [],
-     "sell_value": 7821422,
-     "sellers": 2,
-     "discretionary_sell_value": 7821422
+     "sell_value": 1705826,
+     "sellers": 1,
+     "discretionary_sell_value": 1705826
     },
-    "headlines": [
-     {
-      "title": "Crocs ran 87% in a year and I'm still standing on the sidelines |...",
-      "publisher": "Quantisnow",
-      "published": "2026-12-02T14:41"
-     },
-     {
-      "title": "CROX Sep 2027 140.000 call (CROX270917C00140000) stock price, news, quote and history",
-      "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T13:50"
-     },
-     {
-      "title": "CROX Dec 2027 175.000 call (CROX271217C00175000) interactive stock chart",
-      "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T12:57"
-     },
-     {
-      "title": "Crocs, Inc. (CROX) Stock Price, News, Quote & History",
-      "publisher": "Yahoo! Finance Canada",
-      "published": "2026-12-02T12:40"
-     },
-     {
-      "title": "CROX Stock Quote Price and Forecast",
-      "publisher": "CNN",
-      "published": "2026-12-02T10:18"
-     },
-     {
-      "title": "CROX Jan 2029 65.000 call (CROX290119C00065000) stock price, news, quote and history",
-      "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T09:58"
-     },
-     {
-      "title": "CROX Sep 2027 195.000 call (CROX270917C00195000) interactive stock chart",
-      "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T08:15"
-     },
-     {
-      "title": "CROX Sep 2027 145.000 put (CROX270917P00145000) stock price, news, quote and history",
-      "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T07:56"
-     }
-    ],
-    "short_share_latest": 0.655
+    "headlines": [],
+    "short_share_latest": 0.645
    },
    "failed": [
+    "news",
     "wikipedia"
    ],
    "read": null
@@ -1132,16 +1193,7 @@
    "score": 0,
    "osint_positive": false,
    "osint_negative": false,
-   "events": [
-    {
-     "source": "finra",
-     "kind": "short_volume",
-     "date": "2026-12-03",
-     "polarity": 0,
-     "text": "Short volume collapsed: 38% vs 57% average (z -2.2)",
-     "url": null
-    }
-   ],
+   "events": [],
    "detail": {
     "insiders_30d": {
      "buy_value": 0,
@@ -1150,51 +1202,12 @@
      "sellers": 0,
      "discretionary_sell_value": 0
     },
-    "headlines": [
-     {
-      "title": "Brokers turn to \u2018London playground\u2019 as VLCC market awaits \u2018ketchup effect\u2019",
-      "publisher": "TradeWinds News",
-      "published": "2026-12-03T09:00"
-     },
-     {
-      "title": "CMBT vs INSW stock comparison - side by side",
-      "publisher": "Quantisnow",
-      "published": "2026-12-03T00:07"
-     },
-     {
-      "title": "DRI Healthcare Trust (TSX:DHT.U): The New Catalyst Behind the Market Buzz",
-      "publisher": "kalkine.ca",
-      "published": "2026-12-02T17:13"
-     },
-     {
-      "title": "DHT Jan 2027 25.000 put (DHT270115P00025000) interactive stock chart",
-      "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T10:27"
-     },
-     {
-      "title": "DHT Jan 2027 31.000 call (DHT270115C00031000) stock price, news, quote and history",
-      "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T10:14"
-     },
-     {
-      "title": "DHT Apr 2027 25.000 call (DHT270416C00025000) stock price, news, quote and history",
-      "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T09:30"
-     },
-     {
-      "title": "Teekay Tankers Ltd. (TNK) Stock Price, News, Quote & History",
-      "publisher": "Yahoo! Finance Canada",
-      "published": "2026-12-02T02:43"
-     },
-     {
-      "title": "DHT Holdings (DHT) Stock Could Be Pricey After Strong Earnings And Dividend",
-      "publisher": "Simply Wall St",
-      "published": "2026-12-02T02:09"
-     }
-    ],
-    "short_share_latest": 0.385
+    "headlines": [],
+    "short_share_latest": 0.555
    },
-   "failed": [],
+   "failed": [
+    "news"
+   ],
    "read": null
   },
   {
@@ -1217,47 +1230,47 @@
     },
     "headlines": [
      {
+      "title": "ECO May 2027 145.000 put (ECO270521P00145000) Stock Price, News, Quote & History",
+      "publisher": "Yahoo! Finance Canada",
+      "published": "2026-12-04T07:13"
+     },
+     {
+      "title": "Okeanis Eco Tankers Corp (ECO) Stock Down 4.4% but Still Overvalued -- GF Score: 76/100",
+      "publisher": "GuruFocus",
+      "published": "2026-12-04T01:32"
+     },
+     {
+      "title": "St-Georges Eco-Mining stock posts smaller loss amid restructuring",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-04T00:17"
+     },
+     {
+      "title": "Stock Picks: Eco World And Sunway Construction",
+      "publisher": "BusinessToday Malaysia",
+      "published": "2026-12-04T00:10"
+     },
+     {
+      "title": "ReTo Eco-Solutions (RETO) Stock Is Soaring 36.0% Today Without Company News",
+      "publisher": "GuruFocus",
+      "published": "2026-12-03T15:28"
+     },
+     {
+      "title": "A demo showed wave energy triggering secure digital transactions.",
+      "publisher": "Stock Titan",
+      "published": "2026-12-03T13:30"
+     },
+     {
+      "title": "A demo showed wave energy triggering secure digital transactions.",
+      "publisher": "Stock Titan",
+      "published": "2026-12-03T13:30"
+     },
+     {
       "title": "Eco Atlantic Oil & Gas Stock Faces Selling Pressure as Exploration Uncertainty and Development Risks Weigh on Sentiment",
       "publisher": "kalkine.ca",
       "published": "2026-12-03T11:46"
-     },
-     {
-      "title": "Recent Sell-Off In Eco World Shares Been Excessive, Says CGS",
-      "publisher": "BusinessToday Malaysia",
-      "published": "2026-12-03T02:56"
-     },
-     {
-      "title": "Stock Picks: Top Glove And Eco-Shop Marketing",
-      "publisher": "BusinessToday Malaysia",
-      "published": "2026-12-03T00:17"
-     },
-     {
-      "title": "S&P/TSX Venture Composite Index: Offshore Exploration and Stronger Cash Position Put Eco Atlantic in Focus [TSXV:EOG] \u2014 Small Cap Growth Stock",
-      "publisher": "kalkine.ca",
-      "published": "2026-12-02T17:25"
-     },
-     {
-      "title": "3 Reasons Why Growth Investors Shouldn't Overlook Okeanis Eco Tankers Corp. (ECO)",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-02T16:45"
-     },
-     {
-      "title": "(ECO) Equity Trading Insights (ECO:CA)",
-      "publisher": "Stock Traders Daily",
-      "published": "2026-12-01T23:59"
-     },
-     {
-      "title": "INSW or ECO: Which Shipping Stock Is the Smarter Investment Option?",
-      "publisher": "TradingView",
-      "published": "2026-12-01T14:45"
-     },
-     {
-      "title": "Eco (Atlantic) Oil & Gas Ltd. (TSXV:EOG) Stock Surges 21.21%: Offshore Exploration Opportunities Fuel Investor Optimism",
-      "publisher": "kalkine.ca",
-      "published": "2026-12-01T12:07"
      }
     ],
-    "short_share_latest": 0.568
+    "short_share_latest": 0.421
    },
    "failed": [],
    "read": null
@@ -1280,11 +1293,51 @@
      "sellers": 0,
      "discretionary_sell_value": 0
     },
-    "headlines": [],
-    "short_share_latest": 0.597
+    "headlines": [
+     {
+      "title": "Entegris Inc (ENTG) Stock Up 11.1% but GF Value Says Overvalued -- GF Score: 87/100",
+      "publisher": "GuruFocus",
+      "published": "2026-12-04T01:32"
+     },
+     {
+      "title": "Entegris, Navitas Semiconductor, Nova, Amkor, and Teradyne shares are soaring, what you need to know",
+      "publisher": "StockStory",
+      "published": "2026-12-03T23:31"
+     },
+     {
+      "title": "ENTG May 2027 130.000 call (ENTG270521C00130000) interactive stock chart",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-03T22:11"
+     },
+     {
+      "title": "Entegris (NASDAQ:ENTG) Shares Climb 10.5% - Here's What Happened",
+      "publisher": "MarketBeat",
+      "published": "2026-12-03T21:03"
+     },
+     {
+      "title": "Entegris (ENTG) Stock Is Up 10.6% Today as Chip Stocks Rally",
+      "publisher": "GuruFocus",
+      "published": "2026-12-03T20:56"
+     },
+     {
+      "title": "Why Entegris (ENTG) Stock Is Up Today",
+      "publisher": "Quiver Quantitative",
+      "published": "2026-12-03T18:33"
+     },
+     {
+      "title": "Entegris stock rises nearly 9% as record revenue and manufacturing expansion drive bullish momentum",
+      "publisher": "Traders Union",
+      "published": "2026-12-03T17:22"
+     },
+     {
+      "title": "Entegris Shares Gain Nearly Four Percent on Capacity Expansion Plans : \uae30\uc5c5\uc8fc\uc2dd\uc815\ubcf4 : JKN",
+      "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
+      "published": "2026-12-03T16:02"
+     }
+    ],
+    "short_share_latest": 0.415
    },
    "failed": [
-    "news",
     "wikipedia"
    ],
    "read": null
@@ -1309,6 +1362,26 @@
     },
     "headlines": [
      {
+      "title": "Frontdoor, Inc. (FTDR) Stock Price, News, Quote & History",
+      "publisher": "Yahoo! Finance Canada",
+      "published": "2026-12-04T05:04"
+     },
+     {
+      "title": "FTDR Apr 2027 115.000 put (FTDR270416P00115000) Seasonal returns chart",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-04T02:26"
+     },
+     {
+      "title": "Frontdoor, Inc. (FTDR) stock price, news, quote and history",
+      "publisher": "Yahoo Finance Australia",
+      "published": "2026-12-03T19:05"
+     },
+     {
+      "title": "These IBD 50 Components Are Shaking Off Weakness And Are Stocks To Watch",
+      "publisher": "Investor's Business Daily",
+      "published": "2026-12-03T19:02"
+     },
+     {
       "title": "ANGI vs IPG stock comparison - side by side",
       "publisher": "Quantisnow",
       "published": "2026-12-03T01:16"
@@ -1317,11 +1390,6 @@
       "title": "(FTDR) Movement as an Input in Quant Signal Sets",
       "publisher": "Stock Traders Daily",
       "published": "2026-12-01T05:32"
-     },
-     {
-      "title": "FTDR270115C00060000 interactive stock chart | FTDR Jan 2027 60.000 call stock",
-      "publisher": "Yahoo Finance UK",
-      "published": "2026-11-29T03:49"
      },
      {
       "title": "Ten top-rated consumer discretionary stocks as BofA signals a sector rotation (XLY:NYSEARCA)",
@@ -1334,7 +1402,7 @@
       "published": "2026-11-27T14:51"
      }
     ],
-    "short_share_latest": 0.667
+    "short_share_latest": 0.702
    },
    "failed": [],
    "read": null
@@ -1358,7 +1426,7 @@
      "discretionary_sell_value": 0
     },
     "headlines": [],
-    "short_share_latest": 0.592
+    "short_share_latest": 0.579
    },
    "failed": [
     "news",
@@ -1375,16 +1443,7 @@
    "score": 0,
    "osint_positive": false,
    "osint_negative": false,
-   "events": [
-    {
-     "source": "news",
-     "kind": "velocity",
-     "date": "2026-12-03",
-     "polarity": 0,
-     "text": "News surge: 5 headlines in 24h vs 1.3/day, 4 outlets, tone +0.00",
-     "url": null
-    }
-   ],
+   "events": [],
    "detail": {
     "insiders_30d": {
      "buy_value": 0,
@@ -1397,17 +1456,12 @@
      {
       "title": "RXO, Inc. (RXO) Stock Price, News, Quote & History",
       "publisher": "Yahoo! Finance Canada",
-      "published": "2026-12-03T11:36"
+      "published": "2026-12-03T15:49"
      },
      {
       "title": "(RXO) Movement as an Input in Quant Signal Sets",
       "publisher": "Stock Traders Daily",
       "published": "2026-12-03T05:04"
-     },
-     {
-      "title": "RXO, Inc. (RXO) Stock Forecasts",
-      "publisher": "Yahoo! Finance Canada",
-      "published": "2026-12-02T23:08"
      },
      {
       "title": "RXO Jan 2027 25.000 put (RXO270115P00025000) stock price, news, quote and history",
@@ -1433,9 +1487,14 @@
       "title": "Bonds to buy RXO ready to roll at C.H. Robinson; ratings agencies check in",
       "publisher": "Yahoo Finance",
       "published": "2026-12-01T21:45"
+     },
+     {
+      "title": "C.H. Robinson 8-K Details RXO Deal Financing and Pro Forma Dilution",
+      "publisher": "Minichart",
+      "published": "2026-12-01T13:14"
      }
     ],
-    "short_share_latest": 0.263
+    "short_share_latest": 0.25
    },
    "failed": [],
    "read": null
@@ -1466,47 +1525,47 @@
     },
     "headlines": [
      {
+      "title": "Sintana Energy Inc. (SEI.V) stock price, news, quote and history",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-03T19:45"
+     },
+     {
+      "title": "Solaris Energy Infrastructure (SEI) Stock Could Be 43% Undervalued As Cash Flow Recovers",
+      "publisher": "Simply Wall St",
+      "published": "2026-12-03T18:10"
+     },
+     {
+      "title": "FBIO,GNL,RGCO,LRMR,HPP,EQPT,MTDR,DX,AFCG,BGDE,LFT,GME,PRTS,AGMB,ATLO,OPAL,AN,GROV,SEI,DTI,UPBD,PAL,WVVI,PHIO,PAM | Stock Prices | Quote Comparison - Yahoo Finance",
+      "publisher": "Yahoo! Finance Canada",
+      "published": "2026-12-03T17:04"
+     },
+     {
+      "title": "Why Solaris Energy Infrastructure, Inc. (SEI) Might be Well Poised for a Surge",
+      "publisher": "Nasdaq",
+      "published": "2026-12-03T16:20"
+     },
+     {
+      "title": "SEI GMF Global Fxd Inc H GBP Instl Inc (0P0000OQL8.L) Stock Forum & Discussion - Yahoo Finance",
+      "publisher": "Yahoo! Finance Canada",
+      "published": "2026-12-03T09:01"
+     },
+     {
       "title": "SEI Investments Company (SEIC) Stock forecasts",
       "publisher": "Yahoo Finance Australia",
       "published": "2026-12-03T07:10"
      },
      {
-      "title": "FBIO,GNL,RGCO,LRMR,HPP,EQPT,MTDR,DX,AFCG,BGDE,LFT,GME,PRTS,AGMB,ATLO,OPAL,AN,GROV,SEI,DTI,WVVI,PAL,UPBD,PHIO,PAM | Stock Prices | Quote Comparison - Yahoo Finance",
+      "title": "SEI Investments Company (SEIC) Stock Price, News, Quote & History",
       "publisher": "Yahoo! Finance Canada",
-      "published": "2026-12-02T23:14"
+      "published": "2026-12-03T05:07"
      },
      {
-      "title": "Solaris Energy Infrastructure, Inc. (SEI) Stock Price, News, Quote & History",
-      "publisher": "Yahoo! Finance Canada",
-      "published": "2026-12-02T20:52"
-     },
-     {
-      "title": "SEI ETF ICAV-QiM Gl.Mo.Alp.ETFR (TRNE.MU) Stock Forum & Discussion - Yahoo Finance",
-      "publisher": "Yahoo! Finance Canada",
-      "published": "2026-12-02T20:28"
-     },
-     {
-      "title": "Solaris Energy Infrastructure, Inc. (SEI) is an Incredible Growth Stock: 3 Reasons Why",
-      "publisher": "Yahoo Finance Singapore",
-      "published": "2026-12-02T16:45"
-     },
-     {
-      "title": "The Stratos Family of Companies Enhances Investment Resources...",
-      "publisher": "Quantisnow",
-      "published": "2026-12-02T15:21"
-     },
-     {
-      "title": "When one stock dominates a portfolio, advisers gain options tools to help manage risk.",
-      "publisher": "Stock Titan",
-      "published": "2026-12-02T15:15"
-     },
-     {
-      "title": "TRND.DE Interactive Stock Chart | SEI ETF ICAV-QiM Gl.Mo.Alp.ETFR Stock",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-02T12:59"
+      "title": "SEI May 2027 62.500 call (SEI270521C00062500) stock price, news, quote and history",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-03T00:22"
      }
     ],
-    "short_share_latest": 0.465
+    "short_share_latest": 0.425
    },
    "failed": [],
    "read": null
@@ -1524,9 +1583,9 @@
     {
      "source": "news",
      "kind": "velocity",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "polarity": 0,
-     "text": "News surge: 8 headlines in 24h vs 2.3/day, 7 outlets, tone +0.12",
+     "text": "News surge: 14 headlines in 24h vs 2.5/day, 9 outlets, tone +0.14",
      "url": null
     }
    ],
@@ -1540,114 +1599,47 @@
     },
     "headlines": [
      {
-      "title": "Jefferies initiated coverage on Sezzle with a new price target",
-      "publisher": "Quantisnow",
-      "published": "2026-12-03T12:54"
-     },
-     {
-      "title": "Sezzle (NASDAQ:SEZL) Delivers High Growth and Improving Fundamentals",
-      "publisher": "ChartMill",
-      "published": "2026-12-03T10:40"
-     },
-     {
-      "title": "Sezzle Inc. (SEZL) stock price, news, quote and history",
-      "publisher": "Yahoo Finance Australia",
-      "published": "2026-12-03T09:42"
-     },
-     {
-      "title": "Jefferies initiates Sezzle stock with Buy on fintech super app pivot",
-      "publisher": "Investing.com UK",
-      "published": "2026-12-03T08:32"
-     },
-     {
-      "title": "Sezzle Inc. (SEZL) Stock Forecasts",
-      "publisher": "Yahoo! Finance Canada",
-      "published": "2026-12-03T04:33"
-     },
-     {
-      "title": "Sezzle Inc. (SEZL) Stock Forecasts",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-02T18:57"
-     },
-     {
-      "title": "Buy-Now-Pay-Later Sezzle Eyes Breakout As Holiday Shopping Picks Up",
-      "publisher": "Investor's Business Daily",
-      "published": "2026-12-02T17:58"
-     },
-     {
-      "title": "SEZL Dec 2026 80.000 put (SEZL261218P00080000) Interactive Stock Chart - Yahoo Finance",
-      "publisher": "Yahoo! Finance Canada",
-      "published": "2026-12-02T14:47"
-     }
-    ],
-    "short_share_latest": 0.545
-   },
-   "failed": [
-    "wikipedia"
-   ],
-   "read": null
-  },
-  {
-   "symbol": "SWK",
-   "name": "STANLEY BLACK & DECKER, INC.",
-   "why": [
-    "candidate"
-   ],
-   "score": 0,
-   "osint_positive": false,
-   "osint_negative": false,
-   "events": [],
-   "detail": {
-    "insiders_30d": {
-     "buy_value": 0,
-     "buyers": [],
-     "sell_value": 0,
-     "sellers": 0,
-     "discretionary_sell_value": 0
-    },
-    "headlines": [
-     {
-      "title": "Stanley Black And Decker (SWK) Stock May Be Fairly Priced On Cash Flow",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-02T21:17"
-     },
-     {
-      "title": "What Stanley Black & Decker Holders Got Right",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-02T16:17"
-     },
-     {
-      "title": "Stanley Black & Decker (SWK) Following Cost Led Margin Gains Is The Stock Already Fully Valued",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-02T10:08"
-     },
-     {
-      "title": "Learn Why The Bull Case For Stanley Black And Decker Stock Could Change Following Margin Gains",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-02T09:08"
-     },
-     {
-      "title": "Stanley Black & Decker, Inc. (SWK) Stock Price, News, Quote & History",
-      "publisher": "Yahoo! Finance Canada",
-      "published": "2026-12-02T06:38"
-     },
-     {
-      "title": "What Did SWK Stock Investors Miss Before The Run?",
-      "publisher": "Trefis",
-      "published": "2026-12-01T17:31"
-     },
-     {
-      "title": "Stanley Black & Decker (SWK)'s True Worth: Is the Stock Overpriced or Fairly Priced?",
+      "title": "SEZL Reiterated Buy by Needham -- $220 Price Target",
       "publisher": "GuruFocus",
-      "published": "2026-12-01T15:50"
+      "published": "2026-12-04T11:56"
      },
      {
-      "title": "SWK News | STANLEY BLACK & DECKER INC (NYSE:SWK)",
-      "publisher": "ChartMill",
-      "published": "2026-11-30T23:02"
+      "title": "Needham reiterates Sezzle stock Buy rating on bank charter, SezzleCash growth",
+      "publisher": "Investing.com",
+      "published": "2026-12-04T11:28"
+     },
+     {
+      "title": "Earnings Beat Change The Bull Case For Sezzle (SEZL)?",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-04T05:20"
+     },
+     {
+      "title": "Is Sezzle (SEZL) Above Fair Value After Raised Earnings Guidance?",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-04T03:16"
+     },
+     {
+      "title": "Sezzle (SEZL) Stock May Be Overvalued On Its Huge Three Year Run",
+      "publisher": "Simply Wall St",
+      "published": "2026-12-04T00:12"
+     },
+     {
+      "title": "Jefferies Initiates Coverage of Sezzle with Buy",
+      "publisher": "Nasdaq",
+      "published": "2026-12-04T00:05"
+     },
+     {
+      "title": "Sezzle Inc. (0SE0.DE) stock major holders",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-03T22:59"
+     },
+     {
+      "title": "Is Sezzle (SEZL) Undervalued Following SezzleCash Launch And Early Uptake?",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-03T22:09"
      }
     ],
-    "short_share_latest": 0.669
+    "short_share_latest": 0.614
    },
    "failed": [
     "wikipedia"
@@ -1655,8 +1647,8 @@
    "read": null
   },
   {
-   "symbol": "TREX",
-   "name": "TREX CO INC",
+   "symbol": "TTC",
+   "name": "TORO CO",
    "why": [
     "candidate"
    ],
@@ -1667,63 +1659,63 @@
     {
      "source": "sec",
      "kind": "8-K",
-     "date": "2026-12-01",
+     "date": "2026-12-03",
      "polarity": 0,
-     "text": "8-K: results announced",
-     "url": "https://www.sec.gov/Archives/edgar/data/1069878/000119312526483137/trex-20261104.htm"
+     "text": "8-K: officer or director change",
+     "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000054/ttc-20261130.htm"
     }
    ],
    "detail": {
     "insiders_30d": {
      "buy_value": 0,
      "buyers": [],
-     "sell_value": 215461,
-     "sellers": 3,
-     "discretionary_sell_value": 215461
+     "sell_value": 0,
+     "sellers": 0,
+     "discretionary_sell_value": 0
     },
     "headlines": [
      {
-      "title": "Trex Company, Inc. (TREX) Stock Forecasts",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-02T18:59"
+      "title": "J-Power buys 49% stake in Vietnamese rooftop solar company",
+      "publisher": "TradingView",
+      "published": "2026-12-04T11:12"
      },
      {
-      "title": "Outdoor Stocks To Follow Now - December 2nd",
-      "publisher": "MarketBeat",
-      "published": "2026-12-02T18:20"
+      "title": "How (TTC) Movements Inform Risk Allocation Models",
+      "publisher": "Stock Traders Daily",
+      "published": "2026-12-03T18:24"
      },
      {
-      "title": "TREX Apr 2027 57.500 call (TREX270416C00057500) interactive stock chart",
+      "title": "J-POWER will become a strategic shareholder of TTC Energy.",
+      "publisher": "Vietnam.vn",
+      "published": "2026-12-03T17:23"
+     },
+     {
+      "title": "TTC and J-POWER sign strategic cooperation agreement, opening up new development opportunities.",
+      "publisher": "Vietnam.vn",
+      "published": "2026-12-03T15:18"
+     },
+     {
+      "title": "Toro Company (The) (TTC) Stock forecasts",
       "publisher": "Yahoo Finance UK",
-      "published": "2026-12-02T13:51"
+      "published": "2026-12-03T12:54"
      },
      {
-      "title": "Stock market investors lose N358bn after Dangote Refinery debut",
-      "publisher": "TheStar",
-      "published": "2026-12-02T08:33"
+      "title": "Toro Company board member D. Christian Koch to resign effective December 8",
+      "publisher": "Investing.com India",
+      "published": "2026-12-03T11:54"
      },
      {
-      "title": "NGX starts December in the red as banking stocks erase N357 billion",
-      "publisher": "Nairametrics",
-      "published": "2026-12-02T05:19"
+      "title": "Form 8K Toro Co For: 3 December By Investing.com",
+      "publisher": "Investing.com India",
+      "published": "2026-12-03T11:44"
      },
      {
-      "title": "Financial Equities Crash Local Stock Exchange by 0.22%",
-      "publisher": "Business Post Nigeria",
-      "published": "2026-12-02T05:10"
-     },
-     {
-      "title": "Builders FirstSource Inc. stock underperforms Tuesday when compared to competitors",
-      "publisher": "MarketWatch",
-      "published": "2026-12-01T22:20"
-     },
-     {
-      "title": "TREX: Amendment: Trex Company Inc. filed SEC Form 8-K: Results of...",
-      "publisher": "Quantisnow",
-      "published": "2026-12-01T19:23"
+      "title": "The Toro Company Announces Director Koch\u2019s Resignation",
+      "publisher": "TipRanks",
+      "published": "2026-12-03T11:34"
      }
     ],
-    "short_share_latest": 0.601
+    "short_share_latest": 0.347
    },
    "failed": [
     "wikipedia"
@@ -1748,51 +1740,11 @@
      "sellers": 0,
      "discretionary_sell_value": 0
     },
-    "headlines": [
-     {
-      "title": "Victory Capital Holdings, Inc. (VCTR) Stock Forecasts",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T02:19"
-     },
-     {
-      "title": "Victory Capital Holdings, Inc. (VCTR) Stock Forecasts",
-      "publisher": "Yahoo! Finance Canada",
-      "published": "2026-12-02T21:51"
-     },
-     {
-      "title": "Victory Capital Holdings Inc (VCTR) Stock Up 3.4% but GF Value Says Overvalued -- GF Score: 93/100",
-      "publisher": "GuruFocus",
-      "published": "2026-12-02T00:01"
-     },
-     {
-      "title": "VCTR270115C00145000 Interactive Stock Chart | VCTR Jan 2027 145.000 call Stock",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-01T13:13"
-     },
-     {
-      "title": "Market Gains Come With Critical Test; Palo Alto, Hasbro, Victory Capital In Focus",
-      "publisher": "Investor's Business Daily",
-      "published": "2026-11-30T21:31"
-     },
-     {
-      "title": "VCTR270416P00070000 Interactive Stock Chart | VCTR Apr 2027 70.000 put Stock - Yahoo Finance",
-      "publisher": "Yahoo! Finance Canada",
-      "published": "2026-11-30T17:10"
-     },
-     {
-      "title": "1,812,546 Victory Capital Holdings, Inc. $VCTR Shares Sold by State Street Corp",
-      "publisher": "MarketBeat",
-      "published": "2026-11-29T09:59"
-     },
-     {
-      "title": "Victory Capital Holdings . Class A Stock Price Forecast. Should You Buy VCTR?",
-      "publisher": "StockInvest.us",
-      "published": "2026-11-27T22:21"
-     }
-    ],
-    "short_share_latest": 0.733
+    "headlines": [],
+    "short_share_latest": 0.732
    },
    "failed": [
+    "news",
     "wikipedia"
    ],
    "read": null
@@ -1810,9 +1762,9 @@
     {
      "source": "finra",
      "kind": "short_volume",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "polarity": 0,
-     "text": "Short volume collapsed: 21% vs 62% average (z -3.5)",
+     "text": "Short volume collapsed: 23% vs 60% average (z -2.5)",
      "url": null
     }
    ],
@@ -1820,16 +1772,55 @@
     "insiders_30d": {
      "buy_value": 0,
      "buyers": [],
-     "sell_value": 3321756,
+     "sell_value": 4490321,
      "sellers": 6,
      "discretionary_sell_value": 909731
     },
-    "headlines": [],
-    "short_share_latest": 0.21
+    "headlines": [
+     {
+      "title": "Xometry director reports $1.17 million stock sale by spouse",
+      "publisher": "Investing.com",
+      "published": "2026-12-04T10:47"
+     },
+     {
+      "title": "Trading the Move, Not the Narrative: (XMTR) Edition",
+      "publisher": "Stock Traders Daily",
+      "published": "2026-12-04T05:34"
+     },
+     {
+      "title": "Xometry (NASDAQ:XMTR) Director Randolph Altschuler Sells 10,000 Shares of Stock",
+      "publisher": "MarketBeat",
+      "published": "2026-12-04T00:15"
+     },
+     {
+      "title": "Xometry, Inc. (XMTR) Stock Price, News, Quote & History",
+      "publisher": "Yahoo! Finance Canada",
+      "published": "2026-12-03T23:31"
+     },
+     {
+      "title": "Xometry CFO James Miln sells $467k in company stock By Investing.com",
+      "publisher": "Investing.com UK",
+      "published": "2026-12-03T08:32"
+     },
+     {
+      "title": "Xometry Inc (XMTR) CFO James Miln Sells 4,000 Shares",
+      "publisher": "GuruFocus",
+      "published": "2026-12-03T02:44"
+     },
+     {
+      "title": "Xometry (NASDAQ:XMTR) Stock: Insider James Miln Sells 4,000 Shares",
+      "publisher": "MarketBeat",
+      "published": "2026-12-03T00:14"
+     },
+     {
+      "title": "Xometry Reports Surge in High-Value, ITAR-Regulated Work for Arizona Manufacturers",
+      "publisher": "Quiver Quantitative",
+      "published": "2026-12-02T14:13"
+     }
+    ],
+    "short_share_latest": 0.232
    },
-   "failed": [
-    "news"
-   ],
+   "failed": [],
    "read": null
   }
  ]

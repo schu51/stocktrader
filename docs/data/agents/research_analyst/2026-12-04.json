@@ -1,0 +1,163 @@
+{
+  "agent": "research_analyst",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T14:23:34+00:00",
+  "status": "amber",
+  "headline": "AI/semis are gapping down hard premarket (NVDA -7.4%, ARM -8.3%, AMD -6.0%, AVGO -5.0% and below its 50MA; 17 names on the avoid list) with SPY below its 50MA and the book 9% off peak, so stay selective; no holding is gapping, but GILD sits 4.3% above its stop.",
+  "calls": [
+    {
+      "subject": "GILD",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "latest.json:positions[GILD].stop_loss",
+        "options_sentiment.json:reads[GILD].options_score"
+      ],
+      "why": "Price 174.08 is 4.3% above the 166.63 stop; options lean bullish (+2, 84% of premium on calls) but a soft open could tag the stop."
+    },
+    {
+      "subject": "MAR",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "osint_latest.json:companies[MAR].events(insider)",
+        "osint_latest.json:summary"
+      ],
+      "why": "Heavy discretionary insider selling ($37.2M outside 10b5-1 by 7 sellers), OSINT -1; options neutral (0); 6.9% above stop."
+    },
+    {
+      "subject": "ETON",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[ETON].events(insider)",
+        "latest.json:positions[ETON].company.pct_from_high"
+      ],
+      "why": "Discretionary insider selling ($6.6M by 3 sellers, OSINT -1) near the 52-week high (3.1% off); stop is far (31.9%)."
+    },
+    {
+      "subject": "TTAN",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "screener.json:rs_ranks.TTAN",
+        "latest.json:positions[TTAN].unrealized_pnl_pct",
+        "options_sentiment.json:reads[TTAN]"
+      ],
+      "why": "RS rank 10 and -10.9% on the position, options bearish (-1, skew -18); a laggard in a momentum book."
+    },
+    {
+      "subject": "WK",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.WK"
+      ],
+      "why": "RS rank 18, well below 50; options neutral; stop 29% away."
+    },
+    {
+      "subject": "REAL",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[REAL].events(velocity)",
+        "options_sentiment.json:reads[REAL]"
+      ],
+      "why": "News surge (17 headlines in 24h vs 1.7/day, tone +0.24) but options lean bearish (-1); attention, not proof."
+    },
+    {
+      "subject": "CRL",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "options_sentiment.json:reads[CRL].options_score",
+        "screener.json:rs_ranks.CRL"
+      ],
+      "why": "Options bullish +3 with 69% of calls opening new positions, RS 95, 14% above stop; options read is still being measured."
+    },
+    {
+      "subject": "MO",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "options_sentiment.json:reads[MO].options_score"
+      ],
+      "why": "Options bullish +3 (9,512 calls vs 2,379 puts, 97% premium on calls); RS 81; context only."
+    },
+    {
+      "subject": "TRGP",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "screener.json:candidates[TRGP]",
+        "osint_latest.json:companies[TRGP].events(8-K)",
+        "options_sentiment.json:reads[TRGP]"
+      ],
+      "why": "Top candidate: RS 88, thesis B (57), modest 15% extension, energy sector leader; OSINT +1 on an 8-K material agreement; options +1."
+    },
+    {
+      "subject": "DHT",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[DHT]",
+        "options_sentiment.json:reads[DHT]"
+      ],
+      "why": "RS 94, thesis C, modest extension; unusual calls (11,474 vs 653 puts, 87% opening) but C grade does not qualify under SELECTIVE."
+    },
+    {
+      "subject": "RXO",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "screener.json:candidates[RXO].setup_reason",
+        "options_sentiment.json:reads[RXO].options_score"
+      ],
+      "why": "RS 98 but thesis D, 50% extended with BB overextended, and options bearish (-2: 4,118 puts vs 132 calls); late-entry risk."
+    },
+    {
+      "subject": "XMTR",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[XMTR]",
+        "osint_latest.json:companies[XMTR].events(short_volume)"
+      ],
+      "why": "RS 97, thesis D, 29% extended; short-volume event flagged with OSINT score 0."
+    },
+    {
+      "subject": "SEZL",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[SEZL]",
+        "osint_latest.json:companies[SEZL].events(velocity)"
+      ],
+      "why": "RS 97, thesis D, highly extended 46%; news-velocity event with OSINT score 0; options +1."
+    }
+  ],
+  "notes": [
+    "CALL: SELECTIVE \u2014 neutral regime (SPY 739 below its 50MA 755, above 200MA), a broad AI/semis gap-down and a 9.0% drawdown (CAUTION) argue for A/B-thesis entries only: TRGP and COLD from the screener, ZS and NET (B) from premarket top_candidates.",
+    "Freshness: osint, premarket, screener and latest are from today. options_sentiment.json and big_movers.json are dated 2026-12-03, ops_status.json is from 2026-12-03 22:30 UTC, and theses.json is from 2026-11-28.",
+    "Screener health: universe_size 1370 (expected ~518: check whether the universe changed on purpose), price_source alpaca, data_coverage 99.7%, 50 final candidates, RS threshold 80.",
+    "Ops: amber (no red checks). There are 10 failure issues open more than 2 days (Weekly Review, Ops monitor, Daily Eval, Macro Research).",
+    "CTLP (281 sh, about $3.1k) is inactive on Alpaca (delisted or acquired), has no stop and cannot be traded; it needs a manual check.",
+    "Premarket avoids: PATH, CRWV, ARM, VEEV, NVDA, AMD, MRVL, KLAC, APLD, AMAT, SMCI, VRT, AVGO, ON, QCOM, ANET, APH. gap_up_priority: S, TTD. SLAB is the only semis holding and has no gap alert.",
+    "Holdings with no screener RS rank (not in universe): ETON, REAL, VCEL, CTLP. No holding has an options score at or below -2.",
+    "Catalyst watch (watch-only, earnings_far_from_high pattern, hit_rate 2.9%, lift 25x, estimated dates): VSXY 12-04; AVAV, ASO, BRZE, CBRL, SAIL 12-08; CHWY, ORCL, PL, NAVN, NDSN 12-09; CIEN, LULU, RH, COST 12-10.",
+    "OSINT: KYMR +1 on an activist-style 13D/A (not in candidates top list). DG had a routine 10-Q and 8-K, discounted."
+  ]
+}

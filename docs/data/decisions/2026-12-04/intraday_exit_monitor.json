@@ -170,5 +170,251 @@
     "sha": "a1ac58789acd"
    }
   }
+ },
+ {
+  "at": "2026-12-04T15:45:53+00:00",
+  "job": "intraday_exit_monitor",
+  "kind": "stop",
+  "symbol": "CTLP",
+  "output": {
+   "request": {
+    "symbol": "CTLP",
+    "qty": "281",
+    "side": "sell",
+    "type": "stop",
+    "time_in_force": "gtc",
+    "stop_price": "10.69"
+   },
+   "order_id": null,
+   "status": null,
+   "error": "asset CTLP is not active"
+  },
+  "why": {
+   "reason": "stop moved to 10.69",
+   "rule": "stop_move",
+   "facts": {
+    "previous": null,
+    "new_stop": 10.69
+   }
+  },
+  "rule_version": {
+   "code": "0bafbbc",
+   "rules": "sma200_exit",
+   "gates": [
+    "atr_stop",
+    "ma50_room"
+   ],
+   "weights": 3
+  },
+  "inputs": {
+   "screener.json": {
+    "at": "2026-12-04T14:15:56.045809",
+    "sha": "2168337c2950"
+   },
+   "latest.json": {
+    "at": "2026-12-04T15:01:07.810817",
+    "sha": "1143ba1a9435"
+   },
+   "trades.json": {
+    "at": null,
+    "sha": "afeeb838eb84"
+   },
+   "experiments.json": {
+    "at": "2026-11-28T13:16:19.101926",
+    "sha": "77e45641f39f"
+   },
+   "theses.json": {
+    "at": "2026-11-28T14:28:31.257125",
+    "sha": "80b7ca7c04a1"
+   },
+   "weights.json": {
+    "at": null,
+    "sha": "7b16bf1c6a04"
+   },
+   "universe.json": {
+    "at": "2026-11-28T12:00:56+00:00",
+    "sha": "8a76d27bdf86"
+   },
+   "premarket.json": {
+    "at": "2026-12-04T06:00:52.553964-08:00",
+    "sha": "b2b1185fff15"
+   },
+   "sma50_cache.json": {
+    "at": "2026-12-04",
+    "sha": "4b369998174d"
+   },
+   "osint_latest.json": {
+    "at": "2026-12-04T13:01:51+00:00",
+    "sha": "2ff29e67b32f"
+   },
+   "options_sentiment.json": {
+    "at": "2026-12-03T21:17:33+00:00",
+    "sha": "2c43c18f4e40"
+   },
+   "big_movers.json": {
+    "at": "2026-12-03T21:32:54+00:00",
+    "sha": "a1ac58789acd"
+   }
+  }
+ },
+ {
+  "at": "2026-12-04T15:45:54+00:00",
+  "job": "intraday_exit_monitor",
+  "kind": "cancel",
+  "symbol": "*",
+  "output": {
+   "request": {
+    "order_id": "9ee94c97-cc26-4bf8-8d7d-08ce28157e1b"
+   },
+   "order_id": null,
+   "status": null,
+   "error": null
+  },
+  "why": null,
+  "rule_version": {
+   "code": "0bafbbc",
+   "rules": "sma200_exit",
+   "gates": [
+    "atr_stop",
+    "ma50_room"
+   ],
+   "weights": 3
+  },
+  "inputs": {
+   "screener.json": {
+    "at": "2026-12-04T14:15:56.045809",
+    "sha": "2168337c2950"
+   },
+   "latest.json": {
+    "at": "2026-12-04T15:01:07.810817",
+    "sha": "1143ba1a9435"
+   },
+   "trades.json": {
+    "at": null,
+    "sha": "afeeb838eb84"
+   },
+   "experiments.json": {
+    "at": "2026-11-28T13:16:19.101926",
+    "sha": "77e45641f39f"
+   },
+   "theses.json": {
+    "at": "2026-11-28T14:28:31.257125",
+    "sha": "80b7ca7c04a1"
+   },
+   "weights.json": {
+    "at": null,
+    "sha": "7b16bf1c6a04"
+   },
+   "universe.json": {
+    "at": "2026-11-28T12:00:56+00:00",
+    "sha": "8a76d27bdf86"
+   },
+   "premarket.json": {
+    "at": "2026-12-04T06:00:52.553964-08:00",
+    "sha": "b2b1185fff15"
+   },
+   "sma50_cache.json": {
+    "at": "2026-12-04",
+    "sha": "4b369998174d"
+   },
+   "osint_latest.json": {
+    "at": "2026-12-04T13:01:51+00:00",
+    "sha": "2ff29e67b32f"
+   },
+   "options_sentiment.json": {
+    "at": "2026-12-03T21:17:33+00:00",
+    "sha": "2c43c18f4e40"
+   },
+   "big_movers.json": {
+    "at": "2026-12-03T21:32:54+00:00",
+    "sha": "a1ac58789acd"
+   }
+  }
+ },
+ {
+  "at": "2026-12-04T15:45:54+00:00",
+  "job": "intraday_exit_monitor",
+  "kind": "stop",
+  "symbol": "SJM",
+  "output": {
+   "request": {
+    "symbol": "SJM",
+    "qty": "28",
+    "side": "sell",
+    "type": "stop",
+    "time_in_force": "gtc",
+    "stop_price": "131.56"
+   },
+   "order_id": "a81868bb-4679-4b4a-84ab-d6308d36fd9a",
+   "status": "pending_new",
+   "error": null
+  },
+  "why": {
+   "reason": "stop moved to 131.56",
+   "rule": "stop_move",
+   "facts": {
+    "previous": 121.83,
+    "new_stop": 131.56
+   }
+  },
+  "rule_version": {
+   "code": "0bafbbc",
+   "rules": "sma200_exit",
+   "gates": [
+    "atr_stop",
+    "ma50_room"
+   ],
+   "weights": 3
+  },
+  "inputs": {
+   "screener.json": {
+    "at": "2026-12-04T14:15:56.045809",
+    "sha": "2168337c2950"
+   },
+   "latest.json": {
+    "at": "2026-12-04T15:01:07.810817",
+    "sha": "1143ba1a9435"
+   },
+   "trades.json": {
+    "at": null,
+    "sha": "afeeb838eb84"
+   },
+   "experiments.json": {
+    "at": "2026-11-28T13:16:19.101926",
+    "sha": "77e45641f39f"
+   },
+   "theses.json": {
+    "at": "2026-11-28T14:28:31.257125",
+    "sha": "80b7ca7c04a1"
+   },
+   "weights.json": {
+    "at": null,
+    "sha": "7b16bf1c6a04"
+   },
+   "universe.json": {
+    "at": "2026-11-28T12:00:56+00:00",
+    "sha": "8a76d27bdf86"
+   },
+   "premarket.json": {
+    "at": "2026-12-04T06:00:52.553964-08:00",
+    "sha": "b2b1185fff15"
+   },
+   "sma50_cache.json": {
+    "at": "2026-12-04",
+    "sha": "4b369998174d"
+   },
+   "osint_latest.json": {
+    "at": "2026-12-04T13:01:51+00:00",
+    "sha": "2ff29e67b32f"
+   },
+   "options_sentiment.json": {
+    "at": "2026-12-03T21:17:33+00:00",
+    "sha": "2c43c18f4e40"
+   },
+   "big_movers.json": {
+    "at": "2026-12-03T21:32:54+00:00",
+    "sha": "a1ac58789acd"
+   }
+  }
  }
 ]

@@ -1,0 +1,129 @@
+{
+ "agent": "performance_risk",
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T21:50:00+00:00",
+ "status": "amber",
+ "headline": "Bad news first: the last-20-trades profit factor is still 0.15 (4 wins in 20) even though the account recovered 1.0% to $106,693.46 (8.5% below peak, from 9.4%); TTAN bounced to -6.2% but is still broken, MAR is newly broken on insider selling plus a 1.13 put/call, and CTLP still has no stop.",
+ "calls": [
+  {
+   "subject": "TTAN",
+   "direction": "broken",
+   "horizon_days": 10,
+   "confidence": "medium",
+   "evidence": [
+    "screener.json:rs_ranks.TTAN=10",
+    "latest.json:positions.TTAN.unrealized_pnl_pct=-6.15",
+    "latest.json:positions.TTAN.stop_loss=61.94",
+    "options_sentiment.json:TTAN.options_score=1",
+    "alphavantage:REALTIME_PUT_CALL_RATIO"
+   ],
+   "why": "Still lags on RS (10) and P&L (-6.2%), but the post-earnings bounce (69.72 -> 77.50) cleared the options read: score +1 (was -1) and live put/call 0.68 (1.28 at yesterday's close); the stop is 20.1% below price."
+  },
+  {
+   "subject": "MAR",
+   "direction": "broken",
+   "horizon_days": 10,
+   "confidence": "low",
+   "evidence": [
+    "osint_latest.json:companies.MAR.score=-1",
+    "alphavantage:REALTIME_PUT_CALL_RATIO",
+    "screener.json:rs_ranks.MAR=87",
+    "latest.json:positions.MAR.unrealized_pnl_pct=-0.49",
+    "latest.json:positions.MAR.stop_loss=396.26"
+   ],
+   "why": "Broken by the rule: $37.2M discretionary insider selling (7 sellers, OSINT -1) and a live full-chain put/call of 1.13 (repo options read neutral 0); RS 87 still leads and it is only -0.5% with the stop 6.3% away, so low confidence."
+  },
+  {
+   "subject": "WK",
+   "direction": "broken",
+   "horizon_days": 10,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:rs_ranks.WK=18",
+    "alphavantage:REALTIME_PUT_CALL_RATIO",
+    "options_sentiment.json:WK.options_score=1",
+    "latest.json:positions.WK.unrealized_pnl_pct=5.57",
+    "latest.json:positions.WK.stop_loss=49.16"
+   ],
+   "why": "Broken by the rule (RS 18 plus live put/call 14.55, from 62.5), but the chain is thin and the measured read is +1 (218 puts vs 288 calls); +5.6% with the stop 28.9% away, so most of the gain is unprotected."
+  },
+  {
+   "subject": "ETON",
+   "direction": "intact",
+   "horizon_days": 10,
+   "confidence": "low",
+   "evidence": [
+    "osint_latest.json:companies.ETON.score=-1",
+    "options_sentiment.json:ETON.options_score=3",
+    "alphavantage:REALTIME_PUT_CALL_RATIO",
+    "latest.json:positions.ETON.stop_loss=46.65"
+   ],
+   "why": "Weakening on $6.6M discretionary insider selling (3 sellers) with no RS rank; options +3 and a live put/call of 0.58 do not confirm it; +16.7% with the stop 35.7% below price."
+  },
+  {
+   "subject": "REAL",
+   "direction": "intact",
+   "horizon_days": 10,
+   "confidence": "low",
+   "evidence": [
+    "options_sentiment.json:REAL.options_score=-1",
+    "osint_latest.json:companies.REAL.score=1",
+    "latest.json:positions.REAL.unrealized_pnl_pct=0.77",
+    "latest.json:positions.REAL.stop_loss=8.8"
+   ],
+   "why": "Weakening on a bearish options read (-1, 426 puts vs 218 calls) with no RS rank; OSINT turned +1 on a news surge and yesterday's live put/call (0.56) did not confirm; +0.8%, stop 25.6% away. Not re-checked live (budget)."
+  },
+  {
+   "subject": "GILD",
+   "direction": "intact",
+   "horizon_days": 10,
+   "confidence": "low",
+   "evidence": [
+    "latest.json:positions.GILD.current_price=174.92",
+    "latest.json:positions.GILD.stop_loss=166.63",
+    "screener.json:rs_ranks.GILD=82",
+    "options_sentiment.json:GILD.options_score=1"
+   ],
+   "why": "Weakening only on distance to stop (4.7%, from 2.9%); RS 82 and options +1 are supportive and the stop is above cost, so an exit keeps a small gain."
+  },
+  {
+   "subject": "SJM",
+   "direction": "intact",
+   "horizon_days": 10,
+   "confidence": "low",
+   "evidence": [
+    "decisions/2026-12-04/intraday_exit_monitor.json:SJM.stop_move",
+    "latest.json:positions.SJM.stop_loss=131.56",
+    "screener.json:rs_ranks.SJM=74",
+    "options_sentiment.json:SJM.options_score=1"
+   ],
+   "why": "Weakening only on distance to stop: today's break-even move (121.83 -> 131.56) left it 3.4% below price; RS 74, options +1 and +4.0%, and a stop-out keeps a small gain."
+  },
+  {
+   "subject": "VCEL",
+   "direction": "intact",
+   "horizon_days": 10,
+   "confidence": "low",
+   "evidence": [
+    "options_sentiment.json:VCEL.options_score=-1",
+    "alphavantage:REALTIME_PUT_CALL_RATIO",
+    "latest.json:positions.VCEL.unrealized_pnl_pct=45.82",
+    "latest.json:positions.VCEL.stop_loss=43.45"
+   ],
+   "why": "The bearish skew read (-1, +18 vol pts) is cleared by a live put/call of 0.12; best holding at +45.8%, but the stop is 31.1% below price, so most of the gain is unprotected."
+  }
+ ],
+ "notes": [
+  "BAD NEWS FIRST: last-20-trades profit factor 0.15 (eval_latest.json, dated 2026-12-03): 20 trades, win rate 20%, avg win +6.03% vs avg loss -10.15%, expectancy -6.92%/trade, -$3,828.06. All-time PF 0.58 over 100 trades (-$5,854.69). No trade has closed since 12-01, so this cannot improve until exits happen.",
+  "Drawdown: 8.49% below peak ($106,693.46 post-market vs $116,590.55 on 2026-10-06; 8.47% on the 21:30 sync at $106,713.70), 6.5 points from the 15% red line and 0.9 points better than yesterday. Regime neutral (SPY 739.18 above 200MA 732.17, below 50MA 754.68; rs_threshold 80).",
+  "Today: post-market $106,693.46 vs $105,590.41 on 12-03 (+$1,103.05, +1.04%), intraday high ~$107,003 at 16:00 UTC. 16 positions (13 winners / 3 losers), unrealized +$3,959.57 (from +$2,856.52), cash $49,783.87, risk LOW (24.0). Main bot: 0 signals, 0 orders, 0 skips (daily_opening_buys ranked TRGP, XMTR, SEZL, RXO, DHT top; no buy records). No exits, no closed trades. Stops: SJM raised 121.83 -> 131.56 (break-even+0.5% rule, order pending_new); CRL and GILD updates skipped because the existing stops are already there.",
+  "EXECUTION, TTAN trim mismatch: trades.json records an EARNINGS_TRIM of 11 shares at 73.84 on 2026-11-30 (-$96.14), but trades.json shares and the broker position (latest.json) both still show 23. Either the trim never filled or the ledger is wrong; needs a check at the broker (fifth day flagged).",
+  "EXECUTION, CTLP: 281 shares (~$3,147, +5.3%) still have no stop. The intraday exit monitor tried a 10.69 stop 13 times today, each rejected 'asset CTLP is not active'; options feed 'no price', SEC lookup failed. Open since 2026-11-06; needs a manual decision at the broker.",
+  "EXECUTION, stop fills: none today. Last 10 (eval live.stop_fills): mean slip -2.64%, median -0.10%, 1 gapped past 2% (worst VCYT -24.6%).",
+  "EXECUTION, tracking gap now under the 3-point threshold: eval_latest (12-03) live -2.77% vs backtest -0.25% over 30 days, gap -2.52 pts (was -3.05, -3.45). Rollback watch on sma200_exit: 16 trading days, not watching, not triggered.",
+  "Thesis health across 16 holdings: 8 intact (CRL, DG, FDS, HLT, KVYO, MO, SLAB, VCEL), 4 weakening (ETON, REAL, GILD, SJM), 3 broken (TTAN, MAR, WK; all have broker stops, 20.1%, 6.3% and 28.9% away), 1 not assessable (CTLP). Changes vs 12-03: MAR intact -> broken (insider selling plus live put/call 1.13); KVYO weakening -> intact (options 0, was -1; RS 52); VCEL weakening -> intact (live put/call clears skew read); SJM intact -> weakening (stop raised to 3.4% away); TTAN still broken but much better (-15.6% -> -6.2%, options -1 -> +1). A P&L lag here means a real loss; MAR's -0.5% was not counted.",
+  "Patterns (100 closed trades in trade_attribution.json, 15:46 UTC): unchanged this week; no trades closed since 12-01. (1) Quick failures: 27 trades closed within 3 days, 0% won, -$4,556. (2) Trend-break exits: 69 trades, 16% won, -$5,244. (3) Gapped stops: 8 trades, 0% won, avg -14.3%, -$3,474. (4) Entries 15%+ above the 50-day won 35% (avg +3.5%) vs 18% (avg -3.6%). (5) Live won 22% of 100 vs 24% (r11_live) and 57% (r11_newlive) backtests; on the 18 shared trades live averaged -1.0% vs backtest -2.1%, so the gap is in trade selection, not execution. Recommendation stands (20+ trades behind each): losses concentrate in quick-fail entries, trend-break exits and gapped stops. Experiments review of the 10-06 rules is due tomorrow, 2026-12-05.",
+  "Alpha Vantage: 5 REALTIME_PUT_CALL_RATIO calls (budget 5), one at a time, no errors. Full chain at the close (previous close read in brackets): TTAN 0.68 (1.28; Dec 1.4, Jan 0.13), WK 14.55 (62.5; Dec 2.0, Jan 36.5 - thin chain, unreliable), MAR 1.13 (first read; Dec-18 6.25, Jan-15 4.15, Feb 26.0, near-dated 0.74-0.78), VCEL 0.12 (first read), ETON 0.58 (first read; Dec 1.02). REAL, KVYO, GILD not re-checked (budget). No morning -> close comparison: today's research_analyst record holds no live put/call ratios.",
+  "Stale or missing data: eval_latest.json is from 2026-12-03 (today's eval not yet run); experiments.json from 2026-11-28; ops_status.json from 15:46 UTC (amber, no red: 10 failure issues open more than 2 days, oldest #12 Macro Research 34 days). screener rs_ranks have no entry for CTLP, ETON, REAL, VCEL; universe_size 1370 vs ~518 expected (also flagged by research analyst). All other files dated today."
+ ]
+}

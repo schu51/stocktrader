@@ -1,12 +1,130 @@
 {
-  "generated_at": "2026-12-03T20:30:50.254014+00:00",
+  "generated_at": "2026-12-04T20:30:55.735557+00:00",
   "started": "2026-11-11",
   "headline_strike": "0.90",
   "notes": [
+    "DG: settled (2026-12-03 report)",
+    "TTAN: settled (2026-12-03 report)",
     "16 holdings checked, 0 with a report before the next close"
   ],
-  "summary": {},
-  "open": [
+  "summary": {
+    "book": {
+      "reports": 1,
+      "move_mean": 0.0466,
+      "move_worst": 0.0466,
+      "coverage_median": 2.5,
+      "stock_pnl_usd": 244.0,
+      "strikes": {
+        "1.00": {
+          "reports": 1,
+          "premium_pct_mean": 0.0415,
+          "iv_median": 1.204,
+          "half_spread_pct_of_premium_median": 0.168,
+          "net_pct_mean": -0.0415,
+          "share_paid_off": 0.0,
+          "hedged_mean": 0.0051,
+          "hedged_worst": 0.0051,
+          "put_pnl_usd": -543.0,
+          "position_pnl_usd": -299.0
+        },
+        "0.95": {
+          "reports": 1,
+          "premium_pct_mean": 0.018,
+          "iv_median": 1.056,
+          "half_spread_pct_of_premium_median": 0.668,
+          "net_pct_mean": -0.018,
+          "share_paid_off": 0.0,
+          "hedged_mean": 0.0285,
+          "hedged_worst": 0.0285,
+          "put_pnl_usd": -236.0,
+          "position_pnl_usd": 8.0
+        },
+        "0.90": {
+          "reports": 1,
+          "premium_pct_mean": 0.0055,
+          "iv_median": 1.109,
+          "half_spread_pct_of_premium_median": 0.469,
+          "net_pct_mean": -0.0055,
+          "share_paid_off": 0.0,
+          "hedged_mean": 0.0411,
+          "hedged_worst": 0.0411,
+          "put_pnl_usd": -72.0,
+          "position_pnl_usd": 172.0
+        },
+        "0.85": {
+          "reports": 1,
+          "premium_pct_mean": 0.0012,
+          "iv_median": null,
+          "half_spread_pct_of_premium_median": 0.143,
+          "net_pct_mean": -0.0012,
+          "share_paid_off": 0.0,
+          "hedged_mean": 0.0454,
+          "hedged_worst": 0.0454,
+          "put_pnl_usd": -16.0,
+          "position_pnl_usd": 228.0
+        }
+      }
+    },
+    "sleeve": {
+      "reports": 1,
+      "move_mean": -0.0147,
+      "move_worst": -0.0147,
+      "coverage_median": 4.35,
+      "stock_pnl_usd": -26.68,
+      "strikes": {
+        "1.00": {
+          "reports": 1,
+          "premium_pct_mean": 0.0989,
+          "iv_median": 0.931,
+          "half_spread_pct_of_premium_median": 0.181,
+          "net_pct_mean": -0.055,
+          "share_paid_off": 0.0,
+          "hedged_mean": -0.0697,
+          "hedged_worst": -0.0697,
+          "put_pnl_usd": -435.0,
+          "position_pnl_usd": -461.68
+        },
+        "0.95": {
+          "reports": 1,
+          "premium_pct_mean": 0.0534,
+          "iv_median": 0.883,
+          "half_spread_pct_of_premium_median": 0.098,
+          "net_pct_mean": -0.0316,
+          "share_paid_off": 0.0,
+          "hedged_mean": -0.0463,
+          "hedged_worst": -0.0463,
+          "put_pnl_usd": -250.0,
+          "position_pnl_usd": -276.68
+        },
+        "0.90": {
+          "reports": 1,
+          "premium_pct_mean": 0.031,
+          "iv_median": 0.912,
+          "half_spread_pct_of_premium_median": 0.096,
+          "net_pct_mean": -0.0237,
+          "share_paid_off": 0.0,
+          "hedged_mean": -0.0383,
+          "hedged_worst": -0.0383,
+          "put_pnl_usd": -187.0,
+          "position_pnl_usd": -213.68
+        },
+        "0.85": {
+          "reports": 1,
+          "premium_pct_mean": 0.0173,
+          "iv_median": 0.954,
+          "half_spread_pct_of_premium_median": 0.118,
+          "net_pct_mean": -0.0163,
+          "share_paid_off": 0.0,
+          "hedged_mean": -0.031,
+          "hedged_worst": -0.031,
+          "put_pnl_usd": -129.0,
+          "position_pnl_usd": -155.68
+        }
+      }
+    }
+  },
+  "open": [],
+  "settled": [
     {
       "symbol": "DG",
       "group": "book",
@@ -58,6 +176,44 @@
           "iv": null,
           "premium_pct": 0.00122,
           "half_spread_pct_of_premium": 0.1429
+        }
+      },
+      "settled": "2026-12-04",
+      "s1": 137.09,
+      "move": 0.04657,
+      "stock_pnl_usd": 244.0,
+      "results": {
+        "1.00": {
+          "proceeds": 0.0,
+          "how": "bid",
+          "net_pct": -0.04145,
+          "hedged_pct": 0.00511,
+          "put_pnl_usd": -543.0,
+          "position_pnl_usd": -299.0
+        },
+        "0.95": {
+          "proceeds": 0.0,
+          "how": "bid",
+          "net_pct": -0.01802,
+          "hedged_pct": 0.02855,
+          "put_pnl_usd": -236.0,
+          "position_pnl_usd": 8.0
+        },
+        "0.90": {
+          "proceeds": 0.0,
+          "how": "bid",
+          "net_pct": -0.0055,
+          "hedged_pct": 0.04107,
+          "put_pnl_usd": -72.0,
+          "position_pnl_usd": 172.0
+        },
+        "0.85": {
+          "proceeds": 0.0,
+          "how": "bid",
+          "net_pct": -0.00122,
+          "hedged_pct": 0.04535,
+          "put_pnl_usd": -16.0,
+          "position_pnl_usd": 228.0
         }
       }
     },
@@ -113,9 +269,46 @@
           "premium_pct": 0.01733,
           "half_spread_pct_of_premium": 0.1184
         }
+      },
+      "settled": "2026-12-04",
+      "s1": 77.88,
+      "move": -0.01468,
+      "stock_pnl_usd": -26.68,
+      "results": {
+        "1.00": {
+          "proceeds": 3.47,
+          "how": "bid",
+          "net_pct": -0.05504,
+          "hedged_pct": -0.06971,
+          "put_pnl_usd": -435.0,
+          "position_pnl_usd": -461.68
+        },
+        "0.95": {
+          "proceeds": 1.72,
+          "how": "bid",
+          "net_pct": -0.03163,
+          "hedged_pct": -0.04631,
+          "put_pnl_usd": -250.0,
+          "position_pnl_usd": -276.68
+        },
+        "0.90": {
+          "proceeds": 0.58,
+          "how": "bid",
+          "net_pct": -0.02366,
+          "hedged_pct": -0.03834,
+          "put_pnl_usd": -187.0,
+          "position_pnl_usd": -213.68
+        },
+        "0.85": {
+          "proceeds": 0.08,
+          "how": "bid",
+          "net_pct": -0.01632,
+          "hedged_pct": -0.031,
+          "put_pnl_usd": -129.0,
+          "position_pnl_usd": -155.68
+        }
       }
     }
   ],
-  "settled": [],
   "about": "shadow test, no orders: puts a holding would buy before a report (ask), sold back after it (bid). Contracts are whole (100 shares), so coverage is rarely exact. See put_shadow.py."
 }

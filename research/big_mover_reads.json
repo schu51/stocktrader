@@ -511,7 +511,7 @@
   },
   "BNAI@2026-12-01": {
     "catalyst": "news",
-    "why": "Brand Engagement Network, a tiny AI-chat stock already up ~150% in a month, spiked about 54% intraday after an 8-K raising its stake in Accelevate to 20% (about $1.3M total) — a small deal amplified by retail momentum.",
+    "why": "Brand Engagement Network, a tiny AI-chat stock already up ~150% in a month, spiked about 54% intraday after an 8-K raising its stake in Accelevate to 20% (about $1.3M total) \u2014 a small deal amplified by retail momentum.",
     "lesson": "Visible only as speculative momentum (rs_rank 99, +154% in a month) on a microcap far from its high; not something the momentum gate would take.",
     "by": "claude",
     "date": "2026-12-01"
@@ -535,7 +535,7 @@
       "LGN",
       "FPS"
     ],
-    "why": "Grid construction, electrical gear and on-site power names rose together on the SpaceX fuel-cell report and data-center power demand; they look like missing members of the existing ai_power theme rather than a new one (OUST is lidar and doesn't belong). The 'other' group is leveraged BE ETFs plus unrelated microcaps, and the tech group mixes power semis, PCB/optics and software — neither is one trend.",
+    "why": "Grid construction, electrical gear and on-site power names rose together on the SpaceX fuel-cell report and data-center power demand; they look like missing members of the existing ai_power theme rather than a new one (OUST is lidar and doesn't belong). The 'other' group is leveraged BE ETFs plus unrelated microcaps, and the tech group mixes power semis, PCB/optics and software \u2014 neither is one trend.",
     "by": "claude",
     "date": "2026-12-01"
   },
@@ -574,21 +574,21 @@
   "IONL@2026-12-03": {
     "catalyst": "theme_move",
     "why": "GraniteShares 2x long IONQ ETF, so it roughly doubled IonQ's ~20% quantum-rally day (the headlines are only quote and option-chain pages).",
-    "lesson": "Leveraged single-stock ETF: the move is just 2x IONQ; nothing of its own beforehand — exclude leveraged ETFs from mover stats.",
+    "lesson": "Leveraged single-stock ETF: the move is just 2x IONQ; nothing of its own beforehand \u2014 exclude leveraged ETFs from mover stats.",
     "by": "claude",
     "date": "2026-12-03"
   },
   "IONX@2026-12-03": {
     "catalyst": "theme_move",
     "why": "Defiance 2x long IONQ ETF, so it roughly doubled IonQ's ~20% quantum-rally day; the 'contract' label came from a false-match Inox India headline.",
-    "lesson": "Leveraged single-stock ETF: the move is just 2x IONQ; nothing of its own beforehand — exclude leveraged ETFs from mover stats.",
+    "lesson": "Leveraged single-stock ETF: the move is just 2x IONQ; nothing of its own beforehand \u2014 exclude leveraged ETFs from mover stats.",
     "by": "claude",
     "date": "2026-12-03"
   },
   "NTSK@2026-12-03": {
     "catalyst": "earnings",
     "why": "Netskope reported better-than-expected Q3 results after the Dec 2 close (8-K item 2.02), drew raised analyst targets, and gapped ~11% to close ~31% higher at a record as security stocks also caught a bid from the post-quantum encryption warning.",
-    "lesson": "Clearly visible: rs_rank 99, momentum gate passed, 3% from its high, +29% in a month, 2.2x volume the day before and earnings due — a textbook earnings_leader setup, yet it was not on the watch list, so check the earnings-date source for recent IPOs.",
+    "lesson": "Clearly visible: rs_rank 99, momentum gate passed, 3% from its high, +29% in a month, 2.2x volume the day before and earnings due \u2014 a textbook earnings_leader setup, yet it was not on the watch list, so check the earnings-date source for recent IPOs.",
     "theme": "cybersecurity",
     "by": "claude",
     "date": "2026-12-03"
@@ -651,5 +651,26 @@
     "why": "The flagged 'other' group (BNAI, SOXS, UVIX) is not a trend: SOXS (3x bear semis) and UVIX (2x long VIX) are inverse/volatility ETFs that rose as chips fell about 6.6% on Nvidia's SEC-filing-delay scare, and BNAI is an unrelated speculative microcap. No new theme; again suggest auto-excluding inverse/leveraged ETFs.",
     "by": "claude",
     "date": "2026-12-04"
+  },
+  "MOD@2026-12-07": {
+    "catalyst": "mna",
+    "why": "Modine jumped after reports that Samsung is nearing a roughly $15B cash deal to buy the data-center cooling maker, following buyout-talk reports first published in mid-November.",
+    "lesson": "The stock was already in play: Samsung talks were reported in November, it was up 44.7% over the month with 18 headlines in 7 days, but it sat 52% below its high with rs_rank 31 and failed the momentum gate, so the bot could not have held it.",
+    "by": "claude",
+    "date": "2026-12-07"
+  },
+  "SNDQ@2026-12-07": {
+    "catalyst": "sector_move",
+    "why": "SNDQ is the Tradr 2x Short SanDisk daily ETF, so its 22% gain reflects SanDisk falling roughly 11% on the day; the theme_move label is wrong and memory_storage tagging should be inverse, not a peer.",
+    "lesson": "nothing visible beforehand; this is an inverse leveraged ETF and should be excluded from the big-mover scan like SOXS and UVIX.",
+    "by": "claude",
+    "date": "2026-12-07"
+  },
+  "THEME@2026-12-07": {
+    "proposed_theme": null,
+    "members": [],
+    "why": "The flagged 'other' group (BNAI, SOXS, UVIX) is the same non-trend as 2026-12-04: SOXS (3x bear semis) and UVIX (2x long VIX) are inverse/volatility ETFs and BNAI is an unrelated microcap. No new theme; inverse/leveraged ETFs (including SNDQ today) should be auto-excluded.",
+    "by": "claude",
+    "date": "2026-12-07"
   }
 }

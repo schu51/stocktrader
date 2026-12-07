@@ -1,0 +1,143 @@
+{
+  "agent": "research_analyst",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T14:23:48+00:00",
+  "status": "amber",
+  "headline": "Screener regime is BEAR (SPY 728 below its 50MA 754 and 200MA 732) while AI/megacap tech gaps down premarket (TSLA -9.5%, AMD -6.0%, NVDA -5.5%); in the book, CRL announced new debt and a $1B convertible offering, a near-term overhang on the largest winner.",
+  "calls": [
+    {
+      "subject": "CRL",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[CRL].events(8-K material agreement; new debt)",
+        "osint_latest.json:companies[CRL].detail.headlines",
+        "options_sentiment.json:reads[CRL].options_score",
+        "latest.json:positions[CRL].stop_loss"
+      ],
+      "why": "8-K new debt plus a $1B convertible notes offering headline this morning is a dilution/hedging overhang; OSINT scores it +1 and Friday options were bullish (+3), but converts usually pressure the stock near term; price 351.8, stop 308.76 (12.2% above), RS 96."
+    },
+    {
+      "subject": "ETON",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[ETON].events(insider)",
+        "options_sentiment.json:reads[ETON].options_score",
+        "latest.json:positions[ETON].stop_loss"
+      ],
+      "why": "Heavy discretionary insider selling ($13.2M outside 10b5-1, 4 sellers), OSINT -1; options lean bullish (+3) so conflicting; the 'Eton schoolboy' headline is a loose name match and ignored; price 72.0, stop 46.65 (35.2% above), RS None."
+    },
+    {
+      "subject": "SJM",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "latest.json:positions[SJM]",
+        "screener.json:rs_ranks[SJM]",
+        "options_sentiment.json:reads[SJM]"
+      ],
+      "why": "Holding to watch: only 2.8% above stop 131.56 (price 135.3, stop 131.56 (2.8% above), RS 79)."
+    },
+    {
+      "subject": "TTAN",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "latest.json:positions[TTAN]",
+        "screener.json:rs_ranks[TTAN]",
+        "options_sentiment.json:reads[TTAN]"
+      ],
+      "why": "Holding to watch: RS rank 16 (<50) (price 76.91, stop 61.94 (19.5% above), RS 16)."
+    },
+    {
+      "subject": "WK",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "latest.json:positions[WK]",
+        "screener.json:rs_ranks[WK]",
+        "options_sentiment.json:reads[WK]"
+      ],
+      "why": "Holding to watch: RS rank 22 (<50) (price 69.9, stop 49.16 (29.7% above), RS 22)."
+    },
+    {
+      "subject": "RVTY",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[RVTY]"
+      ],
+      "why": "Only B-grade (58) screener candidate with a fresh setup (8% from base, RS 91, healthcare sector leader); the one name that fits a selective day."
+    },
+    {
+      "subject": "DHT",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[DHT]",
+        "options_sentiment.json:reads[DHT].options_score"
+      ],
+      "why": "RS 95, grade C, modest 15% extension; options +2 with 96% of premium on calls and 88% opening (Friday read, context only)."
+    },
+    {
+      "subject": "SEZL",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[SEZL]"
+      ],
+      "why": "Top effective score (93) but grade C and 40% extended \u2014 late-entry risk in a bear regime."
+    },
+    {
+      "subject": "RXO",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[RXO]",
+        "options_sentiment.json:reads[RXO].options_score"
+      ],
+      "why": "RS 99 but grade D, 49% extended, and options bearish (-2: 4,118 puts vs 56 calls, 3% of premium on calls)."
+    },
+    {
+      "subject": "HST",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "osint_latest.json:companies[HST].events(insider, short_volume)"
+      ],
+      "why": "Candidate (RS 90, C) with $18.5M of discretionary insider selling by 4 sellers, OSINT -1; short volume collapsed to 36% vs 58% avg."
+    },
+    {
+      "subject": "ZS",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "premarket.json:top_candidates",
+        "screener.json:candidates[ZS]",
+        "premarket.json:gap_alerts(NET)"
+      ],
+      "why": "Premarket's top pick (grade B, 59) but 60% extended with %B 1.02, and security peer NET is gapping -3.7%; not a clean entry."
+    }
+  ],
+  "notes": [
+    "CALL: SELECTIVE \u2014 SPY is below its 200MA (screener bear regime, RS threshold 90) and tech is gapping down, so only A/B thesis entries; RVTY (B, fresh setup) is the only screener name that qualifies, ZS (B) is too extended. premarket.json still says 'NORMAL RUN' \u2014 overruled by the regime.",
+    "Screener health: universe_size 1365 (expected ~518 \u2014 universe grew or the config changed, worth checking), price_source alpaca, data_coverage 99.7%, 50 finalists from 147 RS-qualifying; generated 2026-12-07 14:16 UTC (today).",
+    "Freshness: osint_latest, premarket, screener, latest are today. options_sentiment (2026-12-04), big_movers (2026-12-04) and ops_status (2026-12-04 22:30 UTC) are from Friday's session; theses.json from 2026-12-05. ops_status is AMBER (10 failure issues open >2 days), not red \u2014 and it has not refreshed since Friday.",
+    "CTLP is held (281 sh, ~$3.1k) but Alpaca reports the asset inactive (delisted or acquired), no stop and no options price \u2014 it cannot be sold by the bot; needs manual resolution.",
+    "OSINT: DG (10-Q + results 8-K), TTAN (results 8-K), TTC and VCTR (officer/director change 8-Ks) are routine \u2014 neutral, discounted.",
+    "Catalyst watch (watch-only, earnings_far_from_high pattern, ~3% hit rate, lift 25x, earnings dates estimated): AVAV 12-08 (options +2), CHWY 12-09, CIEN 12-10, LULU 12-10, ORCL \u2014 all weak RS except CIEN (84).",
+    "Options context (measured only, Friday data): holdings CRL/ETON/MO all +3 bullish; no holding is options-bearish. Candidate RXO is -2."
+  ]
+}

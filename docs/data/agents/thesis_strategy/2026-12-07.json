@@ -1,0 +1,29 @@
+{
+  "agent": "thesis_strategy",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T22:38:32+00:00",
+  "status": "green",
+  "headline": "cap98_tight lost its full backtest pass after three nights: its newest half-year fold fell to PF 0.42 vs the champion's 0.76, so walk-forward is 3 of 6; nothing is ready to propose, and the account leads SPY by 4.7pt since the sma200_exit change.",
+  "calls": [
+    {
+      "subject": "challenger:cap98_tight",
+      "direction": "neutral",
+      "horizon_days": 20,
+      "confidence": "low",
+      "evidence": [
+        "eval_latest.json:tournament.challengers.cap98_tight.folds",
+        "eval_latest.json:tournament.challengers.cap98_tight.gates",
+        "eval_history.json:2026-11-24..2026-12-07"
+      ],
+      "why": "still best on PF (1.55 vs 1.34) and drawdown (-15.9% vs -19.3%), but its weak latest fold and zero forward trades make a promotion streak unlikely within 20 days."
+    }
+  ],
+  "notes": [
+    "No change to challengers.json: no 10-eval PF-gate failure of 0.3+ (be3 0.29, trail20 0.28), no errors, list full at 11, no untested weakness with 10+ trades (stop_gapped 8, sleeve 4).",
+    "Live: 0 closed today; still 1 closed trade under sma200_exit. Account +1.1% vs SPY -1.9% over 30d and -0.4% vs SPY -5.1% since 2026-11-12 (18 trading days); rollback_watch not watching/triggered. Drawdown -8.6% from peak.",
+    "Tracking: live 1.0pt ahead of its backtest (+1.1% vs +0.05%); same-window and matched-trade comparisons point to period/rules, not execution. Stop fills median -0.1%, 8 of 10 recorded.",
+    "Crossovers vs champion: death_cross_exit PF 1.33 / DD -19.4% (no edge); sma50_exit PF 1.32 / DD -17.3% / win 56% vs 59% (gap narrowed to -0.02 PF); golden20 PF 1.76 on 74 trades, PF 0.60 ex-best-5 (concentrated). Per-challenger share closed within 3 days still not reported by daily_eval.py.",
+    "Forward: every rule set, champion included, has 0 backtest trades since added (19/18/14 trading days) while the SPY filter keeps entries shut; insufficient sample, not failure.",
+    "Theses: 5 active, re-validated 2026-12-05; macro_brief clean. No proposal or rollback PR needed."
+  ]
+}

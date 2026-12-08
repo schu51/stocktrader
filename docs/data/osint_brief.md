@@ -1,37 +1,44 @@
-# OSINT brief — 2026-12-07
+# OSINT brief — 2026-12-08
 
 **OSINT: 5 companies with new signals**
 
-ETON -1: Heavy discretionary insider selling: $13,242,033 outside 10b5-1 plans, 4 seller(s) | CRL +1: 8-K: MATERIAL AGREEMENT signed; new debt | HST -1: Heavy discretionary insider selling: $18,450,656 outside 10b5-1 plans, 4 seller(s) | DG +0: periodic report filed | TTAN +0: 8-K: results announced
+MRNA -1: StockTwits crowd sour: 50% bullish of 12 tagged posts | SEZL +1: activist-style stake (13D) filed | CRL +0: Short-volume spike: 84% of volume vs 61% 20-day average (z +2.5) | ETON +0: Short volume collapsed: 36% vs 62% average (z -2.4) | KVYO +0: Short volume collapsed: 43% vs 62% average (z -3.1)
 
-## CRL · score +1 · holding
+## CRL · score +0 · holding
 
+- 2026-12-08 **finra** Short-volume spike: 84% of volume vs 61% 20-day average (z +2.5)
 - 2026-12-04 **sec** 8-K: MATERIAL AGREEMENT signed; new debt ([link](https://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/dp258188_8k.htm))
 
-## ETON · score -1 · holding
+## ETON · score +0 · holding
 
-- 2026-12-03 **sec** Heavy discretionary insider selling: $13,242,033 outside 10b5-1 plans, 4 seller(s)
+- 2026-12-08 **finra** Short volume collapsed: 36% vs 62% average (z -2.4)
 
-## DG · score +0 · holding
+## KVYO · score +0 · holding
 
-- 2026-12-03 **sec** periodic report filed ([link](https://www.sec.gov/Archives/edgar/data/29534/000110465926134086/dg-20261030x10q.htm))
-- 2026-12-03 **sec** 8-K: results announced; officer or director change ([link](https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_8k.htm))
+- 2026-12-08 **finra** Short volume collapsed: 43% vs 62% average (z -3.1)
 
-## TTAN · score +0 · holding
+## REAL · score +0 · holding
 
-- 2026-12-03 **sec** 8-K: results announced ([link](https://www.sec.gov/Archives/edgar/data/1638826/000163882626000122/ttan-20261203.htm))
+- 2026-12-08 **news** News surge: 11 headlines in 24h vs 3.5/day, 9 outlets, tone +0.09
 
-## HST · score -1 · candidate
+## MRNA · score -1 · candidate
 
-- 2026-12-03 **sec** Heavy discretionary insider selling: $18,450,656 outside 10b5-1 plans, 4 seller(s)
-- 2026-12-07 **finra** Short volume collapsed: 36% vs 58% average (z -2.2)
+- 2026-12-08 **stocktwits** StockTwits crowd sour: 50% bullish of 12 tagged posts
 
-## TTC · score +0 · candidate
+## SEZL · score +1 · candidate
 
-- 2026-12-03 **sec** 8-K: officer or director change ([link](https://www.sec.gov/Archives/edgar/data/737758/000073775826000054/ttc-20261130.htm))
+- 2026-12-07 **sec** activist-style stake (13D) filed ([link](https://www.sec.gov/Archives/edgar/data/1662991/000166299126000196/xslSCHEDULE_13D_X01/primary_doc.xml))
+
+## DHT · score +0 · candidate
+
+- 2026-12-08 **news** News surge: 19 headlines in 24h vs 3.5/day, 15 outlets, tone +0.00
+
+## ENTG · score +0 · candidate
+
+- 2026-12-07 **sec** passive 5%+ stake (13G) filed ([link](https://www.sec.gov/Archives/edgar/data/1101302/000008025526000747/xslSCHEDULE_13G_X02/primary_doc.xml))
 
 ## VCTR · score +0 · candidate
 
 - 2026-12-04 **sec** 8-K: officer or director change ([link](https://www.sec.gov/Archives/edgar/data/1570827/000119312526488454/vctr-20261201.htm))
 
-_No new signals: CTLP, FDS, GILD, HLT, KVYO, MAR, MO, REAL, SJM, SLAB, VCEL, WK, CHYM, CROX, DHT, ENTG, FTDR, KNTK, KOD, PTEN, RXO, SEZL, TRGP, XMTR_
+_No new signals: CTLP, DG, FDS, GILD, HLT, MAR, MO, SJM, SLAB, TTAN, VCEL, WK, ATI, CROX, FTDR, HOG, HST, KOD, MANE, PEB, RXO, XMTR_

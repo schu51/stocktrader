@@ -1,0 +1,30 @@
+{
+  "agent": "research_analyst",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T14:30:00+00:00",
+  "status": "amber",
+  "headline": "Screener says bear regime (SPY 721 below its 200MA 733) with the book 9.5% off its peak; SJM is 2.5% and GILD 4.2% above their stops, and CRL (largest holding) faces a $1B convertible plus an 84% short-volume spike.",
+  "calls": [
+    {"subject": "CRL", "direction": "bearish", "horizon_days": 5, "confidence": "low", "evidence": ["osint_latest.json:companies[CRL].events (short_volume z+2.5, 8-K new debt)", "osint_latest.json:companies[CRL].detail.headlines ($1B convertible notes due 2032)", "options_sentiment.json:reads[CRL] (+3, unusual calls)"], "why": "Convertible issuance (overhang/hedging) and a short-volume spike after a 5.4% drop outweigh bullish call flow for now; stop 308.76 is 8.8% below 338.40."},
+    {"subject": "SJM", "direction": "neutral", "horizon_days": 5, "confidence": "medium", "evidence": ["latest.json:positions[SJM].stop_loss 131.56 vs current_price 134.95"], "why": "Price is 2.5% above the stop, so a normal down day could exit it; no OSINT events and options only +1."},
+    {"subject": "GILD", "direction": "neutral", "horizon_days": 5, "confidence": "low", "evidence": ["latest.json:positions[GILD].stop_loss 166.63 vs 174.00", "options_sentiment.json:reads[GILD] (+2, unusual calls)"], "why": "4.2% above the stop; call flow is supportive but options signals are unproven."},
+    {"subject": "ETON", "direction": "bearish", "horizon_days": 5, "confidence": "low", "evidence": ["osint_latest.json:companies[ETON].detail.insiders_30d.discretionary_sell_value 13242033", "osint_latest.json:companies[ETON].events (short volume collapsed z-2.4)", "options_sentiment.json:reads[ETON] (+3)"], "why": "$13.2M of discretionary insider selling in 30 days and a 9% drop tied to it; bullish options and falling short volume keep confidence low."},
+    {"subject": "REAL", "direction": "unclear", "horizon_days": 5, "confidence": "low", "evidence": ["osint_latest.json:companies[REAL].events (news surge 11 headlines, tone +0.09)", "osint_latest.json:companies[REAL].detail.insiders_30d.discretionary_sell_value 7996387"], "why": "News surge with neutral tone plus ~$8.0M discretionary insider selling; no rs_rank in screener."},
+    {"subject": "WK", "direction": "bearish", "horizon_days": 5, "confidence": "low", "evidence": ["screener.json:rs_ranks.WK 20"], "why": "RS rank 20 in a bear regime is a laggard for a momentum book; stop 26.8% away so no forced exit soon."},
+    {"subject": "CTLP", "direction": "neutral", "horizon_days": 5, "confidence": "high", "evidence": ["latest.json:positions[CTLP].untradable 'asset is inactive on Alpaca'", "latest.json:positions[CTLP].stop_loss null"], "why": "Inactive on Alpaca with no stop; this is a deal/delisting cleanup issue, not a trading signal."},
+    {"subject": "SEZL", "direction": "bullish", "horizon_days": 5, "confidence": "low", "evidence": ["screener.json:candidates[SEZL] rs 98 grade C 43", "osint_latest.json:companies[SEZL].events (13D/A activist-style stake)", "options_sentiment.json:reads[SEZL] (+3)"], "why": "Top-ranked candidate with an activist 13D amendment and bullish options, but a C thesis grade keeps it outside SELECTIVE rules."},
+    {"subject": "RXO", "direction": "bearish", "horizon_days": 5, "confidence": "low", "evidence": ["screener.json:candidates[RXO] rs 99 grade D 36", "options_sentiment.json:reads[RXO] (-2: 4,118 puts vs 41 calls)"], "why": "Elite RS but a D grade and lopsided put flow; avoid chasing."},
+    {"subject": "PEB", "direction": "bullish", "horizon_days": 5, "confidence": "low", "evidence": ["screener.json:candidates[PEB] rs 95 grade C 50", "options_sentiment.json:reads[PEB] (+2, 98% premium on calls)"], "why": "Call-heavy flow on a high-RS name; C grade."},
+    {"subject": "COLD", "direction": "bullish", "horizon_days": 5, "confidence": "low", "evidence": ["screener.json:candidates[COLD] rs 90 grade B 56"], "why": "The only B-grade name near the top of the list, so it is the one candidate that fits A/B-only rules."}
+  ],
+  "notes": [
+    "CALL: DEFENSIVE — screener regime is bear (SPY below 50MA and 200MA, 3m -5.2%, RS threshold 90) and drawdown is 9.5% (CAUTION). The top candidates are almost all C/D grade, so protect stops and take at most A/B entries (COLD B 56). premarket.json still says NORMAL RUN, which conflicts with the screener regime.",
+    "Freshness: osint_latest, premarket, screener and latest are from today. options_sentiment.json and big_movers.json are from 2026-12-07 (prior evening), theses.json is from 2026-12-05, and ops_status.json is from 2026-12-07 22:30Z.",
+    "Screener health: universe_size 1365 (expected ~518, which suggests a universe change worth checking), price_source alpaca, data_coverage 0.997, 147 RS-qualifying, 50 final. latest.json todays_run screened 0 candidates and submitted 0 orders.",
+    "Ops: amber, no red checks, so no notification. Ten failure issues have been open for more than 2 days (#12–#66: weekly review, daily eval, macro research, ops red).",
+    "Holdings within 10% of stop: SJM 2.5%, GILD 4.2%, MAR 6.6%, HLT 7.4%, FDS 8.1%, CRL 8.8%, MO 9.0%. No holding has a premarket gap alert (alerts were for TSLA, RBLX, S and SHOP, none held). No holding has options <= -2; KVYO and VCEL are -1.",
+    "Top 5 candidates not held, in screener order: SEZL (RS 98, C 43, 13D/A, options +3), RXO (RS 99, D 36, options -2), PEB (RS 95, C 50, options +2), XMTR (RS 97, D 39, options 0), ECO (RS 98, D 34, no read). Bearish options on catalyst/watch names: LULU -2, RH -2.",
+    "Catalyst watch (watch-only): earnings within a week. Far from high: ADBE 12-09, AVAV 12-08, CHWY 12-09, CIEN 12-10, LULU 12-10, ORCL 12-09, PL 12-09, RH 12-10. Beaten down: MTN 12-09. Leaders: ASO 12-08, BRZE 12-08, COST 12-10, GME 12-08, NAVN 12-09, NDSN 12-09. All dates are estimates.",
+    "Discounted: ENTG passive 13G/A, VCTR officer change 8-K, DHT news surge with flat tone, MRNA StockTwits sourness (12 posts)."
+  ]
+}

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T15:45:56",
+  "generated_at": "2026-12-09T22:30:48",
   "findings": [
-    "Over the same window (2026-06-04 to 2026-11-03), the backtest of the rules live Jun-Nov (r11_live) won 24% of 126 trades; live won 22% of 100.",
-    "Over the same window (2026-06-04 to 2026-09-22), the backtest of the rules live since Nov 10 (r11_newlive) won 57% of 74 trades; live won 22% of 100.",
+    "Over the same window (2026-06-04 to 2026-11-03), the backtest of the rules live Jun-Nov (r11_live) won 24% of 126 trades; live won 23% of 101.",
+    "Over the same window (2026-06-04 to 2026-09-22), the backtest of the rules live since Nov 10 (r11_newlive) won 57% of 74 trades; live won 23% of 101.",
     "Most exits were trend break: 69 trades, 16% won, -5,244 USD.",
     "27 trades were closed within 3 days (0% won, -4,556 USD).",
     "Bought 15%+ above the 50-day average: 35% won (avg +3.5%) vs 18% (avg -3.6%) otherwise.",
@@ -10,10 +10,10 @@
   ],
   "summary": {
     "all": {
-      "trades": 100,
-      "win_rate": 0.22,
-      "avg_pnl_pct": -1.76,
-      "total_pnl_usd": -5854.69
+      "trades": 101,
+      "win_rate": 0.228,
+      "avg_pnl_pct": -1.74,
+      "total_pnl_usd": -5839.91
     },
     "by_tag": {
       "exit": {
@@ -42,10 +42,10 @@
           "total_pnl_usd": 167.31
         },
         "stop": {
-          "trades": 13,
-          "win_rate": 0.385,
-          "avg_pnl_pct": -6.56,
-          "total_pnl_usd": -2273.1
+          "trades": 14,
+          "win_rate": 0.429,
+          "avg_pnl_pct": -6.06,
+          "total_pnl_usd": -2258.32
         },
         "stop_gapped": {
           "trades": 8,
@@ -62,10 +62,10 @@
       },
       "quick_fail": {
         "False": {
-          "trades": 73,
-          "win_rate": 0.301,
-          "avg_pnl_pct": -0.44,
-          "total_pnl_usd": -1298.54
+          "trades": 74,
+          "win_rate": 0.311,
+          "avg_pnl_pct": -0.43,
+          "total_pnl_usd": -1283.76
         },
         "True": {
           "trades": 27,
@@ -82,10 +82,10 @@
           "total_pnl_usd": -5717.82
         },
         "True": {
-          "trades": 21,
-          "win_rate": 0.381,
-          "avg_pnl_pct": -0.13,
-          "total_pnl_usd": -136.87
+          "trades": 22,
+          "win_rate": 0.409,
+          "avg_pnl_pct": -0.11,
+          "total_pnl_usd": -122.09
         }
       },
       "extended": {
@@ -96,10 +96,10 @@
           "total_pnl_usd": -5485.68
         },
         "None": {
-          "trades": 29,
-          "win_rate": 0.207,
-          "avg_pnl_pct": -2.17,
-          "total_pnl_usd": -2460.21
+          "trades": 30,
+          "win_rate": 0.233,
+          "avg_pnl_pct": -2.09,
+          "total_pnl_usd": -2445.43
         },
         "True": {
           "trades": 20,
@@ -110,10 +110,10 @@
       },
       "regime": {
         "bull": {
-          "trades": 79,
-          "win_rate": 0.203,
-          "avg_pnl_pct": -0.64,
-          "total_pnl_usd": -2270.92
+          "trades": 80,
+          "win_rate": 0.212,
+          "avg_pnl_pct": -0.63,
+          "total_pnl_usd": -2256.14
         },
         "neutral": {
           "trades": 21,
@@ -130,18 +130,18 @@
           "total_pnl_usd": -422.2
         },
         "unmatched": {
-          "trades": 82,
-          "win_rate": 0.207,
-          "avg_pnl_pct": -1.92,
-          "total_pnl_usd": -5432.49
+          "trades": 83,
+          "win_rate": 0.217,
+          "avg_pnl_pct": -1.89,
+          "total_pnl_usd": -5417.71
         }
       },
       "sleeve": {
         "False": {
-          "trades": 96,
-          "win_rate": 0.219,
-          "avg_pnl_pct": -1.1,
-          "total_pnl_usd": -4114.11
+          "trades": 97,
+          "win_rate": 0.227,
+          "avg_pnl_pct": -1.09,
+          "total_pnl_usd": -4099.33
         },
         "True": {
           "trades": 4,
@@ -304,7 +304,7 @@
         }
       }
     ],
-    "total_pnl_usd": -5854.69
+    "total_pnl_usd": -5839.91
   },
   "trades": [
     {
@@ -2458,6 +2458,27 @@
         "rs_rank_at_screen": 96
       },
       "backtest_pnl_pct": -8.818
+    },
+    {
+      "symbol": "SJM",
+      "entry_date": "2026-11-06",
+      "exit_date": "2026-12-09",
+      "pnl_pct": 0.4,
+      "pnl_usd": 14.78,
+      "hold_days": 33,
+      "tags": {
+        "exit": "stop",
+        "quick_fail": false,
+        "earnings": true,
+        "extended": null,
+        "regime": "bull",
+        "backtest": "unmatched",
+        "sleeve": false
+      },
+      "context": {
+        "regime": "bull"
+      },
+      "backtest_pnl_pct": null
     },
     {
       "symbol": "KO",

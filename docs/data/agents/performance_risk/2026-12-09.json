@@ -1,0 +1,77 @@
+{
+  "agent": "performance_risk",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T21:45:00+00:00",
+  "status": "amber",
+  "headline": "Bad news first: the last-20-trades profit factor is still 0.15 (4 wins in 20) and the account slipped to 9.57% below peak at $105,427.24 (-0.43% today) in a bear regime; SJM stopped out at breakeven (+0.4%, clean fill), WK is now broken on the rule (RS 22 plus a bearish options feed), six holdings are weakening, and CTLP still has no stop.",
+  "calls": [
+    {
+      "subject": "WK",
+      "direction": "broken",
+      "horizon_days": 10,
+      "confidence": "low",
+      "evidence": ["screener.json:rs_ranks[WK]", "options_sentiment.json:reads[WK].options_score", "alphavantage:REALTIME_PUT_CALL_RATIO", "latest.json:positions[WK].stop_loss", "latest.json:positions[WK].unrealized_pnl_pct"],
+      "why": "Lags on two: RS 22 and the options feed turned bearish (-1, 449 puts vs 286 calls, from +1); the live full-chain put/call returned no data, +3.30% unrealized and the 49.16 stop is 27.4% away, so it is a laggard tying up capital rather than a stop risk."
+    },
+    {
+      "subject": "CRL",
+      "direction": "intact",
+      "horizon_days": 10,
+      "confidence": "medium",
+      "evidence": ["osint_latest.json:companies[CRL].score", "options_sentiment.json:reads[CRL].options_score", "alphavantage:REALTIME_PUT_CALL_RATIO", "screener.json:rs_ranks[CRL]", "latest.json:positions[CRL]"],
+      "why": "Weakening (was intact): OSINT score -1 (short-volume spike, likely convertible hedging) and the feed -1, but the live full chain at 0.22 (63% of premium on calls) clears the options lag; RS 95, +11.1%, stop 9.5% away."
+    },
+    {
+      "subject": "GILD",
+      "direction": "intact",
+      "horizon_days": 10,
+      "confidence": "medium",
+      "evidence": ["latest.json:positions[GILD].stop_loss", "latest.json:positions[GILD].current_price", "screener.json:rs_ranks[GILD]", "options_sentiment.json:reads[GILD].options_score", "alphavantage:REALTIME_PUT_CALL_RATIO"],
+      "why": "Weakening only on stop distance: 171.57 vs break-even stop 166.63 (2.9%); RS 87, options feed +2 and live full chain 0.30 (near-dated 0.05-0.17) are bullish, +3.48% unrealized."
+    },
+    {
+      "subject": "KVYO",
+      "direction": "intact",
+      "horizon_days": 10,
+      "confidence": "low",
+      "evidence": ["options_sentiment.json:reads[KVYO].options_score", "alphavantage:REALTIME_PUT_CALL_RATIO", "screener.json:rs_ranks[KVYO]", "latest.json:positions[KVYO]"],
+      "why": "Weakening on options only: feed -1 (1,076 puts vs 245 calls) and live full chain back up to 2.11 from 0.45, driven by Dec-18 at 13.48 (Jan/Apr 0.09/0.17); RS 76, +11.4%, stop 32.7% away."
+    },
+    {
+      "subject": "SLAB",
+      "direction": "intact",
+      "horizon_days": 10,
+      "confidence": "low",
+      "evidence": ["options_sentiment.json:reads[SLAB].options_score", "alphavantage:REALTIME_PUT_CALL_RATIO", "screener.json:rs_ranks[SLAB]", "latest.json:positions[SLAB]"],
+      "why": "Weakening (was intact) on options only: feed -1 (557 puts vs 119 calls) and live full chain 2.33, though the listed near expiries read 0.25/0.50 and 87% of premium is on calls; RS 84, +0.46%, stop 25.3% away."
+    },
+    {
+      "subject": "MAR",
+      "direction": "intact",
+      "horizon_days": 10,
+      "confidence": "medium",
+      "evidence": ["osint_latest.json:companies[MAR].score", "osint_latest.json:companies[MAR].detail.insiders_30d", "screener.json:rs_ranks[MAR]", "options_sentiment.json:reads[MAR].options_score", "latest.json:positions[MAR]"],
+      "why": "Weakening (was intact) on OSINT only: score -1 with $10.6M discretionary insider selling by six sellers and a short-volume spike; RS 92, options +1, +0.41%, stop 7.2% away (live put/call not checked, budget)."
+    },
+    {
+      "subject": "TTAN",
+      "direction": "intact",
+      "horizon_days": 10,
+      "confidence": "low",
+      "evidence": ["latest.json:positions[TTAN].unrealized_pnl_pct", "screener.json:rs_ranks[TTAN]", "options_sentiment.json:reads[TTAN].options_score", "latest.json:positions[TTAN].stop_loss"],
+      "why": "Weakening: the loss deepened to -8.92% (from -6.37%) and RS 51 sits one point above the lagging line; options feed +2 (162 puts vs 1,704 calls), stop 61.94 is 17.6% away (live put/call not checked, budget)."
+    }
+  ],
+  "notes": [
+    "BAD NEWS FIRST: last-20-trades profit factor 0.15 (eval_latest.json, 2026-12-08 21:59, so today's SJM exit is not in it): 20 trades, win rate 20%, avg win +6.03% vs avg loss -10.15%, expectancy -6.92%/trade, -$3,828.06. Last 30 days PF 0.34 (10 trades). All-time PF 0.58 over 100 trades (-$5,854.69). SJM's +0.4% close adds one small win.",
+    "Drawdown: 9.57% below peak ($105,427.24 post-market vs $116,590.55 on 2026-10-06; 9.61% on the 21:30 sync at $105,389.98), up from 9.18% yesterday and 5.4 points from the 15% red line. Screener regime still BEAR (SPY 724.36 below 50MA 752.06 and 200MA 732.84, 3m -4.2%, rs_threshold 90).",
+    "Today: post-market $105,427.24 vs $105,883.12 on 12-08 (-$455.88, -0.43%). 15 positions (12 winners / 3 losers: DG, FDS, TTAN), unrealized +$2,678.57 (from +$3,149.23), cash $53,464.05 (~51%), risk LOW (25.0). Main bot: 0 signals, 0 orders, 0 skips. daily_opening_buys wrote only a rank record (top RXO, TRGP, XMTR, ECO, SEZL; rejected 1,218 on RS, 6 quality, 38 technical) and no buy or skip records, so the reason for not buying is still not recorded (most likely the bear-regime gate; research analyst notes no candidate above grade C). CRL stop update skipped: existing stop 308.76 already at target.",
+    "Exit: SJM hit its broker stop at 19:00 UTC, filled 131.44 vs stop 131.56 (0.09% slip, clean), +$14.78 / +0.4% after 33 days (entry 130.91). The research analyst's morning bearish call and yesterday's 'broken' call on SJM both resolved this way; the break-even stop did its job.",
+    "EXECUTION, CTLP: 281 shares (~$3,147, +5.26%) still have no stop. The intraday exit monitor tried a 10.69 stop 13 times today, each rejected 'asset CTLP is not active' (second straight day); no options price, no RS rank. Needs a manual decision at the broker. Status stays amber, not red, because CTLP is not judged broken, but this is the one unprotected position.",
+    "EXECUTION, stop fills: one today (SJM, 0.09%), none past 2%. Last 10 (eval live.stop_fills, pre-SJM): mean slip -2.64%, median -0.10%, 1 gapped past 2% (worst VCYT -24.6%). Tracking gap over 30 days +0.09 pts (live +0.13% vs backtest +0.04%), inside 3 points. Rollback watch on sma200_exit: 19 trading days, not watching, not triggered.",
+    "Thesis health across 15 holdings (lags: RS < 50, real loss worse than -3%, stop within 5%, OSINT score negative, bearish options feed or live full-chain put/call >= 1.0; feed and live put/call count as one options lag, and a bullish live read clears a -1 feed): 7 intact (DG, ETON, FDS, HLT, MO, REAL, VCEL), 6 weakening (CRL, GILD, KVYO, MAR, SLAB, TTAN), 1 broken (WK, stop 27.4% away), 1 not assessable (CTLP). Changes vs 12-08: SJM exited; WK weakening -> broken (options feed +1 -> -1); CRL, MAR, SLAB intact -> weakening; REAL weakening -> intact (feed -1 -> +1). The weakening count rising from 5 to 6 is one day of data and not a reason to act.",
+    "Patterns (100 closed trades in trade_attribution.json, 15:46 UTC; SJM's exit not yet in it): unchanged this week, no new closes in attribution since 12-01. (1) Quick failures: 27 trades closed within 3 days, 0% won, -$4,556. (2) Trend-break exits: 69 trades, 16% won, -$5,244. (3) Gapped stops: 8 trades, 0% won, avg -14.3%, -$3,474. (4) Entries 15%+ above the 50-day won 35% (avg +3.5%) vs 18% (avg -3.6%). (5) Live won 22% of 100 vs 24% (r11_live) and 57% (r11_newlive) backtests; on the 18 shared trades live averaged -1.0% vs backtest -2.1%, so the gap is in trade selection, not execution. Recommendation stands (20+ trades behind each): losses concentrate in quick-fail entries and trend-break exits.",
+    "Alpha Vantage: 5 REALTIME_PUT_CALL_RATIO calls (budget 5), one at a time, no rate-limit errors. Full chain at the close (12-08 close in brackets): WK no data (no data), CRL 0.22 (first read; Dec-18 2.73, Jan-15 11.0, longer dates 0.35/0.04), KVYO 2.11 (0.45; Dec-18 13.48), SLAB 2.33 (first read; Dec-18 0.25, Jan-15 0.50), GILD 0.30 (first read; near-dated 0.05-0.17). MAR and TTAN not checked (budget). No morning -> close comparison: today's research_analyst record holds no live put/call ratios.",
+    "Stale or missing data: eval_latest.json is from 2026-12-08 21:59 (today's eval not yet run); experiments.json from 2026-12-05 with its review overdue since 2026-12-05 (weekly review failed, issue #67). ops_status.json (15:46 UTC) is amber, no red: 11 failure issues open more than 2 days (Weekly Review, Ops monitor, Daily Eval, Macro Research). trade_attribution.json predates SJM's exit. screener rs_ranks still have no entry for CTLP, ETON, REAL, VCEL; universe_size 1365 vs ~518 expected (also flagged by the research analyst). All other files dated today."
+  ]
+}

@@ -1,33 +1,39 @@
 {
- "date": "2026-12-10",
- "generated_at": "2026-12-10T22:03:57",
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T22:01:50",
  "rules_version": {
   "since": "2026-11-12",
   "name": "sma200_exit",
   "change": "sell on a close below the 200-day average instead of the 50-day (PR #38, #39); break-even from +5% and SPY 2% above its 50-day kept"
  },
  "live": {
-  "open_positions": 14,
+  "open_positions": 13,
   "closed_today": {
-   "trades": 0
+   "trades": 1,
+   "win_rate": 1.0,
+   "profit_factor": null,
+   "avg_win_pct": 0.49,
+   "avg_loss_pct": null,
+   "expectancy_pct": 0.49,
+   "pnl_usd": 17.7
   },
   "last_20_trades": {
    "trades": 20,
-   "win_rate": 0.25,
+   "win_rate": 0.3,
    "profit_factor": 0.16,
-   "avg_win_pct": 4.9,
-   "avg_loss_pct": -10.67,
-   "expectancy_pct": -6.78,
-   "pnl_usd": -3670.15
+   "avg_win_pct": 4.17,
+   "avg_loss_pct": -11.35,
+   "expectancy_pct": -6.69,
+   "pnl_usd": -3622.19
   },
   "last_30_days": {
-   "trades": 10,
-   "win_rate": 0.5,
-   "profit_factor": 0.39,
-   "avg_win_pct": 4.9,
+   "trades": 11,
+   "win_rate": 0.545,
+   "profit_factor": 0.4,
+   "avg_win_pct": 4.17,
    "avg_loss_pct": -13.14,
-   "expectancy_pct": -4.12,
-   "pnl_usd": -1086.14
+   "expectancy_pct": -3.7,
+   "pnl_usd": -1068.44
   },
   "current_rules": {
    "trades": 1,
@@ -39,45 +45,45 @@
    "pnl_usd": -709.02
   },
   "all_time": {
-   "trades": 101,
-   "win_rate": 0.228,
+   "trades": 102,
+   "win_rate": 0.235,
    "profit_factor": 0.58,
-   "avg_win_pct": 12.21,
+   "avg_win_pct": 11.72,
    "avg_loss_pct": -5.86,
-   "expectancy_pct": -1.74,
-   "pnl_usd": -5839.91
+   "expectancy_pct": -1.72,
+   "pnl_usd": -5822.21
   },
   "stop_fills": {
    "n": 10,
-   "mean_slip_pct": -0.19,
-   "median_slip_pct": -0.09,
+   "mean_slip_pct": -0.16,
+   "median_slip_pct": -0.07,
    "worst_slip_pct": -0.89,
    "gapped_over_2pct": 0,
-   "recorded": 9,
+   "recorded": 10,
    "worst": "ACN"
   },
   "account_30d": {
-   "value": 104651.03,
-   "as_of": "2026-12-10",
-   "drawdown_from_peak": -0.1024,
-   "return": -0.0164,
-   "spy_return": -0.0654
+   "value": 103959.08,
+   "as_of": "2026-12-11",
+   "drawdown_from_peak": -0.1083,
+   "return": -0.0197,
+   "spy_return": -0.0595
   },
   "account_current_rules": {
-   "value": 104651.03,
-   "as_of": "2026-12-10",
-   "drawdown_from_peak": -0.1024,
-   "return": -0.0223,
-   "spy_return": -0.0741
+   "value": 103959.08,
+   "as_of": "2026-12-11",
+   "drawdown_from_peak": -0.1083,
+   "return": -0.0287,
+   "spy_return": -0.0718
   }
  },
  "tracking": {
-  "live_return": -0.0164,
-  "backtest_return": 0.0003,
-  "gap": -0.0167
+  "live_return": -0.0197,
+  "backtest_return": 0.0002,
+  "gap": -0.0199
  },
  "tournament": {
-  "start": "2023-12-10",
+  "start": "2023-12-11",
   "champion": {
    "rules": {
     "exit_line": "sma200",
@@ -92,15 +98,15 @@
    },
    "trades": 869,
    "win_rate": 0.5834292289988493,
-   "profit_factor": 1.3200707530117604,
+   "profit_factor": 1.322069463346656,
    "avg_win_pct": 12.04318737672584,
-   "avg_loss_pct": -11.721024861878455,
-   "cagr": 0.1126,
+   "avg_loss_pct": -11.721914364640886,
+   "cagr": 0.113,
    "max_drawdown": -0.1906,
    "worst_month": -0.0849,
    "avg_month": 0.0102,
-   "recent_return": 0.0041,
-   "last_30d_return": 0.0003,
+   "recent_return": 0.013,
+   "last_30d_return": 0.0002,
    "pf_without_best_5": 1.07,
    "folds": [
     {
@@ -116,12 +122,12 @@
     {
      "from": "2024-12-11",
      "trades": 85,
-     "profit_factor": 1.21
+     "profit_factor": 1.22
     },
     {
      "from": "2025-06-11",
      "trades": 169,
-     "profit_factor": 2.45
+     "profit_factor": 2.46
     },
     {
      "from": "2025-12-11",
@@ -132,16 +138,21 @@
      "from": "2026-06-11",
      "trades": 90,
      "profit_factor": 0.81
+    },
+    {
+     "from": "2026-12-11",
+     "trades": 0,
+     "profit_factor": null
     }
    ],
    "first_half": {
     "trades": 479,
-    "profit_factor": 1.1329396408683443,
+    "profit_factor": 1.1356549615630194,
     "win_rate": 0.5365344467640919
    },
    "second_half": {
     "trades": 390,
-    "profit_factor": 1.4582989661684789,
+    "profit_factor": 1.4593202816509228,
     "win_rate": 0.6410256410256411
    }
   },
@@ -151,18 +162,18 @@
      "breakeven_at": 3.0
     },
     "why": "earlier break-even: round 2 backtest 66% win rate, lower return",
-    "trades": 991,
-    "win_rate": 0.6417759838546923,
-    "profit_factor": 1.1103941081105209,
-    "avg_win_pct": 8.49185062893082,
-    "avg_loss_pct": -11.393295774647887,
-    "cagr": 0.039,
-    "max_drawdown": -0.1793,
+    "trades": 999,
+    "win_rate": 0.6426426426426426,
+    "profit_factor": 1.1356322349373547,
+    "avg_win_pct": 8.421643302180685,
+    "avg_loss_pct": -11.376913165266108,
+    "cagr": 0.0476,
+    "max_drawdown": -0.1765,
     "worst_month": -0.0817,
-    "avg_month": 0.0041,
-    "recent_return": -0.0012,
+    "avg_month": 0.0049,
+    "recent_return": -0.0039,
     "last_30d_return": 0.0,
-    "pf_without_best_5": 0.93,
+    "pf_without_best_5": 0.96,
     "folds": [
      {
       "from": "2023-12-11",
@@ -177,33 +188,38 @@
      {
       "from": "2024-12-11",
       "trades": 96,
-      "profit_factor": 0.46
+      "profit_factor": 0.47
      },
      {
       "from": "2025-06-11",
       "trades": 205,
-      "profit_factor": 1.69
+      "profit_factor": 1.78
      },
      {
       "from": "2025-12-11",
-      "trades": 155,
-      "profit_factor": 0.7
+      "trades": 163,
+      "profit_factor": 0.71
      },
      {
       "from": "2026-06-11",
       "trades": 102,
-      "profit_factor": 0.87
+      "profit_factor": 0.81
+     },
+     {
+      "from": "2026-12-11",
+      "trades": 0,
+      "profit_factor": null
      }
     ],
     "first_half": {
      "trades": 529,
-     "profit_factor": 1.0443918432230594,
+     "profit_factor": 1.0455113701122825,
      "win_rate": 0.6086956521739131
     },
     "second_half": {
-     "trades": 462,
-     "profit_factor": 1.1780642338927354,
-     "win_rate": 0.6796536796536796
+     "trades": 470,
+     "profit_factor": 1.2272013479002715,
+     "win_rate": 0.6808510638297872
     },
     "gates": {
      "enough_trades": true,
@@ -231,7 +247,7 @@
      },
      "ok": false,
      "status": "insufficient sample",
-     "trading_days": 22
+     "trading_days": 23
     },
     "sensitivity": null,
     "promotable_today": false
@@ -242,18 +258,18 @@
      "trail_pct": 0.12
     },
     "why": "trail 12% once +20%: best Jun-Nov 2026 result in round 2",
-    "trades": 934,
-    "win_rate": 0.5899357601713062,
-    "profit_factor": 1.2122615146708566,
-    "avg_win_pct": 10.850404718693285,
-    "avg_loss_pct": -11.714065274151436,
-    "cagr": 0.0798,
+    "trades": 938,
+    "win_rate": 0.5874200426439232,
+    "profit_factor": 1.1916883984248194,
+    "avg_win_pct": 10.871793103448276,
+    "avg_loss_pct": -11.727237726098194,
+    "cagr": 0.073,
     "max_drawdown": -0.1721,
-    "worst_month": -0.0799,
-    "avg_month": 0.0072,
-    "recent_return": 0.0171,
-    "last_30d_return": 0.0008,
-    "pf_without_best_5": 1.03,
+    "worst_month": -0.0815,
+    "avg_month": 0.0067,
+    "recent_return": 0.0201,
+    "last_30d_return": 0.0003,
+    "pf_without_best_5": 1.01,
     "folds": [
      {
       "from": "2023-12-11",
@@ -272,29 +288,34 @@
      },
      {
       "from": "2025-06-11",
-      "trades": 188,
-      "profit_factor": 1.97
+      "trades": 189,
+      "profit_factor": 1.93
      },
      {
       "from": "2025-12-11",
-      "trades": 142,
-      "profit_factor": 0.94
+      "trades": 145,
+      "profit_factor": 0.87
      },
      {
       "from": "2026-06-11",
       "trades": 95,
-      "profit_factor": 1.01
+      "profit_factor": 1.02
+     },
+     {
+      "from": "2026-12-11",
+      "trades": 0,
+      "profit_factor": null
      }
     ],
     "first_half": {
      "trades": 509,
-     "profit_factor": 0.9933393970593074,
+     "profit_factor": 0.9943015184054554,
      "win_rate": 0.5402750491159135
     },
     "second_half": {
-     "trades": 425,
-     "profit_factor": 1.3920433235466665,
-     "win_rate": 0.6494117647058824
+     "trades": 429,
+     "profit_factor": 1.351730913886794,
+     "win_rate": 0.6433566433566433
     },
     "gates": {
      "enough_trades": true,
@@ -322,7 +343,7 @@
      },
      "ok": false,
      "status": "insufficient sample",
-     "trading_days": 22
+     "trading_days": 23
     },
     "sensitivity": null,
     "promotable_today": false
@@ -332,16 +353,16 @@
      "min_spy_above_50ma": 0.03
     },
     "why": "stricter market filter: profit factor 2.74, fewer trades",
-    "trades": 639,
-    "win_rate": 0.6134585289514867,
-    "profit_factor": 1.4116846991269572,
-    "avg_win_pct": 11.686926020408162,
-    "avg_loss_pct": -11.551048582995953,
-    "cagr": 0.1103,
-    "max_drawdown": -0.1723,
+    "trades": 638,
+    "win_rate": 0.6128526645768025,
+    "profit_factor": 1.4146287655940377,
+    "avg_win_pct": 11.716143222506393,
+    "avg_loss_pct": -11.5376032388664,
+    "cagr": 0.1109,
+    "max_drawdown": -0.1732,
     "worst_month": -0.074,
-    "avg_month": 0.0095,
-    "recent_return": 0.0148,
+    "avg_month": 0.0096,
+    "recent_return": 0.0219,
     "last_30d_return": 0.0,
     "pf_without_best_5": 1.12,
     "folds": [
@@ -357,13 +378,13 @@
      },
      {
       "from": "2024-12-11",
-      "trades": 45,
-      "profit_factor": 2.59
+      "trades": 46,
+      "profit_factor": 2.42
      },
      {
       "from": "2025-06-11",
-      "trades": 142,
-      "profit_factor": 2.26
+      "trades": 140,
+      "profit_factor": 2.31
      },
      {
       "from": "2025-12-11",
@@ -373,18 +394,23 @@
      {
       "from": "2026-06-11",
       "trades": 47,
-      "profit_factor": 1.35
+      "profit_factor": 1.36
+     },
+     {
+      "from": "2026-12-11",
+      "trades": 0,
+      "profit_factor": null
      }
     ],
     "first_half": {
-     "trades": 357,
-     "profit_factor": 1.493526208362455,
-     "win_rate": 0.6050420168067226
+     "trades": 358,
+     "profit_factor": 1.4817901990758795,
+     "win_rate": 0.6033519553072626
     },
     "second_half": {
-     "trades": 282,
-     "profit_factor": 1.344781426845036,
-     "win_rate": 0.624113475177305
+     "trades": 280,
+     "profit_factor": 1.3589171196388354,
+     "win_rate": 0.625
     },
     "gates": {
      "enough_trades": true,
@@ -412,7 +438,7 @@
      },
      "ok": false,
      "status": "insufficient sample",
-     "trading_days": 22
+     "trading_days": 23
     },
     "sensitivity": null,
     "promotable_today": false
@@ -424,15 +450,15 @@
     "why": "looser market filter: more trades",
     "trades": 1085,
     "win_rate": 0.5658986175115207,
-    "profit_factor": 1.1647698709163299,
-    "avg_win_pct": 11.246539087947882,
-    "avg_loss_pct": -12.070545647558387,
-    "cagr": 0.0698,
-    "max_drawdown": -0.2023,
+    "profit_factor": 1.1686099742726914,
+    "avg_win_pct": 11.218081433224755,
+    "avg_loss_pct": -12.071229299363058,
+    "cagr": 0.0711,
+    "max_drawdown": -0.1999,
     "worst_month": -0.0903,
-    "avg_month": 0.0068,
-    "recent_return": -0.0342,
-    "last_30d_return": -0.0012,
+    "avg_month": 0.007,
+    "recent_return": -0.0274,
+    "last_30d_return": -0.0005,
     "pf_without_best_5": 0.96,
     "folds": [
      {
@@ -448,7 +474,7 @@
      {
       "from": "2024-12-11",
       "trades": 138,
-      "profit_factor": 0.82
+      "profit_factor": 0.83
      },
      {
       "from": "2025-06-11",
@@ -458,29 +484,34 @@
      {
       "from": "2025-12-11",
       "trades": 153,
-      "profit_factor": 0.69
+      "profit_factor": 0.7
      },
      {
       "from": "2026-06-11",
       "trades": 173,
       "profit_factor": 0.33
+     },
+     {
+      "from": "2026-12-11",
+      "trades": 0,
+      "profit_factor": null
      }
     ],
     "first_half": {
      "trades": 535,
-     "profit_factor": 1.0369774815212633,
+     "profit_factor": 1.0380662389276905,
      "win_rate": 0.5308411214953271
     },
     "second_half": {
      "trades": 550,
-     "profit_factor": 1.260227683605894,
+     "profit_factor": 1.266427743835371,
      "win_rate": 0.6
     },
     "gates": {
      "enough_trades": true,
      "profit_factor": false,
      "annual_return": false,
-     "drawdown": false,
+     "drawdown": true,
      "win_rate": true,
      "recent": false,
      "pf_first_half": false,
@@ -502,7 +533,7 @@
      },
      "ok": false,
      "status": "insufficient sample",
-     "trading_days": 22
+     "trading_days": 23
     },
     "sensitivity": null,
     "promotable_today": false
@@ -515,15 +546,15 @@
     "why": "sell before earnings unless up 15%: fewer gaps through stops",
     "trades": 933,
     "win_rate": 0.5884244372990354,
-    "profit_factor": 1.1829378506953598,
-    "avg_win_pct": 11.473744990892532,
-    "avg_loss_pct": -10.8303828125,
-    "cagr": 0.0717,
+    "profit_factor": 1.1814748055897524,
+    "avg_win_pct": 11.46624043715847,
+    "avg_loss_pct": -10.825632812499999,
+    "cagr": 0.0713,
     "max_drawdown": -0.173,
     "worst_month": -0.0943,
-    "avg_month": 0.0073,
-    "recent_return": 0.0232,
-    "last_30d_return": 0.0007,
+    "avg_month": 0.0072,
+    "recent_return": 0.0272,
+    "last_30d_return": 0.0003,
     "pf_without_best_5": 0.97,
     "folds": [
      {
@@ -554,17 +585,22 @@
      {
       "from": "2026-06-11",
       "trades": 91,
-      "profit_factor": 1.13
+      "profit_factor": 1.06
+     },
+     {
+      "from": "2026-12-11",
+      "trades": 0,
+      "profit_factor": null
      }
     ],
     "first_half": {
      "trades": 494,
-     "profit_factor": 1.1371514881394542,
+     "profit_factor": 1.1373976763710023,
      "win_rate": 0.5506072874493927
     },
     "second_half": {
      "trades": 439,
-     "profit_factor": 1.2245991001402086,
+     "profit_factor": 1.2212914220088331,
      "win_rate": 0.6309794988610479
     },
     "gates": {
@@ -593,7 +629,7 @@
      },
      "ok": false,
      "status": "insufficient sample",
-     "trading_days": 22
+     "trading_days": 23
     },
     "sensitivity": null,
     "promotable_today": false
@@ -605,16 +641,16 @@
     "why": "cap what one stop-out can cost at 0.4% of the account",
     "trades": 871,
     "win_rate": 0.5832376578645235,
-    "profit_factor": 1.3361478996408578,
+    "profit_factor": 1.3453501807667154,
     "avg_win_pct": 12.334893700787402,
-    "avg_loss_pct": -11.759239669421488,
-    "cagr": 0.1151,
+    "avg_loss_pct": -11.760126721763084,
+    "cagr": 0.1182,
     "max_drawdown": -0.1739,
     "worst_month": -0.0819,
-    "avg_month": 0.0102,
-    "recent_return": 0.0088,
-    "last_30d_return": 0.0007,
-    "pf_without_best_5": 1.17,
+    "avg_month": 0.0105,
+    "recent_return": 0.018,
+    "last_30d_return": 0.0003,
+    "pf_without_best_5": 1.18,
     "folds": [
      {
       "from": "2023-12-11",
@@ -634,27 +670,32 @@
      {
       "from": "2025-06-11",
       "trades": 178,
-      "profit_factor": 2.28
+      "profit_factor": 2.31
      },
      {
       "from": "2025-12-11",
       "trades": 132,
-      "profit_factor": 0.89
+      "profit_factor": 0.88
      },
      {
       "from": "2026-06-11",
       "trades": 89,
-      "profit_factor": 0.92
+      "profit_factor": 0.93
+     },
+     {
+      "from": "2026-12-11",
+      "trades": 0,
+      "profit_factor": null
      }
     ],
     "first_half": {
      "trades": 472,
-     "profit_factor": 1.177453772896847,
+     "profit_factor": 1.1788665913294103,
      "win_rate": 0.5360169491525424
     },
     "second_half": {
      "trades": 399,
-     "profit_factor": 1.4806685735183156,
+     "profit_factor": 1.4956268279762592,
      "win_rate": 0.6390977443609023
     },
     "gates": {
@@ -683,7 +724,7 @@
      },
      "ok": false,
      "status": "insufficient sample",
-     "trading_days": 22
+     "trading_days": 23
     },
     "sensitivity": null,
     "promotable_today": false
@@ -693,18 +734,18 @@
      "pullback_entry": true
     },
     "why": "short-horizon entry: names within 6% of a rising 50-day average may buy on a 21-day EMA reclaim (live: stretched names lagged closer ones, -4.4% over 10 sessions, t -0.7)",
-    "trades": 911,
-    "win_rate": 0.5828759604829857,
-    "profit_factor": 1.2739042329721344,
-    "avg_win_pct": 12.22992843691149,
-    "avg_loss_pct": -11.611936842105264,
-    "cagr": 0.1034,
+    "trades": 914,
+    "win_rate": 0.5831509846827133,
+    "profit_factor": 1.281539953125939,
+    "avg_win_pct": 12.249262664165105,
+    "avg_loss_pct": -11.628482939632546,
+    "cagr": 0.1064,
     "max_drawdown": -0.1815,
-    "worst_month": -0.0923,
-    "avg_month": 0.0095,
-    "recent_return": 0.0046,
-    "last_30d_return": 0.0007,
-    "pf_without_best_5": 1.04,
+    "worst_month": -0.0924,
+    "avg_month": 0.0098,
+    "recent_return": 0.0135,
+    "last_30d_return": 0.0003,
+    "pf_without_best_5": 1.05,
     "folds": [
      {
       "from": "2023-12-11",
@@ -719,12 +760,12 @@
      {
       "from": "2024-12-11",
       "trades": 87,
-      "profit_factor": 0.8
+      "profit_factor": 0.81
      },
      {
       "from": "2025-06-11",
-      "trades": 180,
-      "profit_factor": 2.35
+      "trades": 183,
+      "profit_factor": 2.38
      },
      {
       "from": "2025-12-11",
@@ -734,18 +775,23 @@
      {
       "from": "2026-06-11",
       "trades": 94,
-      "profit_factor": 0.85
+      "profit_factor": 0.84
+     },
+     {
+      "from": "2026-12-11",
+      "trades": 0,
+      "profit_factor": null
      }
     ],
     "first_half": {
      "trades": 501,
-     "profit_factor": 1.0795089951566228,
+     "profit_factor": 1.080800472314276,
      "win_rate": 0.5409181636726547
     },
     "second_half": {
-     "trades": 410,
-     "profit_factor": 1.426565513971357,
-     "win_rate": 0.6341463414634146
+     "trades": 413,
+     "profit_factor": 1.4376181871604645,
+     "win_rate": 0.6343825665859564
     },
     "gates": {
      "enough_trades": true,
@@ -773,7 +819,7 @@
      },
      "ok": false,
      "status": "insufficient sample",
-     "trading_days": 22
+     "trading_days": 23
     },
     "sensitivity": null,
     "promotable_today": false
@@ -784,16 +830,16 @@
     },
     "why": "sell only when the 50-day crosses below the 200-day: tests whether a slower exit cuts the 3-day whipsaws (27 trades, -$4,556) without giving back too much",
     "trades": 869,
-    "win_rate": 0.5822784810126582,
-    "profit_factor": 1.3048933135187797,
-    "avg_win_pct": 11.970869565217392,
-    "avg_loss_pct": -11.692760330578512,
-    "cagr": 0.1067,
+    "win_rate": 0.5811277330264673,
+    "profit_factor": 1.311310964826904,
+    "avg_win_pct": 11.975459405940594,
+    "avg_loss_pct": -11.702615384615386,
+    "cagr": 0.1092,
     "max_drawdown": -0.1908,
     "worst_month": -0.0836,
-    "avg_month": 0.0097,
-    "recent_return": 0.0069,
-    "last_30d_return": 0.0003,
+    "avg_month": 0.0099,
+    "recent_return": 0.0124,
+    "last_30d_return": 0.0002,
     "pf_without_best_5": 1.06,
     "folds": [
      {
@@ -809,33 +855,38 @@
      {
       "from": "2024-12-11",
       "trades": 85,
-      "profit_factor": 1.11
+      "profit_factor": 1.12
      },
      {
       "from": "2025-06-11",
       "trades": 169,
-      "profit_factor": 2.44
+      "profit_factor": 2.47
      },
      {
       "from": "2025-12-11",
-      "trades": 131,
+      "trades": 130,
       "profit_factor": 0.73
      },
      {
       "from": "2026-06-11",
-      "trades": 90,
-      "profit_factor": 0.82
+      "trades": 91,
+      "profit_factor": 0.79
+     },
+     {
+      "from": "2026-12-11",
+      "trades": 0,
+      "profit_factor": null
      }
     ],
     "first_half": {
      "trades": 479,
-     "profit_factor": 1.1121830913872268,
+     "profit_factor": 1.114718743528759,
      "win_rate": 0.534446764091858
     },
     "second_half": {
      "trades": 390,
-     "profit_factor": 1.4500233244325849,
-     "win_rate": 0.6410256410256411
+     "profit_factor": 1.4573063541940703,
+     "win_rate": 0.6384615384615384
     },
     "gates": {
      "enough_trades": true,
@@ -843,7 +894,7 @@
      "annual_return": true,
      "drawdown": true,
      "win_rate": true,
-     "recent": true,
+     "recent": false,
      "pf_first_half": false,
      "pf_second_half": false,
      "walk_forward": true,
@@ -863,7 +914,7 @@
      },
      "ok": false,
      "status": "insufficient sample",
-     "trading_days": 21
+     "trading_days": 22
     },
     "sensitivity": null,
     "promotable_today": false
@@ -882,7 +933,7 @@
     "max_drawdown": -0.0686,
     "worst_month": -0.0285,
     "avg_month": 0.0026,
-    "recent_return": -0.0186,
+    "recent_return": -0.0175,
     "last_30d_return": 0.0,
     "pf_without_best_5": 0.6,
     "folds": [
@@ -915,6 +966,11 @@
       "from": "2026-06-11",
       "trades": 5,
       "profit_factor": 0.0
+     },
+     {
+      "from": "2026-12-11",
+      "trades": 0,
+      "profit_factor": null
      }
     ],
     "first_half": {
@@ -953,7 +1009,7 @@
      },
      "ok": false,
      "status": "insufficient sample",
-     "trading_days": 21
+     "trading_days": 22
     },
     "sensitivity": null,
     "promotable_today": false
@@ -963,18 +1019,18 @@
      "exit_line": "sma50"
     },
     "why": "the old 50-day exit, kept running against the new 200-day rule so a reversal shows up",
-    "trades": 889,
-    "win_rate": 0.5613048368953881,
-    "profit_factor": 1.346534772902572,
-    "avg_win_pct": 11.89467134268537,
-    "avg_loss_pct": -10.244684615384617,
-    "cagr": 0.1277,
+    "trades": 890,
+    "win_rate": 0.5617977528089888,
+    "profit_factor": 1.3495286700073932,
+    "avg_win_pct": 11.871671999999998,
+    "avg_loss_pct": -10.24460512820513,
+    "cagr": 0.1289,
     "max_drawdown": -0.1781,
-    "worst_month": -0.08,
-    "avg_month": 0.0114,
-    "recent_return": 0.0022,
-    "last_30d_return": 0.0007,
-    "pf_without_best_5": 1.1,
+    "worst_month": -0.0803,
+    "avg_month": 0.0115,
+    "recent_return": 0.0125,
+    "last_30d_return": 0.0003,
+    "pf_without_best_5": 1.11,
     "folds": [
      {
       "from": "2023-12-11",
@@ -989,11 +1045,11 @@
      {
       "from": "2024-12-11",
       "trades": 84,
-      "profit_factor": 1.54
+      "profit_factor": 1.56
      },
      {
       "from": "2025-06-11",
-      "trades": 179,
+      "trades": 180,
       "profit_factor": 2.31
      },
      {
@@ -1005,17 +1061,22 @@
       "from": "2026-06-11",
       "trades": 92,
       "profit_factor": 0.99
+     },
+     {
+      "from": "2026-12-11",
+      "trades": 0,
+      "profit_factor": null
      }
     ],
     "first_half": {
      "trades": 484,
-     "profit_factor": 1.1990673044795546,
+     "profit_factor": 1.201210332681103,
      "win_rate": 0.512396694214876
     },
     "second_half": {
-     "trades": 405,
-     "profit_factor": 1.4645618228318458,
-     "win_rate": 0.6197530864197531
+     "trades": 406,
+     "profit_factor": 1.4673348049168258,
+     "win_rate": 0.6206896551724138
     },
     "gates": {
      "enough_trades": true,
@@ -1043,7 +1104,7 @@
      },
      "ok": false,
      "status": "insufficient sample",
-     "trading_days": 21
+     "trading_days": 22
     },
     "sensitivity": null,
     "promotable_today": false
@@ -1054,18 +1115,18 @@
      "tight_boost": 0.5
     },
     "why": "picker lab rounds 1-4: skip RS 99 (most extended) and rank tight bases higher; PF 1.76 vs 1.42, CAGR +21.9% vs +16.5%, latest fold 0.66 vs 0.36, no fundamentals bias",
-    "trades": 887,
-    "win_rate": 0.5828635851183765,
-    "profit_factor": 1.552627151945664,
-    "avg_win_pct": 11.14023597678917,
-    "avg_loss_pct": -9.651200000000001,
-    "cagr": 0.151,
+    "trades": 886,
+    "win_rate": 0.5835214446952596,
+    "profit_factor": 1.566456218610033,
+    "avg_win_pct": 11.138297872340425,
+    "avg_loss_pct": -9.662647696476965,
+    "cagr": 0.153,
     "max_drawdown": -0.1594,
     "worst_month": -0.0828,
-    "avg_month": 0.0131,
-    "recent_return": -0.013,
-    "last_30d_return": -0.0005,
-    "pf_without_best_5": 1.31,
+    "avg_month": 0.0132,
+    "recent_return": 0.002,
+    "last_30d_return": -0.001,
+    "pf_without_best_5": 1.32,
     "folds": [
      {
       "from": "2023-12-11",
@@ -1074,7 +1135,7 @@
      },
      {
       "from": "2024-06-11",
-      "trades": 195,
+      "trades": 194,
       "profit_factor": 1.22
      },
      {
@@ -1090,23 +1151,28 @@
      {
       "from": "2025-12-11",
       "trades": 138,
-      "profit_factor": 2.1
+      "profit_factor": 2.2
      },
      {
       "from": "2026-06-11",
       "trades": 92,
       "profit_factor": 0.48
+     },
+     {
+      "from": "2026-12-11",
+      "trades": 0,
+      "profit_factor": null
      }
     ],
     "first_half": {
-     "trades": 479,
-     "profit_factor": 1.1435499541418128,
-     "win_rate": 0.5407098121085595
+     "trades": 480,
+     "profit_factor": 1.1438051026096077,
+     "win_rate": 0.54375
     },
     "second_half": {
-     "trades": 408,
-     "profit_factor": 1.9238086227145854,
-     "win_rate": 0.6323529411764706
+     "trades": 406,
+     "profit_factor": 1.95668030971877,
+     "win_rate": 0.6305418719211823
     },
     "gates": {
      "enough_trades": true,
@@ -1134,7 +1200,7 @@
      },
      "ok": false,
      "status": "insufficient sample",
-     "trading_days": 17
+     "trading_days": 18
     },
     "sensitivity": null,
     "promotable_today": false
@@ -1165,11 +1231,11 @@
  },
  "rollback_watch": {
   "rules": "sma200_exit",
-  "trading_days": 21,
+  "trading_days": 22,
   "watching": false,
   "triggered": false
  },
  "alerts": [
-  "Account is 10.2% below its peak"
+  "Account is 10.8% below its peak"
  ]
 }

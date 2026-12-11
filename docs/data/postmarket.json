@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T21:15:49.740452",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T21:15:48.747592",
   "portfolio": {
-    "value": 104080.43,
-    "cash": 53463.96,
-    "total_unrealized": 1331.85,
-    "positions": 15,
-    "winners": 8,
-    "losers": 7,
+    "value": 103895.78,
+    "cash": 57129.38,
+    "total_unrealized": 1129.51,
+    "positions": 14,
+    "winners": 6,
+    "losers": 8,
     "risk_level": "LOW",
-    "risk_score": 27.3
+    "risk_score": 28.4
   },
   "execution": {
     "signals_generated": 0,
@@ -23,19 +23,76 @@
     "stops_updated": 1,
     "detail": []
   },
-  "closed_today": [],
+  "closed_today": [
+    {
+      "trade_id": "TRD-20261106143031-GILD",
+      "symbol": "GILD",
+      "status": "CLOSED",
+      "entry_date": "2026-11-06",
+      "entry_ts": "2026-11-06T14:30:31.503094",
+      "entry_price": 165.81,
+      "shares": 22,
+      "stop_loss": 159.12,
+      "trend_score": 75,
+      "confidence": 0.85,
+      "rs_rank": 95,
+      "thesis_score": 48.0,
+      "thesis_grade": "C",
+      "sector": "healthcare",
+      "weight_version": 3,
+      "order_id": "bdb562ed-eeb7-46f6-b212-e1f04c8fd7cb",
+      "signals": {
+        "macd_cross": false,
+        "ema21_reclaim": false,
+        "breakout": false,
+        "adx25": true,
+        "ma50_room": true,
+        "adx": 31.5,
+        "atr_pct": 0.03264,
+        "news_positive": true,
+        "news_negative": false,
+        "social_bullish": null,
+        "social_bearish": null,
+        "news_score": 1.0,
+        "st_bull_ratio": 1.0,
+        "osint_positive": null,
+        "osint_negative": null,
+        "osint_score": null
+      },
+      "stop_arm": "atr",
+      "stop_dist": 0.0816,
+      "news_arm": "control",
+      "exit_date": "2026-12-11",
+      "exit_price": 166.61,
+      "exit_reason": "BROKER_STOP",
+      "pnl_usd": 17.7,
+      "pnl_pct": 0.49,
+      "hold_days": 35,
+      "entry_limit": 172.96,
+      "entry_filled": true,
+      "exit_ts": "2026-12-11T20:00:24.888117",
+      "exit_stop": 166.63
+    }
+  ],
   "positions_at_risk": [
     {
       "symbol": "TTAN",
-      "pnl_pct": -9.83,
-      "value": 1712.58,
+      "pnl_pct": -12.91,
+      "value": 1654.12,
       "has_stop": true,
       "risk": "deep_loss"
     },
     {
       "symbol": "FDS",
-      "pnl_pct": -5.1,
-      "value": 3471.38,
+      "pnl_pct": -7.22,
+      "value": 3393.6,
+      "has_stop": true,
+      "risk": "approaching"
+    },
+    {
+      "symbol": "KVYO",
+      "pnl_pct": -5.16,
+      "value": 2642.71,
       "has_stop": true,
       "risk": "approaching"
     },

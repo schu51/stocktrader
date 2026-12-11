@@ -1,0 +1,149 @@
+{
+  "agent": "research_analyst",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T14:23:15+00:00",
+  "status": "amber",
+  "headline": "Bear regime (SPY 703.5 below its 200MA 733.1) with the account in a 10.7% drawdown WARNING, and GILD sits just 1.4% above its stop at the open.",
+  "calls": [
+    {
+      "subject": "GILD",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "latest.json:positions[GILD].stop_loss",
+        "options_sentiment.json:reads[GILD].options_score"
+      ],
+      "why": "Price 168.99 vs stop 166.63 (1.4% cushion) is the nearest stop in the book; options lean bullish (+2) but one weak open triggers the stop."
+    },
+    {
+      "subject": "FDS",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "latest.json:positions[FDS].stop_loss",
+        "options_sentiment.json:reads[FDS]",
+        "screener.json:catalyst_watch[FDS]"
+      ],
+      "why": "4.6% above its stop, down 5.1% on cost, puts outnumber calls (-1), and earnings are due about 2026-12-17 (estimate), so gap risk is rising."
+    },
+    {
+      "subject": "TTAN",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "options_sentiment.json:reads[TTAN].options_score",
+        "screener.json:rs_ranks.TTAN",
+        "latest.json:positions[TTAN].unrealized_pnl_pct"
+      ],
+      "why": "Weakest holding: options bearish (-2), RS rank 41 and -10.6% on cost; the only OSINT event is a routine 10-Q."
+    },
+    {
+      "subject": "WK",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "osint_latest.json:companies[WK].events[finra short_volume]",
+        "osint_latest.json:companies[WK].detail.insiders_30d",
+        "screener.json:rs_ranks.WK"
+      ],
+      "why": "Short-volume spike to 89% (z +3.0), $709k discretionary insider sells in 30 days and RS rank 21, well below the bar."
+    },
+    {
+      "subject": "KVYO",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.KVYO",
+        "options_sentiment.json:reads[KVYO]",
+        "osint_latest.json:companies[KVYO].headlines"
+      ],
+      "why": "RS rank 43 and bearish options (-1, 8% of premium on calls); director sales were not discretionary per the OSINT feed and short volume fell, so the case is weak."
+    },
+    {
+      "subject": "CRL",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[CRL].events[8-K 2026-12-10]",
+        "latest.json:positions[CRL].stop_loss"
+      ],
+      "why": "$1.15B convertible notes to refinance debt (8-K headlines) is mild dilution risk rather than a thesis break; RS 94 but only 5.8% above its stop."
+    },
+    {
+      "subject": "ETON",
+      "direction": "unclear",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[ETON].detail.insiders_30d",
+        "osint_latest.json:companies[ETON].events[finra short_volume]"
+      ],
+      "why": "$7.66M discretionary insider sells in 30 days weigh against a short-volume collapse (29% vs 57%) and a Zacks upgrade headline; no RS rank in the screener."
+    },
+    {
+      "subject": "TRGP",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "screener.json:candidates[TRGP]",
+        "options_sentiment.json:reads[TRGP]",
+        "theses.json:TH-2026-0005"
+      ],
+      "why": "The only B-grade thesis name in the top 12 (RS 90, energy sector leader, modest 16% extension), it fits the active LNG/gas thesis, and options lean bullish (+1)."
+    },
+    {
+      "subject": "INSW",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[INSW]",
+        "options_sentiment.json:reads[INSW]",
+        "osint_latest.json:companies[INSW]"
+      ],
+      "why": "RS 96 with bullish options (+3, 84% of calls opening) and a news surge, but grade C and $4.39M discretionary insider sells."
+    },
+    {
+      "subject": "DHT",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[DHT]",
+        "options_sentiment.json:reads[DHT]"
+      ],
+      "why": "RS 96 with bullish options (+2, calls 12:1), but grade C, so it is not eligible under a SELECTIVE or DEFENSIVE call."
+    },
+    {
+      "subject": "RXO",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[RXO].setup_reason",
+        "options_sentiment.json:reads[RXO]",
+        "osint_latest.json:companies[RXO].events[DEFM14A]"
+      ],
+      "why": "Top screener score, but 36% extended, puts 4,118 vs 56 calls (-2), grade C, and a merger proxy filed 2026-12-10; avoid."
+    }
+  ],
+  "notes": [
+    "CALL: DEFENSIVE \u2014 SPY is below both its 50MA and 200MA (bear regime, RS threshold 90), the drawdown is 10.73% vs a 15% max (WARNING, action_required), and only one top candidate (TRGP) carries a B thesis grade.",
+    "Data freshness: osint_latest, premarket, screener, latest are from today. options_sentiment.json and big_movers.json are from 2026-12-10 (prior close). ops_status.json is from 2026-12-10 22:30Z. theses.json was generated 2026-12-05 (6 days old).",
+    "Screener health: universe_size 1365 vs the expected ~518 (worth checking whether the universe definition changed), price_source alpaca, data_coverage 99.7%, 50 final candidates.",
+    "CTLP (281 sh, $3.1k) is marked inactive on Alpaca (delisted or acquired) with no stop and no options/OSINT read; it needs a manual check.",
+    "Premarket: no holdings gapped. Gap-up alerts are RBLX +3.3%, APP +4.3%, NET +4.7%, DUOL +4.7% (none held; NET options read bearish -2). premarket.json says LIGHT DAY.",
+    "Top 5 candidates not held, by effective score: RXO (RS 99, C, extended 36%, options -2), TRGP (RS 90, B, 16% ext), ECO (RS 98, C, 15% ext), PEB (RS 96, C, 16% ext), DHT (RS 96, C, 18% ext, options +2). premarket.json also lists ZS and RTX as B-grade.",
+    "OSINT also notes SEZL (13D/A activist stake, +1), CROX (8-K new debt, +1, grade D, 34% extended) and KOD (short-volume spike z +2.2, -1). FRO's Federal Register matches are loose name matches, so they are ignored.",
+    "Catalyst watch (watch-only, earnings dates are estimates): MU (RS 98, 12/16), BB (RS 99, 12/17), DRI (RS 79), ACN, FDS (held), NAVN (12/14), FCEL, JBL, NKE, plus CTAS/FDX/GIS/HEI/KBH earnings. JBL and GIS options read bearish (-2).",
+    "Ops status is amber (11 failure issues open more than 2 days, e.g. Weekly Review failures), not red, so no notification was sent.",
+    "Options signals are still being measured. Treat them as context, not proof."
+  ]
+}

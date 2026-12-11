@@ -256,5 +256,91 @@
     "sha": "a0b6f8e2f631"
    }
   }
+ },
+ {
+  "at": "2026-12-11T16:15:44+00:00",
+  "job": "intraday_exit_monitor",
+  "kind": "stop",
+  "symbol": "CTLP",
+  "output": {
+   "request": {
+    "symbol": "CTLP",
+    "qty": "281",
+    "side": "sell",
+    "type": "stop",
+    "time_in_force": "gtc",
+    "stop_price": "10.69"
+   },
+   "order_id": null,
+   "status": null,
+   "error": "asset CTLP is not active"
+  },
+  "why": {
+   "reason": "stop moved to 10.69",
+   "rule": "stop_move",
+   "facts": {
+    "previous": null,
+    "new_stop": 10.69
+   }
+  },
+  "rule_version": {
+   "code": "c4c2fc2",
+   "rules": "sma200_exit",
+   "gates": [
+    "atr_stop",
+    "ma50_room"
+   ],
+   "weights": 3
+  },
+  "inputs": {
+   "screener.json": {
+    "at": "2026-12-11T14:15:51.461522",
+    "sha": "8fb99beeb61c"
+   },
+   "latest.json": {
+    "at": "2026-12-11T15:00:57.227109",
+    "sha": "b82b6181e83a"
+   },
+   "trades.json": {
+    "at": null,
+    "sha": "708ca902f11c"
+   },
+   "experiments.json": {
+    "at": "2026-12-05T13:16:24.272529",
+    "sha": "f58d7b576db1"
+   },
+   "theses.json": {
+    "at": "2026-12-05T14:25:48.516114",
+    "sha": "b61c8f23202c"
+   },
+   "weights.json": {
+    "at": null,
+    "sha": "7b16bf1c6a04"
+   },
+   "universe.json": {
+    "at": "2026-12-05T12:00:54+00:00",
+    "sha": "02a97bade906"
+   },
+   "premarket.json": {
+    "at": "2026-12-11T06:00:46.691657-08:00",
+    "sha": "71b7b79301e6"
+   },
+   "sma50_cache.json": {
+    "at": "2026-12-11",
+    "sha": "f5c76f945db8"
+   },
+   "osint_latest.json": {
+    "at": "2026-12-11T13:02:31+00:00",
+    "sha": "2872cd030428"
+   },
+   "options_sentiment.json": {
+    "at": "2026-12-10T21:17:41+00:00",
+    "sha": "37e8dec3039f"
+   },
+   "big_movers.json": {
+    "at": "2026-12-10T21:32:36+00:00",
+    "sha": "a0b6f8e2f631"
+   }
+  }
  }
 ]

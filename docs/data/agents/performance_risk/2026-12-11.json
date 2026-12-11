@@ -1,0 +1,89 @@
+{
+  "agent": "performance_risk",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T21:50:00+00:00",
+  "status": "amber",
+  "headline": "The last 20 trades have a profit factor of 0.16 (25% won, -$3,670), and the account is 10.8% below its Oct 6 peak ($103,946). TTAN, FDS and WK now fail two thesis checks each; all three still have stops. FDS sits 2.4% above its stop with earnings expected around Dec 17.",
+  "calls": [
+    {
+      "subject": "TTAN",
+      "direction": "broken",
+      "horizon_days": 10,
+      "confidence": "medium",
+      "evidence": [
+        "screener.json:rs_ranks.TTAN=41",
+        "latest.json:positions.TTAN.unrealized_pnl_pct=-12.91",
+        "options_sentiment.json:TTAN options_score=-2 options_bearish=true",
+        "alphavantage:REALTIME_PUT_CALL_RATIO TTAN full chain 1.20 (prior close 1.32)",
+        "latest.json:positions.TTAN.stop_loss=61.94"
+      ],
+      "why": "It lags on three checks: RS is 41, P&L is -12.9%, and options are bearish (-2, live full-chain put/call 1.20, still at or above 1.0). The stop at 61.94 is 13.9% below the 71.92 price."
+    },
+    {
+      "subject": "FDS",
+      "direction": "broken",
+      "horizon_days": 10,
+      "confidence": "low",
+      "evidence": [
+        "latest.json:positions.FDS.unrealized_pnl_pct=-7.33",
+        "latest.json:positions.FDS.stop_loss=300.83 vs 308.14 (2.4%)",
+        "screener.json:rs_ranks.FDS=72",
+        "options_sentiment.json:FDS options_score=0",
+        "alphavantage:REALTIME_PUT_CALL_RATIO FDS full chain 3.56 (prior close 14.35; Dec-18 0.60, Jan-15 0.33)",
+        "screener.json:catalyst_watch FDS earnings ~2026-12-17 (estimate)"
+      ],
+      "why": "It lags on P&L (-7.3%) and stop distance (2.4%). Confidence is low because RS is 72 and the front-month options are neutral; the 3.56 full-chain ratio comes from thin Feb/Mar expiries. Earnings could gap it through the stop."
+    },
+    {
+      "subject": "WK",
+      "direction": "broken",
+      "horizon_days": 10,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.WK=21",
+        "alphavantage:REALTIME_PUT_CALL_RATIO WK full chain 46.5 (prior close 18.95; Dec-18 0.0, Apr-16 20.5)",
+        "options_sentiment.json:WK options_score=-1 (409 puts vs 165 calls) options_bearish=false",
+        "osint_latest.json:companies.WK.score=-1 osint_negative=false",
+        "latest.json:positions.WK.unrealized_pnl_pct=-3.94"
+      ],
+      "why": "It lags on RS (21, a deep laggard) and the live put/call (46.5, at or above 1.0). Confidence is low because that ratio comes from a thin chain, but put volume runs 2.5 to 1. P&L has slid from +0.7% to -3.9%; the stop is 21.9% below."
+    },
+    {
+      "subject": "KVYO",
+      "direction": "intact",
+      "horizon_days": 10,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.KVYO=43",
+        "latest.json:positions.KVYO.unrealized_pnl_pct=-4.96",
+        "alphavantage:REALTIME_PUT_CALL_RATIO KVYO full chain 0.39 (prior close 0.11)",
+        "options_sentiment.json:KVYO options_score=0"
+      ],
+      "why": "It is weakening: RS is 43 and P&L is -4.96%, just short of the -5% lag line. Options are bullish (0.39) and the stop is 21.1% below, so it is one check short of broken."
+    },
+    {
+      "subject": "VCEL",
+      "direction": "intact",
+      "horizon_days": 10,
+      "confidence": "low",
+      "evidence": [
+        "options_sentiment.json:VCEL options_bearish=true (skew +26 only)",
+        "latest.json:positions.VCEL.unrealized_pnl_pct=42.38",
+        "screener.json:rs_ranks (VCEL missing)"
+      ],
+      "why": "It is weakening only on a skew-only bearish options read. It is +42% with the stop 29.4% below, so this is a watch item, not a break."
+    }
+  ],
+  "notes": [
+    "BAD NEWS FIRST: the last-20-trades profit factor is 0.16 (25% won, avg win +4.9% vs avg loss -10.7%, expectancy -6.8%, -$3,670.15). Last 30 days: PF 0.39 on 10 trades, -$1,086. All-time: PF 0.58 on 101 trades, -$5,839.91. These are from eval_latest.json dated 2026-12-10, so today's GILD close is not included.",
+    "Drawdown: $103,946.42 (latest.json sync 21:30Z) vs the $116,590.55 peak on 2026-10-06 is -10.8%. That is past the 10% caution level (risk_assessment WARNING) and below the 15% red line.",
+    "Today: $103,946.42 vs $104,080.43 at yesterday's close, -$134 (-0.13%). In the bear regime (SPY 703.5 below its 200MA of 733.1, RS threshold 90) there were 0 signals, 0 orders and 0 skips; the rank decision lists RXO/TRGP/ECO/PEB/DHT at the top. One exit: GILD by broker stop at 166.61 vs a 166.63 stop (+0.49%, $17.70, held 35 days). One stop update was skipped: CRL's existing stop of 308.76 is already higher.",
+    "Thesis health of 14 holdings: 8 intact (CRL, DG, ETON, HLT, MAR, MO, REAL, SLAB), 2 weakening (KVYO, VCEL), 3 broken (TTAN, FDS, WK), and 1 that cannot be assessed (CTLP). Lagging means any of: RS under 50, a loss of 5% or more, within 3% of the stop, negative OSINT, or a bearish options read (file flag or live full-chain put/call of 1.0 or more). A holding counts as broken at 2 or more lags. No holding has osint_negative.",
+    "Changes since yesterday: WK moved from weakening to broken (live put/call plus P&L sliding to -3.9%). ETON is cleared (options are now +1, not bearish). REAL's file read turned bearish (-1), but the live full-chain put/call is 0.18 (bullish), so it stays intact. GILD has left the book. DG's RS improved from 52 to 55.",
+    "Execution / ops (amber): CTLP (281 shares, about $3,147, +5.3%) is still inactive at Alpaca. The exit monitor tried a 10.69 stop 13 times today and got 'asset CTLP is not active' each time. It has no stop and the bot cannot sell it. This is the second day; it needs manual reconciliation.",
+    "Stops: GILD filled 0.01% past its level. None filled 2%+ past. Eval stop_fills: worst -0.89% (ACN), 0 gapped over 2% in the last 10. The live vs backtest tracking gap over 30 days is -1.67 points (live -1.64% vs backtest +0.03%), within 3 points but widening from +0.57 yesterday. FDS is the gap-risk name to watch: it is 2.4% above its stop with earnings expected around 12-17.",
+    "Patterns (trade_attribution.json; findings unchanged because its window still ends in early-to-mid November): (1) 27 trades closed within 3 days: 0% won, -$4,556. This has 20+ trades and is actionable for review. (2) Trend-break exits: 69 trades, 16% won, -$5,244. (3) Buys 15%+ above the 50-day: 35% won vs 18% otherwise. (4) Gapped stops: 8 trades, too few to raise. This week only 2 trades closed (SJM +0.4%, GILD +0.5%, both broker stops at a small gain), so there is no new pattern evidence.",
+    "Stale or odd inputs: eval_latest.json is from 2026-12-10. experiments.json is from 2026-12-05. trade_attribution.json was generated today, but its findings window is old. theses.json is from 2026-12-05. Screener universe_size is 1,365 vs the usual ~518. Ops is amber: 11 failure issues have been open for more than 2 days, including Weekly Review failing four weeks running (#51, #62, #66, #67).",
+    "Alpha Vantage: 5 of 5 budgeted REALTIME_PUT_CALL_RATIO calls, no rate limit. The research analyst's record this morning had no live ratios, so each change shown is from yesterday's close (my 12-10 record) to today's close. Full chain: TTAN 1.32 to 1.20, FDS 14.35 to 3.56, KVYO 0.11 to 0.39, WK 18.95 to 46.5 (thin chain), REAL (new) 0.18. Options signals are still measured-only."
+  ]
+}

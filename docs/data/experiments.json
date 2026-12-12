@@ -9,14 +9,14 @@
       },
       "note": "every new position; backtest with ma50_room 163% vs 138%, drawdown -16.5% vs -20.4%",
       "evidence": {
-        "n_atr": 30,
+        "n_atr": 32,
         "n_fixed": 5,
-        "difference": -0.7016666666666662,
-        "t": -0.5015679594939249,
-        "mean_atr": -5.209666666666666,
+        "difference": -0.34825000000000017,
+        "t": -0.2505668537578344,
+        "mean_atr": -4.85625,
         "mean_fixed": -4.508
       },
-      "last_evaluated": "2026-12-05"
+      "last_evaluated": "2026-12-12"
     },
     "macd_cross": {
       "kind": "entry_signal",
@@ -26,10 +26,10 @@
       "note": "backtest 119% vs 124% control, drawdown -13% vs -16%; measured only, never blocks a buy",
       "evidence": {
         "days": 18,
-        "mean": 0.0032685430331152315,
-        "t": 0.05315072165604423
+        "mean": 0.0032685419421057444,
+        "t": 0.053150702439316015
       },
-      "last_evaluated": "2026-12-05",
+      "last_evaluated": "2026-12-12",
       "auto_promote": false
     },
     "ema21_reclaim": {
@@ -40,10 +40,10 @@
       "note": "backtest 100% vs 124% control",
       "evidence": {
         "days": 20,
-        "mean": -0.02758598359752452,
-        "t": -0.5376436112594376
+        "mean": -0.0275859849937241,
+        "t": -0.5376436244570453
       },
-      "last_evaluated": "2026-12-05"
+      "last_evaluated": "2026-12-12"
     },
     "breakout": {
       "kind": "entry_signal",
@@ -53,10 +53,10 @@
       "note": "backtest 47% vs 124% control; best per-trade quality",
       "evidence": {
         "days": 2,
-        "mean": -0.10401428020440588,
-        "t": -0.6761777696005088
+        "mean": -0.10401428112890146,
+        "t": -0.6761777698633865
       },
-      "last_evaluated": "2026-12-05"
+      "last_evaluated": "2026-12-12"
     },
     "adx25": {
       "kind": "entry_signal",
@@ -66,10 +66,10 @@
       "note": "backtest 55% vs 124% control",
       "evidence": {
         "days": 17,
-        "mean": 0.03467453166718424,
-        "t": 0.494599467401946
+        "mean": 0.03467453230818058,
+        "t": 0.49459947110824004
       },
-      "last_evaluated": "2026-12-05"
+      "last_evaluated": "2026-12-12"
     },
     "ma50_room": {
       "kind": "entry_signal",
@@ -79,10 +79,10 @@
       "note": "entry gate: close at least 6% above the 50-day average; backtest halves the trend-break exits (890 to 461)",
       "evidence": {
         "days": 18,
-        "mean": -0.013280416168391837,
-        "t": -0.2556802698363594
+        "mean": -0.013280417110670713,
+        "t": -0.2556802869604194
       },
-      "last_evaluated": "2026-12-05"
+      "last_evaluated": "2026-12-12"
     },
     "news_positive": {
       "kind": "entry_signal",
@@ -92,10 +92,10 @@
       "note": "week of Google News headlines scores positive (finance word list); no backtest possible",
       "evidence": {
         "days": 11,
-        "mean": -0.03895747743731313,
-        "t": -0.4761708686363634
+        "mean": -0.03895747793639069,
+        "t": -0.47617086716859225
       },
-      "last_evaluated": "2026-12-05"
+      "last_evaluated": "2026-12-12"
     },
     "social_bullish": {
       "kind": "entry_signal",
@@ -108,7 +108,7 @@
         "mean": 0.026341364190414492,
         "t": 0.24884211343379073
       },
-      "last_evaluated": "2026-12-05"
+      "last_evaluated": "2026-12-12"
     },
     "news_negative": {
       "kind": "bearish_signal",
@@ -117,11 +117,11 @@
       "params": {},
       "note": "week of headlines scores negative; confirmed if those stocks then lag (the put case)",
       "evidence": {
-        "days": 32,
-        "mean": -0.002628770959318064,
-        "t": -0.07118914572524435
+        "days": 38,
+        "mean": -0.005382960656631744,
+        "t": -0.16372789363060566
       },
-      "last_evaluated": "2026-12-05"
+      "last_evaluated": "2026-12-12"
     },
     "social_bearish": {
       "kind": "bearish_signal",
@@ -130,11 +130,11 @@
       "params": {},
       "note": "StockTwits Bullish share <= 60%; confirmed if those stocks then lag",
       "evidence": {
-        "days": 28,
-        "mean": 0.021555965577991637,
-        "t": 0.31053076053783474
+        "days": 34,
+        "mean": 0.01679024420986053,
+        "t": 0.291706860431174
       },
-      "last_evaluated": "2026-12-05"
+      "last_evaluated": "2026-12-12"
     },
     "news_veto": {
       "kind": "news_arm",
@@ -144,13 +144,13 @@
       "note": "A/B on real buys: half are skipped when news is negative or social is bearish",
       "evidence": {
         "n_news": 15,
-        "n_control": 20,
-        "difference": -1.977333333333334,
-        "t": -1.3578310956286845,
+        "n_control": 22,
+        "difference": -2.405242424242424,
+        "t": -1.6817398509274704,
         "mean_news": -6.239333333333334,
-        "mean_control": -4.262
+        "mean_control": -3.8340909090909094
       },
-      "last_evaluated": "2026-12-05"
+      "last_evaluated": "2026-12-12"
     },
     "osint_positive": {
       "kind": "entry_signal",
@@ -164,7 +164,7 @@
         "mean": null,
         "t": null
       },
-      "last_evaluated": "2026-12-05"
+      "last_evaluated": "2026-12-12"
     },
     "osint_negative": {
       "kind": "bearish_signal",
@@ -174,10 +174,10 @@
       "note": "OSINT score <= -2 (e.g. late filing, cyber incident, short spike); confirmed if those stocks then lag",
       "evidence": {
         "days": 3,
-        "mean": -0.046609582035844255,
-        "t": -0.6640695014239373
+        "mean": -0.046609582185264196,
+        "t": -0.6640695054776786
       },
-      "last_evaluated": "2026-12-05"
+      "last_evaluated": "2026-12-12"
     },
     "options_bullish": {
       "kind": "entry_signal",
@@ -191,7 +191,7 @@
         "mean": null,
         "t": null
       },
-      "last_evaluated": "2026-12-05"
+      "last_evaluated": "2026-12-12"
     },
     "golden_cross": {
       "kind": "entry_signal",
@@ -205,7 +205,7 @@
         "mean": null,
         "t": null
       },
-      "last_evaluated": "2026-12-05"
+      "last_evaluated": "2026-12-12"
     },
     "options_bearish": {
       "kind": "bearish_signal",
@@ -214,11 +214,11 @@
       "params": {},
       "note": "options flow bearish (puts dominate or put skew >= 12 vol points); confirmed if those stocks then lag",
       "evidence": {
-        "days": 4,
-        "mean": -0.004314509029385126,
-        "t": -0.20205504643284314
+        "days": 10,
+        "mean": 0.007392424443420799,
+        "t": 0.31984561183309057
       },
-      "last_evaluated": "2026-12-05"
+      "last_evaluated": "2026-12-12"
     }
   },
   "changes": [
@@ -244,48 +244,48 @@
       "reason": "owner decision on the three-year backtest comparison (research/backtest_summary_v3_*.json); the live trial could not have confirmed an edge this size"
     }
   ],
-  "generated_at": "2026-12-05T13:16:24.272529",
+  "generated_at": "2026-12-12T13:16:18.850824",
   "signals_logged": 140,
   "sentiment": {
-    "rows": 2523,
-    "days": 46,
+    "rows": 2848,
+    "days": 51,
     "horizon": 10,
     "news_score": {
-      "days": 35,
-      "ic": 0.061933298345075584,
-      "t": 0.764279638081443
+      "days": 41,
+      "ic": 0.056568680492761626,
+      "t": 0.8003480100490045
     },
     "st_bull_ratio": {
-      "days": 35,
-      "ic": 0.12575240560346976,
-      "t": 1.6369638614324231
+      "days": 41,
+      "ic": 0.11606077333381813,
+      "t": 1.684314297827793
     },
     "news_negative_vs_rest": {
-      "days": 32,
-      "mean": -0.002628770959318064,
-      "t": -0.07118914572524435
+      "days": 38,
+      "mean": -0.005382960656631744,
+      "t": -0.16372789363060566
     },
     "social_bearish_vs_rest": {
-      "days": 28,
-      "mean": 0.021555965577991637,
-      "t": 0.31053076053783474
+      "days": 34,
+      "mean": 0.01679024420986053,
+      "t": 0.291706860431174
     },
     "enough_history": true,
     "weights": {
       "basis": "evidence",
-      "news_score": 0.318,
-      "st_bull_ratio": 0.682
+      "news_score": 0.322,
+      "st_bull_ratio": 0.678
     }
   },
   "news_ab": {
     "days": 25,
     "signals": 140,
     "vetoed_share": 0.08571428571428572,
-    "technical_only": -0.007122853548598092,
-    "technical_plus_news": -0.008896286158812234,
+    "technical_only": -0.007122853937421035,
+    "technical_plus_news": -0.008896286584087327,
     "days_with_a_veto": 9,
-    "gain_from_news": -0.0008008941575075808,
-    "t": -0.04165748182542105
+    "gain_from_news": -0.0008008941788399815,
+    "t": -0.04165748275953324
   },
   "review": {
     "due": "2026-12-05",

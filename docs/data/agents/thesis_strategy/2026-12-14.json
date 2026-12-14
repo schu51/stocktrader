@@ -1,0 +1,30 @@
+{
+  "agent": "thesis_strategy",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T22:45:00+00:00",
+  "status": "amber",
+  "headline": "The backtest window rolled and the champion's profit factor fell to 1.27 (from 1.32), so spy3 now clears the profit-factor gate (1.43) and sma50_exit misses it by 0.01; nothing is promotable while every forward sample stays empty, and the account (-10.7% from peak) still leads SPY by 5.5pt since the sma200 switch.",
+  "calls": [
+    {
+      "subject": "challenger:spy3",
+      "direction": "neutral",
+      "horizon_days": 20,
+      "confidence": "low",
+      "evidence": [
+        "eval_latest.json:tournament.challengers.spy3.gates",
+        "eval_latest.json:tournament.challengers.spy3.forward",
+        "eval_history.json:2026-12-01..2026-12-14"
+      ],
+      "why": "now passes PF (1.43 vs 1.27), walk-forward (5 of 6 folds) and not_concentrated, but its second half (1.33 vs 1.36) and an empty forward sample under a shut SPY filter make a 5-eval streak unlikely within 20 days."
+    }
+  ],
+  "notes": [
+    "No change to challengers.json: no challenger has a 10-straight PF-gate miss of 0.3+ (be3 0.15 tonight, golden20 -0.18; both runs broken); no errors; list full at 11; no untested weakness backed by 10+ trades.",
+    "Champion (3-year window now from 2023-12-14): PF 1.27, DD -19.1%, 9.0%/yr, halves 1.16/1.36, PF 1.02 ex-best-5. risk40 fails only PF gain (+0.08 vs +0.10) and forward; cap98_tight (PF 1.58) still fails recent, first half and walk-forward.",
+    "Live: 2 closed today (+$104); 1 closed trade under sma200_exit. Account -2.7% vs SPY -7.6% (30d) and -2.8% vs SPY -8.2% since 2026-11-12 (23 trading days, lead 5.5pt from 4.3pt); rollback_watch not watching/triggered. Drawdown -10.7%, the only alert.",
+    "Tracking: live -2.7% vs backtest +0.02%; same-window and matched-trade comparisons still point to period/rules, not execution. Stop fills clean (median -0.07%, worst ACN -0.89%, 0 gapped >2%).",
+    "Crossovers vs champion: death_cross_exit PF 1.26 / DD -19.1% (effective copy); sma50_exit PF 1.36 / DD -17.5%, wins all 6 folds, misses PF gain by 0.01 and win rate (55.9% vs 58.3%); golden20 PF 1.55 on 78 trades, 0.53 ex-best-5 (concentrated). Per-challenger share closed within 3 days still not reported by daily_eval.py (live: 27 of 104, 0% won).",
+    "Forward: every rule set, champion included, has 0 backtest trades since added (24/23/19 trading days); insufficient sample, not failure. Original eight closest.",
+    "Theses: 5 active, re-validated 2026-12-12; macro_brief clean. No proposal or rollback PR needed."
+  ]
+}

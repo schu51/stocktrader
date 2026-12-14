@@ -1,0 +1,158 @@
+{
+  "agent": "research_analyst",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T14:23:33+00:00",
+  "status": "amber",
+  "headline": "Bear regime (SPY 705 below its 200MA) and a 10.8% drawdown against a 15% limit: stay defensive; FDS is 2.4% from its stop and TTAN carries the book's only bearish OSINT+options stack.",
+  "calls": [
+    {
+      "subject": "FDS",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "latest.json:positions[FDS].current_price=308.14",
+        "latest.json:positions[FDS].stop_loss=300.83",
+        "screener.json:rs_ranks.FDS=66"
+      ],
+      "why": "Down 7.3% and only 2.4% above its stop with no offsetting OSINT or options support, so a stop-out is the likeliest next event."
+    },
+    {
+      "subject": "TTAN",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "osint_latest.json:companies[TTAN].events short_volume z+2.1 (77% vs 52%)",
+        "options_sentiment.json:reads[TTAN].options_score=-2 (2026-12-11)",
+        "screener.json:rs_ranks.TTAN=34",
+        "latest.json:positions[TTAN].unrealized_pnl_pct=-13.9"
+      ],
+      "why": "Worst holding (-13.9%) with weak RS 34, a short-volume spike and the only bearish options read among holdings; stop 12.9% away so no forced exit yet."
+    },
+    {
+      "subject": "WK",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.WK=17",
+        "options_sentiment.json:reads[WK].options_score=-1"
+      ],
+      "why": "RS 17 is the weakest of the book and options lean mildly bearish; a laggard in a bear tape."
+    },
+    {
+      "subject": "KVYO",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.KVYO=31",
+        "osint_latest.json:companies[KVYO].events short volume collapsed 30% vs 60% (z -3.9)"
+      ],
+      "why": "RS 31 is weak, but the collapse in short volume reduces near-term pressure; watch, no edge either way."
+    },
+    {
+      "subject": "MAR",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "latest.json:positions[MAR] 5.1% above stop 396.26",
+        "osint_latest.json:companies[MAR].detail.insiders_30d.discretionary_sell_value=1662708",
+        "screener.json:rs_ranks.MAR=89"
+      ],
+      "why": "Strong RS 89 and mildly bullish options offset $1.7M discretionary insider selling, but it sits only 5.1% above its stop."
+    },
+    {
+      "subject": "CRL",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[CRL].events 8-K 2026-12-10 material agreement/new debt/unregistered share sale",
+        "screener.json:rs_ranks.CRL=94",
+        "latest.json:positions[CRL] 5.5% above stop"
+      ],
+      "why": "RS 94 leader, but the 8-K flags new debt and an unregistered share sale (possible dilution) that should be read before adding; stop is 5.5% away."
+    },
+    {
+      "subject": "RXO",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "screener.json:candidates[RXO] rs_rank=99 thesis_grade=C",
+        "osint_latest.json:companies[RXO].events DEFM14A merger document 2026-12-10",
+        "options_sentiment.json:reads[RXO].options_score=-2"
+      ],
+      "why": "Top-ranked candidate but RS 99 reflects a pending merger (DEFM14A) and puts dominate options; a deal-pinned price is not a momentum setup."
+    },
+    {
+      "subject": "VCTR",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[VCTR].events short-volume spike 92% vs 68% (z +3.0)",
+        "screener.json:candidates[VCTR] rs_rank=94 thesis_grade=C"
+      ],
+      "why": "RS 94 candidate, but a z+3 short-volume spike and only a C thesis grade argue against entry in a bear regime."
+    },
+    {
+      "subject": "VIRT",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[VIRT] rs_rank=90 thesis_grade=B thesis_score=60"
+      ],
+      "why": "The only B-graded thesis among the top screener candidates, with RS 90 and no negative OSINT or options signal."
+    },
+    {
+      "subject": "CROX",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[CROX] rs_rank=96 thesis_grade=D",
+        "options_sentiment.json:reads[CROX].options_score=2 unusual_calls=true"
+      ],
+      "why": "RS 96 with unusual call buying, but a D thesis grade keeps it out of a selective/defensive day."
+    },
+    {
+      "subject": "INSW",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "osint_latest.json:companies[INSW].detail.insiders_30d.discretionary_sell_value=6119360 (5 sellers)",
+        "options_sentiment.json:reads[INSW].options_score=3 unusual_calls=true"
+      ],
+      "why": "$6.1M of discretionary insider selling by 5 insiders outweighs the bullish call flow (options are context only)."
+    },
+    {
+      "subject": "BAH",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[BAH].events awards spike $4,460M (loose name match) + short-volume spike z+3.1",
+        "options_sentiment.json:reads[BAH].options_score=3 unusual_calls=true"
+      ],
+      "why": "Federal-award spike is a loose name match and is offset by a short-volume spike; bullish call flow is unproven context."
+    }
+  ],
+  "notes": [
+    "CALL: DEFENSIVE \u2014 screener regime is bear (SPY below 200MA, 3m -6.6%), portfolio drawdown 10.8% is flagged WARNING/action_required, and only one top candidate (VIRT) has a B thesis; protect stops, no new entries except A/B theses.",
+    "Data freshness: osint_latest, premarket, screener and latest are from today. options_sentiment and big_movers are from 2026-12-11, theses from 2026-12-12, ops_status from 2026-12-11 (Friday) \u2014 all older reads labelled.",
+    "Screener health: universe_size 1356 (expected ~518 \u2014 universe looks expanded or misconfigured, worth checking), price_source alpaca, data_coverage 99.7%, 50 final candidates.",
+    "Premarket: 'NORMAL RUN' text conflicts with the bear regime; trend buckets 15 strong / 8 mixed / 51 weak. Only gap-up priority is RBLX (+3.1%, not held). Premarket top candidates ZS and RTX are B-grade.",
+    "CTLP (281 sh, $3.1k) is inactive on Alpaca (delisted/acquired) with no stop \u2014 needs manual resolution.",
+    "ETON, REAL and VCEL have no RS rank in the screener (outside the universe); VCEL +45% with a bearish skew read (-1).",
+    "Close to stop (<6%): FDS 2.4%, MAR 5.1%, MO 5.1%, CRL 5.5%.",
+    "Catalyst watch (watch-only, earnings estimates): FCEL 12-17 and JBL 12-16 (earnings_far_from_high, lift 26x; FCEL options -3), NKE 12-17; earnings leaders BB 12-17 (RS 99, options +3), NAVN 12-14 today (RS 99), CCL 12-18, CTAS 12-17, DRI 12-17, HEI 12-17.",
+    "Ops status amber (11 failure issues open >2 days, e.g. Weekly Review failing since 11-14); no red checks, so no notification.",
+    "Options reads are still being calibrated and are treated as context, not proof."
+  ]
+}

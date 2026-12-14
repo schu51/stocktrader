@@ -1,0 +1,64 @@
+{
+  "agent": "performance_risk",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T21:55:00+00:00",
+  "status": "amber",
+  "headline": "The account is 11.0% below its Oct 6 peak ($103,809.62 vs $116,590.55) and the last 20 trades still lose badly (profit factor 0.26 including today's two exits). TTAN, KVYO and WK now fail two or more thesis checks each; all three still have stops. CTLP still has no stop and cannot be traded.",
+  "calls": [
+    {
+      "subject": "TTAN",
+      "direction": "broken",
+      "horizon_days": 10,
+      "confidence": "medium",
+      "evidence": [
+        "screener.json:rs_ranks.TTAN=34",
+        "latest.json:positions.TTAN.unrealized_pnl_pct=-12.27",
+        "options_sentiment.json:reads.TTAN options_score=-2 options_bearish=true (2026-12-14 close)",
+        "alphavantage:REALTIME_PUT_CALL_RATIO TTAN full chain 4.51 (prior close 1.20; Jan-15 4.43, Dec-18 0.17)",
+        "osint_latest.json:companies.TTAN.score=-1 short-volume spike (osint_negative=false)",
+        "latest.json:positions.TTAN.stop_loss=61.94 vs 72.45 (14.5% below)"
+      ],
+      "why": "It lags on three checks: RS is 34, P&L is -12.3%, and options are bearish (file -2, live full-chain put/call up to 4.51). The stop at 61.94 is 14.5% below the price."
+    },
+    {
+      "subject": "KVYO",
+      "direction": "broken",
+      "horizon_days": 10,
+      "confidence": "medium",
+      "evidence": [
+        "screener.json:rs_ranks.KVYO=31",
+        "latest.json:positions.KVYO.unrealized_pnl_pct=-6.73",
+        "options_sentiment.json:reads.KVYO options_score=-1 options_bearish=true (917 puts vs 283 calls)",
+        "alphavantage:REALTIME_PUT_CALL_RATIO KVYO full chain 0.20 (prior close 0.39; Dec-18 0.70, Jan-15 0.68)",
+        "latest.json:positions.KVYO.stop_loss=15.71 vs 19.54 (19.6% below)"
+      ],
+      "why": "It moved from weakening to broken: RS is 31 and P&L fell through the -5% line to -6.7%. That is two lags without counting options. The options reads conflict: the file is bearish, but the live full-chain ratio is 0.20 (bullish). The stop is 19.6% below."
+    },
+    {
+      "subject": "WK",
+      "direction": "broken",
+      "horizon_days": 10,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.WK=17",
+        "alphavantage:REALTIME_PUT_CALL_RATIO WK full chain 61.5 (prior close 46.5; Dec-18 0.0, Jan-15 138, Apr-16 231)",
+        "options_sentiment.json:reads.WK options_score=0 (262 puts vs 266 calls) options_bearish=false",
+        "latest.json:positions.WK.unrealized_pnl_pct=-2.33",
+        "latest.json:positions.WK.stop_loss=49.16 vs 64.01 (23.2% below)"
+      ],
+      "why": "It lags on RS (17, the weakest in the book) and on the live put/call (61.5). Confidence is low because the ratio comes from a thin chain, and today's file read is neutral (0). P&L improved from -3.9% to -2.3%, and the stop is 23.2% below."
+    }
+  ],
+  "notes": [
+    "BAD NEWS FIRST: the last 20 closed trades have a profit factor of 0.26, 35% won, and lost -$3,202.74 (trades.json, including today's CRL and FDS exits). eval_latest.json (dated 2026-12-11, stale by one session) says PF 0.16, 30% won, -$3,622.19 (avg win +4.2% vs avg loss -11.4%). Over the last 30 days, PF is 0.40 on 11 trades. All-time PF is 0.58 on 102 trades, -$5,822. The small improvement comes from CRL's +$402 replacing an older loss, not from any change in the rules.",
+    "Drawdown: $103,809.62 (latest.json sync 21:31Z) vs the $116,590.55 peak on 2026-10-06 is -10.96%. It is past the 10% caution line (risk_assessment WARNING, action_required) and 4 points short of the 15% red line. It deepened from -10.8% on Friday.",
+    "Today: $103,809.62 vs $103,946.42 at Friday's close, -$136.80 (-0.13%). Intraday the value peaked near $104,094 and faded into the close. Bear regime: SPY 705.29 is below its 200MA of 733.24 and down 6.6% over 3 months, and the RS threshold is 90. The bot had 0 buy signals, 0 orders and 0 skips. Two exits: (1) FDS sold at market for THESIS_FAILED at 305.43, -8.15% (-$298.11), held 38 days, because its 50MA of 315.61 never got back above the 332.53 entry. That came before its 300.83 stop and before its expected earnings around Dec 17, so the gap risk I flagged on Friday is gone. (2) CRL sold for rotation/STALE at 327.33, +6.55% (+$402.21), held 61 days, RS 94. One stop update was skipped: CRL's existing stop of 308.76 was already higher. Two stale orders were cancelled.",
+    "Watch: the rotation sold CRL, an RS-94 leader at +6.6%, as 'weaker than a waiting candidate', but rotation_log shows no replacements, and the bear regime bought nothing. Cash is now 64.6% ($67,022). This is one instance, so it is not a pattern. If it repeats in the bear regime, rotation is selling leaders only to hold cash.",
+    "Thesis health of 12 holdings: 8 intact (DG, ETON, HLT, MAR, MO, REAL, SLAB, VCEL), 0 weakening, 3 broken (TTAN, KVYO, WK), and 1 that cannot be assessed (CTLP). Lagging means any of: RS under 50, a loss of 5% or more, within 3% of the stop, osint_negative, or a bearish options read (file flag, or a live full-chain put/call of 1.0 or more). Broken means 2 or more lags. No holding has osint_negative. Closest calls among the intact holdings: MAR sits 3.02% above its 396.26 stop, right on the 3% line (RS 89, -3.9%, and the research analyst noted $1.7M of discretionary insider selling). HLT is 5.0% above its stop and MO 5.2%. VCEL is cleared from weakening because the skew-only bearish read was replaced by 'too little activity'. DG's options are -1 but not flagged bearish, and its RS is up from 55 to 59.",
+    "Changes since Friday: KVYO moved from weakening to broken (P&L -4.96% to -6.73%, RS 43 to 31). FDS and CRL left the book. VCEL moved from weakening to intact. TTAN's live put/call worsened from 1.20 to 4.51. WK stays broken.",
+    "Execution / ops (amber): CTLP (281 shares, $3,147, +5.3%) is still inactive at Alpaca. The exit monitor tried a 10.69 stop 13 times today and got 'asset CTLP is not active' every time. It has no stop and the bot cannot sell it. This is the third session in a row; it needs manual reconciliation. No stop fills today, so none filled 2%+ past its level. The two exits were market sells by rule; trades.json records exit prices equal to the reference price, so actual fill slippage cannot be checked from the repo. Eval stop_fills (as of 12-11): worst -0.89% (ACN), 0 of 10 gapped over 2%. The live vs backtest tracking gap is -1.99 points (live -1.97% vs backtest +0.02%, as of 12-11). That is within 3 points but has widened for a third straight reading (+0.57, then -1.67, then -1.99).",
+    "Patterns (trade_attribution.json, generated today, 104 trades): (1) 27 trades closed within 3 days: 0% won, -$4,556. This has 20+ trades and is actionable for review. (2) Trend-break exits: 69 trades, 16% won, -$5,244. This also has 20+ trades. (3) Buys 15%+ above the 50-day: 33% won vs 21% otherwise. (4) Earnings-tagged trades: 23 trades, 43% won vs 19%. (5) stop_gapped: 8 trades, 0% won, -$3,474. Too few to raise as a pattern, but it is the costliest bucket per trade. Four trades closed this week (SJM +0.4%, GILD +0.5%, CRL +6.6%, FDS -8.2%), so there is no new pattern evidence. thesis_failed (1 trade) and stale (2 trades) are too small to judge.",
+    "Stale or odd inputs: eval_latest.json is from 2026-12-11 (no eval after Friday). experiments.json is from 2026-12-12 and theses.json from 2026-12-12. All other files are from today, including the close-of-day options_sentiment (21:17Z). Screener universe_size is 1,356 vs the usual ~518, so the expanded universe persists. Ops status is amber: all checks are green except 11 failure issues open more than 2 days, including Weekly Review failing four weeks running (#51, #62, #66, #67).",
+    "Alpha Vantage: 3 of 5 budgeted REALTIME_PUT_CALL_RATIO calls, no rate limit. The research analyst's record this morning had no live put/call ratios, so each change shown is from Friday's close (my 12-11 record) to today's close. Full chain: TTAN 1.20 to 4.51, KVYO 0.39 to 0.20, WK 46.5 to 61.5 (thin chain). Options signals are still measured-only."
+  ]
+}

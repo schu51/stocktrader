@@ -1,0 +1,122 @@
+{
+  "agent": "research_analyst",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T14:23:17+00:00",
+  "status": "amber",
+  "headline": "Screener regime is bear (SPY 697 below its 50MA 747 and 200MA 733), so trade defensively; MAR sits only 3.4% above its stop and KVYO has a negative news surge on a director resignation.",
+  "calls": [
+    {
+      "subject": "MAR",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "latest.json:positions[MAR].stop_loss=396.26,current_price=410.27",
+        "osint_latest.json:companies[MAR].detail.insiders_30d.discretionary_sell_value=1662708",
+        "osint_latest.json:events finra short_volume collapse 33% vs 58%"
+      ],
+      "why": "Closest holding to its stop (3.4%) with $1.66M discretionary insider selling; RS 88 and the short-volume collapse keep this low confidence."
+    },
+    {
+      "subject": "KVYO",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "osint_latest.json:companies[KVYO].score=-1, news velocity tone -0.80, 8-K officer/director change",
+        "screener.json:rs_ranks.KVYO=35",
+        "options_sentiment.json:reads[KVYO].options_score=-1 (options_bearish=true)"
+      ],
+      "why": "Director resignation drove a negative-tone news surge on a weak-RS holding already down 5.7%; options lean bearish too."
+    },
+    {
+      "subject": "TTAN",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "options_sentiment.json:reads[TTAN].options_score=-2 (4% of premium on calls)",
+        "screener.json:rs_ranks.TTAN=37",
+        "latest.json:positions[TTAN].unrealized_pnl_pct=-12.88"
+      ],
+      "why": "Clearly bearish options read on the worst holding (-12.9%) with RS below 50; options are context, not proof."
+    },
+    {
+      "subject": "WK",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.WK=18"
+      ],
+      "why": "RS rank 18 is far below the bear-regime threshold of 90; no OSINT or options offset."
+    },
+    {
+      "subject": "MO",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "latest.json:positions[MO].stop_loss=71.93,current_price=75.70",
+        "options_sentiment.json:reads[MO].options_score=2"
+      ],
+      "why": "Exactly 5.0% above its stop; options lean bullish (+2), so watch the stop rather than act on it."
+    },
+    {
+      "subject": "CTLP",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "high",
+      "evidence": [
+        "latest.json:positions[CTLP].untradable=asset is inactive on Alpaca (delisted or acquired)",
+        "latest.json:positions[CTLP].stop_loss=null"
+      ],
+      "why": "Position cannot be traded and has no stop; it needs manual reconciliation (likely acquisition cash-out), not a market call."
+    },
+    {
+      "subject": "RXO",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[RXO] rs_rank=99, thesis_grade=B, fresh setup 6% from base",
+        "options_sentiment.json:reads[RXO].options_score=-2 (4,118 puts vs 52 calls)"
+      ],
+      "why": "Top-ranked candidate and the only B grade on the screener, but options flow is heavily one-sided to puts; treat entry with care."
+    },
+    {
+      "subject": "KOD",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[KOD].score=+1 news velocity 13 headlines tone +0.15",
+        "screener.json:candidates[KOD] highly extended 47%",
+        "options_sentiment.json:reads[KOD].options_score=1"
+      ],
+      "why": "Mildly positive news surge, but the stock is 47% extended so late-entry risk offsets it."
+    },
+    {
+      "subject": "LNG",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[LNG].score=-1 short-volume spike 61% vs 44% (z +2.6)",
+        "screener.json:candidates[LNG] rs_rank=92 grade C"
+      ],
+      "why": "Sharp short-volume spike on a C-grade candidate; mildly offsets the active LNG-export thesis TH-2026-0005."
+    }
+  ],
+  "notes": [
+    "CALL: DEFENSIVE \u2014 screener market_regime is bear (SPY below 50MA and 200MA, 3m -7.3%, RS threshold 90) and no screener candidate grades A; only B-grade entries (RXO; premarket also lists ZS, RTX as B) deserve consideration. Premarket says NORMAL RUN; the screener regime overrides it.",
+    "File dates: today = osint_latest, premarket, screener (14:15 UTC), latest. Not today: options_sentiment (2026-12-14 close), big_movers (2026-12-14 close), ops_status (2026-12-14 22:30 UTC), theses (2026-12-12).",
+    "Screener health: universe_size 1356 (expected ~518, investigate whether the universe was widened on purpose), price_source alpaca, data_coverage 99.7%, 50 final candidates.",
+    "Holdings to watch: MAR 3.4% from stop; MO 5.0% from stop; KVYO OSINT -1, RS 35, options bearish; TTAN options -2, RS 37; WK RS 18; CTLP inactive on Alpaca with no stop. ETON, REAL, VCEL have no RS rank (outside the universe). HLT 5.6% from stop, options +2.",
+    "Top 5 candidates not held: RXO (RS 99, B, fresh tight base, options -2); SEZL (RS 98, D, 36% extended); VVV (RS 90, C, 24% extended, energy sector leader); CROX (RS 95, C, 27% extended, options +2); CBOE (RS 94, C, 33% extended, options +2).",
+    "Catalyst watch (watch-only, earnings dates are estimates): LEN today, MU and JBL 12-16, BB (RS 99, options +3), FCEL, NKE, CTAS, DRI, HEI 12-17, CCL 12-18. FCEL and JBL carry bearish options reads (-2).",
+    "Premarket gap alerts are not holdings: DUOL +3.3%, NET +5.2% above 50MA.",
+    "OSINT discounted: SLAB, MAR, TREX, KVYO short-volume collapses (polarity 0); KVYO insider sells are non-discretionary; DG discretionary insider sells $954K (DG RS 63, 12.5% above stop, options -1).",
+    "Ops amber, not red: 11 failure issues open more than 2 days (Weekly Review, Ops monitor, Daily Eval, Macro Research). No notification sent."
+  ]
+}

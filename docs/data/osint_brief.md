@@ -1,41 +1,34 @@
-# OSINT brief — 2026-12-14
+# OSINT brief — 2026-12-15
 
 **OSINT: 5 companies with new signals**
 
-TTAN -1: Short-volume spike: 77% of volume vs 52% 20-day average (z +2.1) | INSW -1: Heavy discretionary insider selling: $6,119,360 outside 10b5-1 plans, 5 seller(s) | VCTR -1: Short-volume spike: 92% of volume vs 68% 20-day average (z +3.0) | CRL +0: 8-K: MATERIAL AGREEMENT signed; new debt; unregistered share sale; other event | KVYO +0: Short volume collapsed: 30% vs 60% average (z -3.9)
+KVYO -1: News surge: 5 headlines in 24h vs 1.7/day, 5 outlets, tone -0.80 | KOD +1: News surge: 13 headlines in 24h vs 2.8/day, 10 outlets, tone +0.15 | LNG -1: Short-volume spike: 61% of volume vs 44% 20-day average (z +2.6) | MAR +0: Short volume collapsed: 33% vs 58% average (z -3.2) | SLAB +0: Short volume collapsed: 29% vs 54% average (z -2.1)
 
-## TTAN · score -1 · holding
+## KVYO · score -1 · holding
 
-- 2026-12-14 **finra** Short-volume spike: 77% of volume vs 52% 20-day average (z +2.1)
-
-## CRL · score +0 · holding
-
-- 2026-12-10 **sec** 8-K: MATERIAL AGREEMENT signed; new debt; unregistered share sale; other event ([link](https://www.sec.gov/Archives/edgar/data/1100682/000095010326019111/dp258372_8k.htm))
-
-## KVYO · score +0 · holding
-
-- 2026-12-14 **finra** Short volume collapsed: 30% vs 60% average (z -3.9)
+- 2026-12-15 **news** News surge: 5 headlines in 24h vs 1.7/day, 5 outlets, tone -0.80
+- 2026-12-15 **finra** Short volume collapsed: 14% vs 58% average (z -4.3)
+- 2026-12-14 **sec** 8-K: officer or director change ([link](https://www.sec.gov/Archives/edgar/data/1835830/000183583026000051/kvyo-20261211.htm))
 
 ## MAR · score +0 · holding
 
-- 2026-12-14 **finra** Short volume collapsed: 42% vs 58% average (z -2.1)
+- 2026-12-15 **finra** Short volume collapsed: 33% vs 58% average (z -3.2)
 
-## INSW · score -1 · candidate
+## SLAB · score +0 · holding
 
-- 2026-12-10 **sec** Heavy discretionary insider selling: $6,119,360 outside 10b5-1 plans, 5 seller(s)
+- 2026-12-15 **finra** Short volume collapsed: 29% vs 54% average (z -2.1)
 
-## VCTR · score -1 · candidate
+## KOD · score +1 · candidate
 
-- 2026-12-14 **finra** Short-volume spike: 92% of volume vs 68% 20-day average (z +3.0)
-- 2026-12-10 **sec** 8-K: other event ([link](https://www.sec.gov/Archives/edgar/data/1570827/000119312526492711/vctr-20261210.htm))
+- 2026-12-15 **news** News surge: 13 headlines in 24h vs 2.8/day, 10 outlets, tone +0.15
+- 2026-12-11 **sec** 8-K: officer or director change ([link](https://www.sec.gov/Archives/edgar/data/1468748/000119312526494471/d162426d8k.htm))
 
-## BAH · score +0 · candidate
+## LNG · score -1 · candidate
 
-- 2026-12-14 **usaspending** Federal awards spike: $4,460M in 30 days vs $629M/month pace; largest from General Services Administration (name match is loose)
-- 2026-12-14 **finra** Short-volume spike: 81% of volume vs 57% 20-day average (z +3.1)
+- 2026-12-15 **finra** Short-volume spike: 61% of volume vs 44% 20-day average (z +2.6)
 
-## RXO · score +0 · candidate
+## TREX · score +0 · candidate
 
-- 2026-12-10 **sec** merger document ([link](https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/ny20083642x4_defm14a.htm))
+- 2026-12-15 **finra** Short volume collapsed: 39% vs 62% average (z -2.9)
 
-_No new signals: CTLP, DG, ETON, FDS, HLT, MO, REAL, SLAB, VCEL, WK, ADT, ATI, CBOE, CROX, DHT, ECO, FTDR, LNG, PEB, TRGP, TRMD_
+_No new signals: CTLP, DG, ETON, HLT, MO, REAL, TTAN, VCEL, WK, ADT, ATI, CBOE, CROX, FTDR, MRNA, RELY, RXO, SEZL, SYRE, VCTR, VIRT_

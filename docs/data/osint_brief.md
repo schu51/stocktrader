@@ -1,34 +1,45 @@
-# OSINT brief — 2026-12-15
+# OSINT brief — 2026-12-16
 
 **OSINT: 5 companies with new signals**
 
-KVYO -1: News surge: 5 headlines in 24h vs 1.7/day, 5 outlets, tone -0.80 | KOD +1: News surge: 13 headlines in 24h vs 2.8/day, 10 outlets, tone +0.15 | LNG -1: Short-volume spike: 61% of volume vs 44% 20-day average (z +2.6) | MAR +0: Short volume collapsed: 33% vs 58% average (z -3.2) | SLAB +0: Short volume collapsed: 29% vs 54% average (z -2.1)
+ORKA -2: securities offering (possible dilution) | BB -1: Short-volume spike: 63% of volume vs 39% 20-day average (z +3.8) | CROX -1: Short-volume spike: 76% of volume vs 61% 20-day average (z +2.9) | KOD -1: securities offering (possible dilution) | LNG -1: Short-volume spike: 64% of volume vs 45% 20-day average (z +2.5)
 
-## KVYO · score -1 · holding
+## KVYO · score +0 · holding
 
-- 2026-12-15 **news** News surge: 5 headlines in 24h vs 1.7/day, 5 outlets, tone -0.80
-- 2026-12-15 **finra** Short volume collapsed: 14% vs 58% average (z -4.3)
 - 2026-12-14 **sec** 8-K: officer or director change ([link](https://www.sec.gov/Archives/edgar/data/1835830/000183583026000051/kvyo-20261211.htm))
-
-## MAR · score +0 · holding
-
-- 2026-12-15 **finra** Short volume collapsed: 33% vs 58% average (z -3.2)
 
 ## SLAB · score +0 · holding
 
-- 2026-12-15 **finra** Short volume collapsed: 29% vs 54% average (z -2.1)
+- 2026-12-16 **finra** Short volume collapsed: 26% vs 53% average (z -2.1)
 
-## KOD · score +1 · candidate
+## ORKA · score -2 · candidate
 
-- 2026-12-15 **news** News surge: 13 headlines in 24h vs 2.8/day, 10 outlets, tone +0.15
-- 2026-12-11 **sec** 8-K: officer or director change ([link](https://www.sec.gov/Archives/edgar/data/1468748/000119312526494471/d162426d8k.htm))
+- 2026-12-14 **sec** securities offering (possible dilution) ([link](https://www.sec.gov/Archives/edgar/data/907654/000121390026129365/ea0309589-424b5_oruka.htm))
+- 2026-12-14 **sec** securities offering (possible dilution) ([link](https://www.sec.gov/Archives/edgar/data/907654/000121390026129341/ea0315442-424b5_oruka.htm))
+- 2026-12-14 **sec** 8-K: other event ([link](https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/ea0315351-8k_oruka.htm))
+
+## BB · score -1 · candidate
+
+- 2026-12-16 **finra** Short-volume spike: 63% of volume vs 39% 20-day average (z +3.8)
+
+## CROX · score -1 · candidate
+
+- 2026-12-16 **finra** Short-volume spike: 76% of volume vs 61% 20-day average (z +2.9)
+
+## KOD · score -1 · candidate
+
+- 2026-12-16 **sec** securities offering (possible dilution) ([link](https://www.sec.gov/Archives/edgar/data/1468748/000119312526498119/d184221d424b5.htm))
 
 ## LNG · score -1 · candidate
 
-- 2026-12-15 **finra** Short-volume spike: 61% of volume vs 44% 20-day average (z +2.6)
+- 2026-12-16 **finra** Short-volume spike: 64% of volume vs 45% 20-day average (z +2.5)
 
-## TREX · score +0 · candidate
+## MRNA · score -1 · candidate
 
-- 2026-12-15 **finra** Short volume collapsed: 39% vs 62% average (z -2.9)
+- 2026-12-16 **stocktwits** StockTwits crowd sour: 54% bullish of 13 tagged posts
 
-_No new signals: CTLP, DG, ETON, HLT, MO, REAL, TTAN, VCEL, WK, ADT, ATI, CBOE, CROX, FTDR, MRNA, RELY, RXO, SEZL, SYRE, VCTR, VIRT_
+## NAVN · score -1 · candidate
+
+- 2026-12-16 **stocktwits** StockTwits crowd sour: 50% bullish of 8 tagged posts
+
+_No new signals: CTLP, DG, ETON, HLT, MAR, MO, REAL, TTAN, VCEL, WK, ADT, ATI, CBOE, GKOS, RELY, RXO, SEZL, VVV_

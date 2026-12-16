@@ -1,0 +1,197 @@
+{
+  "agent": "research_analyst",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T14:23:27+00:00",
+  "status": "amber",
+  "headline": "MAR closed at 396.20, under its 396.26 stop, and CTLP is inactive on Alpaca with no stop, in a bear regime with the account 11.4% off its peak.",
+  "calls": [
+    {
+      "subject": "MAR",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "latest.json:positions[MAR].current_price",
+        "latest.json:positions[MAR].stop_loss",
+        "options_sentiment.json:reads[MAR]"
+      ],
+      "why": "Price 396.20 is already below the 396.26 stop; rs_rank 86 is fine but the stop should trigger at the open, and options are neutral (0)."
+    },
+    {
+      "subject": "CTLP",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "latest.json:positions[CTLP].untradable",
+        "latest.json:positions[CTLP].stop_loss"
+      ],
+      "why": "Asset is inactive on Alpaca (delisted or acquired) with no stop and no RS rank, so the 281 shares cannot be managed by the bot; needs a manual check."
+    },
+    {
+      "subject": "KVYO",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "screener.json:rs_ranks.KVYO",
+        "options_sentiment.json:reads[KVYO].options_score",
+        "osint_latest.json:companies[KVYO].detail.insiders_30d"
+      ],
+      "why": "RS 27, options bearish (-2, 10% of premium on calls), down 13.9% from cost; 8-K director change is routine and the $4.1M insider sells are not discretionary."
+    },
+    {
+      "subject": "WK",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.WK"
+      ],
+      "why": "RS rank 18, the weakest holding, down 5% from cost; options neutral and no OSINT events."
+    },
+    {
+      "subject": "TTAN",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.TTAN",
+        "options_sentiment.json:reads[TTAN]"
+      ],
+      "why": "RS 49 (below 50) and options mildly bearish (-1), down 13.6% from cost; stop 61.94 is 13% below."
+    },
+    {
+      "subject": "MO",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "latest.json:positions[MO].current_price",
+        "latest.json:positions[MO].stop_loss"
+      ],
+      "why": "72.94 is 1.4% above the 71.93 stop; RS 77 and options neutral, but one weak session takes it out."
+    },
+    {
+      "subject": "HLT",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "latest.json:positions[HLT].stop_loss",
+        "options_sentiment.json:reads[HLT].options_score",
+        "screener.json:rs_ranks.HLT"
+      ],
+      "why": "2.1% above the 342.76 stop, but options lean bullish (+2, 88% of premium on calls) and RS 80, so mixed."
+    },
+    {
+      "subject": "SLAB",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[SLAB].events"
+      ],
+      "why": "Short-volume collapse (26% vs 53%, z -2.1) is mildly supportive but not a clear signal; RS 90, options neutral."
+    },
+    {
+      "subject": "RXO",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[RXO]",
+        "options_sentiment.json:reads[RXO].options_score"
+      ],
+      "why": "Top candidate (RS 98, grade B, fresh tight base) but options are heavily bearish (-2, 4,118 puts vs 52 calls), so it is not a clean entry."
+    },
+    {
+      "subject": "LNG",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[LNG]",
+        "osint_latest.json:companies[LNG].events",
+        "options_sentiment.json:reads[LNG]"
+      ],
+      "why": "RS 92, grade B, fresh setup 12% from base; short-volume spike (64% vs 45%, z +2.5) against mildly bullish options (+1)."
+    },
+    {
+      "subject": "SEZL",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[SEZL]",
+        "options_sentiment.json:reads[SEZL]"
+      ],
+      "why": "RS 98 but grade C, 26% extended, and options mildly bearish (-1); not an A/B entry."
+    },
+    {
+      "subject": "ADT",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[ADT]"
+      ],
+      "why": "RS 92, grade C, 58% extended so entry is late; options +1 (long-dated OI only)."
+    },
+    {
+      "subject": "CBOE",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[CBOE]"
+      ],
+      "why": "RS 94, grade D, 35% extended; options +1. Not actionable under SELECTIVE or DEFENSIVE."
+    },
+    {
+      "subject": "KOD",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "osint_latest.json:companies[KOD].events",
+        "options_sentiment.json:reads[KOD]"
+      ],
+      "why": "424B5 offering filed today (dilution) on a name 52% extended; bullish options (+3) predate the filing."
+    },
+    {
+      "subject": "ORKA",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "osint_latest.json:companies[ORKA].events",
+        "options_sentiment.json:reads[ORKA].options_score"
+      ],
+      "why": "Two 424B5 offerings on 12-14 (dilution) and bearish options (-2)."
+    },
+    {
+      "subject": "BB",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[BB].events",
+        "options_sentiment.json:reads[BB]",
+        "screener.json:catalyst_watch"
+      ],
+      "why": "Earnings 12-17 (estimate) with RS 99; short-volume spike (z +3.8) against bullish options (+3), so the flows conflict. Watch only."
+    }
+  ],
+  "notes": [
+    "CALL: DEFENSIVE \u2014 SPY is below its 200MA (688.57 vs 733.36, -9.5% over 3m), the drawdown is 11.41% against a 15% limit (WARNING, action required), and 51 of 75 premarket names are in weak trends. Hold off new entries except A-grade setups; RXO and LNG are the only B setups and both have conflicting flow.",
+    "Conflict: premarket.json says 'NORMAL RUN \u2014 healthy trend environment', but screener.market_regime is bear. Trust the screener regime and the drawdown.",
+    "Freshness: osint, premarket, screener and latest are from today. options_sentiment and big_movers are from the 12-15 close (last session, as expected). theses.json is from 12-12, so it is 4 days old. ops_status is from 12-15 22:30Z.",
+    "Screener health: universe_size is 1356, against the expected ~518, so the universe changed or was misconfigured; price_source is alpaca, data_coverage 0.997, final_count 50.",
+    "Ops amber (not red): 12 failure issues have been open more than 2 days, including repeated Weekly Review failures (#62, #66, #67, #68). All other checks are green.",
+    "Catalyst watch (earnings_far_from_high, lift 26x, hit rate 3.1%; watch only): MU (RS 98, 12-16), BB (RS 99, 12-17), CCL (RS 81, 12-18), HEI (RS 78), FCEL (RS 77), DRI (RS 77), FDX (RS 70; options -2), CTAS (RS 69; options +3). Low-RS names (LEN 11, NKE 9, GIS 13, CAG 17) do not fit momentum. All dates are estimates.",
+    "OSINT: no holding has a nonzero score. News fetch failed for every company listed ('failed': ['news']), so headline coverage is missing today. MRNA and NAVN crowd-sour reads are low-weight (13 and 8 posts).",
+    "Premarket gap alerts are on non-holdings only (TTD gapped down and crossed below its 50MA; MA crossed below its 50MA). No holding has a gap alert.",
+    "Options reads are context only; the signals are still being measured."
+  ]
+}

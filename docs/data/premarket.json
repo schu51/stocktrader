@@ -1,75 +1,129 @@
 {
-  "generated_at": "2026-12-15T06:01:01.186817-08:00",
+  "generated_at": "2026-12-16T06:00:58.446311-08:00",
   "recommendation": "NORMAL RUN \u2014 healthy trend environment, good signal candidates expected.",
   "trend_buckets": {
-    "strong": 15,
+    "strong": 17,
     "mixed": 7,
-    "weak": 53
+    "weak": 51
   },
   "gap_basis": "premarket",
-  "premarket_as_of": "2026-12-15T09:01:00-05:00",
-  "premarket_quotes": 65,
+  "premarket_as_of": "2026-12-16T09:01:00-05:00",
+  "premarket_quotes": 66,
   "no_premarket_quote": [
     "TEAM",
-    "WDAY",
-    "PCOR",
     "APPF",
     "NCNO",
-    "PWR",
+    "SPOT",
     "DXCM",
     "PODD",
+    "TDOC",
     "HWM",
     "LHX"
   ],
   "gap_alerts": [
     {
-      "ticker": "DUOL",
-      "prev_close": 161.4,
-      "current": 166.71,
-      "pct_chg": 3.29,
-      "ma50": 150.79,
+      "ticker": "TTD",
+      "prev_close": 14.15,
+      "current": 13.66,
+      "pct_chg": -3.46,
+      "ma50": 13.72,
       "reasons": [
-        "gap UP 3.3% above 50MA \u2014 momentum alert"
+        "gap down -3.5%",
+        "crossed BELOW 50MA (13.72)"
+      ]
+    },
+    {
+      "ticker": "MA",
+      "prev_close": 639.88,
+      "current": 635.32,
+      "pct_chg": -0.71,
+      "ma50": 638.58,
+      "reasons": [
+        "crossed BELOW 50MA (638.58)"
       ]
     },
     {
       "ticker": "NET",
-      "prev_close": 311.54,
-      "current": 327.65,
-      "pct_chg": 5.17,
-      "ma50": 315.13,
+      "prev_close": 343.54,
+      "current": 346.77,
+      "pct_chg": 0.94,
+      "ma50": 314.81,
       "reasons": [
-        "gap UP 5.2% above 50MA \u2014 momentum alert"
+        "volume spike 2.2x avg (prior session)"
+      ]
+    },
+    {
+      "ticker": "APP",
+      "prev_close": 432.54,
+      "current": 445.54,
+      "pct_chg": 3.01,
+      "ma50": 341.98,
+      "reasons": [
+        "gap UP 3.0% above 50MA \u2014 momentum alert"
+      ]
+    },
+    {
+      "ticker": "ANET",
+      "prev_close": 190.48,
+      "current": 197.09,
+      "pct_chg": 3.47,
+      "ma50": 187.28,
+      "reasons": [
+        "gap UP 3.5% above 50MA \u2014 momentum alert"
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "prev_close": 349.95,
+      "current": 363.48,
+      "pct_chg": 3.87,
+      "ma50": 334.21,
+      "reasons": [
+        "gap UP 3.9% above 50MA \u2014 momentum alert"
+      ]
+    },
+    {
+      "ticker": "APPF",
+      "prev_close": 198.33,
+      "current": null,
+      "pct_chg": null,
+      "ma50": 212.98,
+      "reasons": [
+        "volume spike 2.2x avg (prior session)"
       ]
     }
   ],
-  "avoids": [],
+  "avoids": [
+    "TTD",
+    "MA"
+  ],
   "gap_up_priority": [
-    "DUOL",
-    "NET"
+    "APP",
+    "ANET",
+    "AVGO"
   ],
   "top_candidates": [
     {
       "ticker": "ZS",
-      "price": 253.71,
-      "ma50": 230.83,
-      "ret_5d": -7.4,
-      "ret_20d": 31.8,
-      "score": 0.113,
+      "price": 258.48,
+      "ma50": 231.97,
+      "ret_5d": -10.1,
+      "ret_20d": 35.4,
+      "score": 0.1219,
       "gap_up": false,
       "thesis_grade": "B",
       "thesis_score": 61.0
     },
     {
       "ticker": "RTX",
-      "price": 205.13,
-      "ma50": 195.27,
-      "ret_5d": 1.0,
-      "ret_20d": 3.7,
-      "score": 0.0342,
+      "price": 199.65,
+      "ma50": 195.59,
+      "ret_5d": -1.9,
+      "ret_20d": 2.8,
+      "score": 0.011,
       "gap_up": false,
       "thesis_grade": "B",
-      "thesis_score": 55.0
+      "thesis_score": 65.0
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T21:15:56.461253",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T21:15:46.082399",
   "portfolio": {
-    "value": 103281.91,
-    "cash": 67021.69,
-    "total_unrealized": 425.5699999999999,
-    "positions": 12,
-    "winners": 5,
-    "losers": 7,
+    "value": 103326.25,
+    "cash": 68987.83,
+    "total_unrealized": 629.06,
+    "positions": 11,
+    "winners": 6,
+    "losers": 5,
     "risk_level": "LOW",
-    "risk_score": 28.1
+    "risk_score": 29.4
   },
   "execution": {
     "signals_generated": 0,
@@ -23,33 +23,76 @@
     "stops_updated": 0,
     "detail": []
   },
-  "closed_today": [],
+  "closed_today": [
+    {
+      "trade_id": "TRD-20261109143031-MAR",
+      "symbol": "MAR",
+      "status": "CLOSED",
+      "entry_date": "2026-11-09",
+      "entry_ts": "2026-11-09T14:30:31.551378",
+      "entry_price": 425.06,
+      "shares": 5,
+      "stop_loss": 391.92,
+      "trend_score": 72,
+      "confidence": 0.85,
+      "rs_rank": 94,
+      "thesis_score": 37.0,
+      "thesis_grade": "D",
+      "sector": "consumer_cyclical",
+      "weight_version": 3,
+      "order_id": "cb7dc22a-2e0a-4540-bdf6-714a5bfe4aef",
+      "signals": {
+        "macd_cross": false,
+        "ema21_reclaim": false,
+        "breakout": false,
+        "adx25": true,
+        "ma50_room": true,
+        "adx": 43.6,
+        "atr_pct": 0.0271,
+        "news_positive": true,
+        "news_negative": false,
+        "social_bullish": null,
+        "social_bearish": null,
+        "news_score": 1.0,
+        "st_bull_ratio": 0.75,
+        "osint_positive": false,
+        "osint_negative": false,
+        "osint_score": 0
+      },
+      "stop_arm": "atr",
+      "stop_dist": 0.06775,
+      "news_arm": "news",
+      "exit_date": "2026-12-16",
+      "exit_price": 393.23,
+      "exit_reason": "BROKER_STOP",
+      "pnl_usd": -159.15,
+      "pnl_pct": -7.49,
+      "hold_days": 37,
+      "entry_limit": 426.0,
+      "entry_filled": true,
+      "exit_ts": "2026-12-16T14:33:26.523082",
+      "exit_stop": 396.26
+    }
+  ],
   "positions_at_risk": [
     {
       "symbol": "TTAN",
-      "pnl_pct": -13.62,
-      "value": 1640.59,
+      "pnl_pct": -18.47,
+      "value": 1548.59,
       "has_stop": true,
       "risk": "deep_loss"
     },
     {
       "symbol": "KVYO",
-      "pnl_pct": -13.6,
-      "value": 2407.3,
+      "pnl_pct": -11.55,
+      "value": 2464.49,
       "has_stop": true,
       "risk": "deep_loss"
     },
     {
-      "symbol": "MAR",
-      "pnl_pct": -6.36,
-      "value": 1990.05,
-      "has_stop": true,
-      "risk": "approaching"
-    },
-    {
       "symbol": "WK",
-      "pnl_pct": -5.04,
-      "value": 2614.08,
+      "pnl_pct": -5.81,
+      "value": 2592.66,
       "has_stop": true,
       "risk": "approaching"
     },

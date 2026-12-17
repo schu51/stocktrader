@@ -1,0 +1,158 @@
+{
+  "agent": "research_analyst",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:23:44+00:00",
+  "status": "amber",
+  "headline": "Bear regime (SPY 696 below its 200MA 733) with the account in an 11.3% drawdown WARNING, and two holdings sit within 3% of their stops: HLT (2.6%) and MO (2.9%, Imperial Brands rejected the Altria/JT bid overnight).",
+  "calls": [
+    {
+      "subject": "MO",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[MO].events (news velocity 32 vs 6.2/day)",
+        "osint_latest.json:companies[MO].detail.headlines (Imperial rejects bid)",
+        "latest.json:positions[MO].stop_loss 71.93 vs 74.05",
+        "options_sentiment.json:reads[MO] +2 (2026-12-16)"
+      ],
+      "why": "M&A headline risk both ways: rejection of the sweetened Imperial bid removes an overpay worry but keeps the saga live, and price is only 2.9% above the stop, so a gap either way can trigger it."
+    },
+    {
+      "subject": "HLT",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "latest.json:positions[HLT] 352.00 vs stop 342.76",
+        "screener.json:rs_ranks.HLT 76",
+        "options_sentiment.json:reads[HLT] +2 (2026-12-16)"
+      ],
+      "why": "No news catalyst, options lean bullish, but 2.6% from the stop in a bear tape makes it the most likely stop-out today."
+    },
+    {
+      "subject": "TTAN",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "osint_latest.json:companies[TTAN].score -1 (news surge, tone -0.36)",
+        "screener.json:rs_ranks.TTAN 31",
+        "options_sentiment.json:reads[TTAN] long_tilt bearish",
+        "latest.json:positions[TTAN] -17.1%"
+      ],
+      "why": "Weak RS, negative news tone (law-firm investigation ads, de-risking ahead of earnings) and bearish long-dated OI; 9.6% above stop."
+    },
+    {
+      "subject": "KVYO",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.KVYO 32",
+        "options_sentiment.json:reads[KVYO] -1, 12% of premium on calls",
+        "osint_latest.json:companies[KVYO].events 8-K officer/director change"
+      ],
+      "why": "Low RS, put-heavy premium and a management change 8-K; insider sales were non-discretionary so discounted."
+    },
+    {
+      "subject": "WK",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.WK 16",
+        "latest.json:positions[WK] -5.4%"
+      ],
+      "why": "RS rank 16 is far below the momentum bar; no offsetting news or options signal."
+    },
+    {
+      "subject": "SLAB",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[SLAB].events short volume collapsed 22% vs 52% avg (z -2.2)",
+        "screener.json:rs_ranks.SLAB 89",
+        "latest.json:positions[SLAB].company.pct_from_high 0.1"
+      ],
+      "why": "Sharp drop in short volume at a 52-week high with RS 89 supports the trend."
+    },
+    {
+      "subject": "REAL",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[REAL].detail.insiders_30d discretionary_sell_value 1,839,550 by 5 sellers",
+        "options_sentiment.json:reads[REAL] +1"
+      ],
+      "why": "Clustered discretionary insider selling offsets mildly bullish options; not in the screener universe (no RS rank)."
+    },
+    {
+      "subject": "RXO",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[RXO] rs 97, grade B, fresh setup 5% from base, tight base",
+        "osint_latest.json:companies[RXO].events 13D/A activist stake",
+        "options_sentiment.json:reads[RXO] -2 (4,118 puts vs 72 calls)"
+      ],
+      "why": "Top-ranked B setup with an activist 13D/A, but options flow is clearly bearish, so the signals conflict."
+    },
+    {
+      "subject": "PTC",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[PTC] rs 90, grade B, fresh setup 2% from base, tight base"
+      ],
+      "why": "Cleanest B-grade fresh setup on the list; no OSINT or options flags."
+    },
+    {
+      "subject": "HUM",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[HUM] rs 96, grade B, modest extension 12%, sector leader healthcare"
+      ],
+      "why": "B-grade in the leading sector with only modest extension; no OSINT or options flags."
+    },
+    {
+      "subject": "ANET",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "premarket.json:top_candidates[ANET] grade B, 204.11 vs ma50 187.05",
+        "screener.json:rs_ranks.ANET 86"
+      ],
+      "why": "Premarket's only top candidate (B), but RS 86 is under the bear-regime threshold of 90."
+    },
+    {
+      "subject": "ORKA",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "osint_latest.json:companies[ORKA].score -3 (three 424B5 offerings)",
+        "screener.json:candidates[ORKA] highly extended 69%",
+        "options_sentiment.json:reads[ORKA] unusual calls +2"
+      ],
+      "why": "Repeated securities offerings (dilution) on a stock 69% extended outweigh the call activity; avoid as an entry."
+    }
+  ],
+  "notes": [
+    "CALL: SELECTIVE \u2014 screener regime is bear (SPY below 200MA, 3m -8.6%) and the account drawdown is 11.27% vs a 15% limit (WARNING, action_required), so only A/B thesis entries (RXO, PTC, HUM, ANET) qualify; premarket.json still says NORMAL RUN, which this call overrides.",
+    "Freshness: osint_latest, premarket, screener (14:15Z) and latest.json are from today. Not from today: options_sentiment.json and big_movers.json (2026-12-16), ops_status.json (2026-12-16 22:30Z), theses.json (2026-12-12).",
+    "Screener health: universe_size 1356 (expected ~518 \u2014 check whether the universe change is intended), price_source alpaca, data_coverage 99.7%, 50 final candidates.",
+    "No holding has an options score <= -2 and premarket has no gap alert on a holding (only SHOP -2.8%, not held). Options reads are still being measured: context, not proof.",
+    "CTLP is inactive on Alpaca (delisted or acquired) with no stop loss \u2014 position cannot be managed by the bot.",
+    "No A-grade theses on today's list; all active candidates are B or lower. Thesis file last regenerated 2026-12-12.",
+    "CATALYST WATCH (watch-only, screener.catalyst_watch): FCEL (earnings_far_from_high, earnings 2026-12-17, rs 86); NKE (earnings_far_from_high, earnings 2026-12-17, rs 8); KBH (earnings_beaten_down, earnings 2026-12-17, rs 9); BB (earnings_leader, earnings 2026-12-17, rs 99); CCL (earnings_leader, earnings 2026-12-18, rs 81); DRI (earnings_leader, earnings 2026-12-17, rs 76); ACN (earnings, earnings 2026-12-17, rs 50); CAG (earnings, earnings 2026-12-18, rs 16)",
+    "Ops status amber (12 failure issues open >2 days, e.g. Weekly Review failing since 2026-11-21); not red, so no notification sent."
+  ]
+}

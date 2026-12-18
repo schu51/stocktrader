@@ -1,0 +1,184 @@
+[
+ {
+  "at": "2026-12-18T15:31:03+00:00",
+  "job": "diamond_sleeve",
+  "kind": "buy",
+  "symbol": "BLZE",
+  "output": {
+   "request": {
+    "symbol": "BLZE",
+    "qty": "266",
+    "side": "buy",
+    "type": "limit",
+    "time_in_force": "day",
+    "limit_price": "10.45",
+    "client_order_id": "dmd-BLZE-20261218153103"
+   },
+   "order_id": "e61779c2-4a37-4b06-99cc-7917bcd948e2",
+   "status": "pending_new",
+   "error": null
+  },
+  "why": {
+   "reason": "diamond list pick",
+   "rule": "sleeve_buy",
+   "facts": {
+    "shares": 266,
+    "limit_price": 10.45,
+    "judgment": 11.0,
+    "judgment_rank": 10,
+    "name": "Backblaze, Inc.",
+    "setup": {
+     "setup": false,
+     "near_high": false,
+     "tight": false,
+     "breakout": false
+    }
+   }
+  },
+  "rule_version": {
+   "code": "83de62f",
+   "rules": "sma200_exit",
+   "gates": [
+    "atr_stop",
+    "ma50_room"
+   ],
+   "weights": 3
+  },
+  "inputs": {
+   "screener.json": {
+    "at": "2026-12-18T14:16:31.776620",
+    "sha": "aea595597fd2"
+   },
+   "latest.json": {
+    "at": "2026-12-18T15:01:36.987845",
+    "sha": "70758cb3ed5e"
+   },
+   "trades.json": {
+    "at": null,
+    "sha": "6f34d89665a0"
+   },
+   "experiments.json": {
+    "at": "2026-12-12T13:16:18.850824",
+    "sha": "ae6b60c142d6"
+   },
+   "theses.json": {
+    "at": "2026-12-12T14:25:23.059694",
+    "sha": "bb223ef139b4"
+   },
+   "weights.json": {
+    "at": null,
+    "sha": "7b16bf1c6a04"
+   },
+   "universe.json": {
+    "at": "2026-12-12T12:01:02+00:00",
+    "sha": "cd517bc4bba8"
+   },
+   "premarket.json": {
+    "at": "2026-12-18T06:01:03.579017-08:00",
+    "sha": "c5bc8762b910"
+   },
+   "sma50_cache.json": {
+    "at": "2026-12-18",
+    "sha": "9ba08689d092"
+   },
+   "osint_latest.json": {
+    "at": "2026-12-18T13:01:52+00:00",
+    "sha": "6da956d6e99c"
+   },
+   "options_sentiment.json": {
+    "at": "2026-12-17T21:17:21+00:00",
+    "sha": "273aba0f1209"
+   },
+   "big_movers.json": {
+    "at": "2026-12-17T21:32:41+00:00",
+    "sha": "be19fa74fd66"
+   }
+  }
+ },
+ {
+  "at": "2026-12-18T15:31:09+00:00",
+  "job": "diamond_sleeve",
+  "kind": "stop",
+  "symbol": "BLZE",
+  "output": {
+   "request": {
+    "symbol": "BLZE",
+    "qty": "266",
+    "side": "sell",
+    "type": "stop",
+    "time_in_force": "gtc",
+    "stop_price": "7.84"
+   },
+   "order_id": "4a94d1c1-1515-4df3-9b8a-c41bdf20bc2b",
+   "status": "pending_new",
+   "error": null
+  },
+  "why": {
+   "reason": "missing stop placed (sleeve disaster stop \u2192 25% below entry)",
+   "rule": "stop_placement",
+   "facts": {
+    "stop_price": 7.84,
+    "qty": 266
+   }
+  },
+  "rule_version": {
+   "code": "83de62f",
+   "rules": "sma200_exit",
+   "gates": [
+    "atr_stop",
+    "ma50_room"
+   ],
+   "weights": 3
+  },
+  "inputs": {
+   "screener.json": {
+    "at": "2026-12-18T14:16:31.776620",
+    "sha": "aea595597fd2"
+   },
+   "latest.json": {
+    "at": "2026-12-18T15:01:36.987845",
+    "sha": "70758cb3ed5e"
+   },
+   "trades.json": {
+    "at": null,
+    "sha": "6f34d89665a0"
+   },
+   "experiments.json": {
+    "at": "2026-12-12T13:16:18.850824",
+    "sha": "ae6b60c142d6"
+   },
+   "theses.json": {
+    "at": "2026-12-12T14:25:23.059694",
+    "sha": "bb223ef139b4"
+   },
+   "weights.json": {
+    "at": null,
+    "sha": "7b16bf1c6a04"
+   },
+   "universe.json": {
+    "at": "2026-12-12T12:01:02+00:00",
+    "sha": "cd517bc4bba8"
+   },
+   "premarket.json": {
+    "at": "2026-12-18T06:01:03.579017-08:00",
+    "sha": "c5bc8762b910"
+   },
+   "sma50_cache.json": {
+    "at": "2026-12-18",
+    "sha": "9ba08689d092"
+   },
+   "osint_latest.json": {
+    "at": "2026-12-18T13:01:52+00:00",
+    "sha": "6da956d6e99c"
+   },
+   "options_sentiment.json": {
+    "at": "2026-12-17T21:17:21+00:00",
+    "sha": "273aba0f1209"
+   },
+   "big_movers.json": {
+    "at": "2026-12-17T21:32:41+00:00",
+    "sha": "be19fa74fd66"
+   }
+  }
+ }
+]

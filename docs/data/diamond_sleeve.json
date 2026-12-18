@@ -1,46 +1,63 @@
 {
-  "generated_at": "2026-12-17T15:31:00.280145",
+  "generated_at": "2026-12-18T15:30:58.111407",
   "mode": "EXECUTE",
   "holdings": [
     {
       "symbol": "ETON",
-      "market_value": 2705.43,
-      "pnl_pct": 11.53
+      "market_value": 2776.41,
+      "pnl_pct": 14.45
     },
     {
       "symbol": "KVYO",
-      "market_value": 2445.87,
-      "pnl_pct": -12.22
+      "market_value": 2577.54,
+      "pnl_pct": -7.49
     },
     {
       "symbol": "REAL",
-      "market_value": 3000.0,
-      "pnl_pct": 6.47
+      "market_value": 3069.6,
+      "pnl_pct": 8.94
     },
     {
       "symbol": "SLAB",
-      "market_value": 2480.28,
-      "pnl_pct": 1.63
+      "market_value": 2479.51,
+      "pnl_pct": 1.6
     },
     {
       "symbol": "TTAN",
-      "market_value": 1552.38,
-      "pnl_pct": -18.27
+      "market_value": 1599.42,
+      "pnl_pct": -15.79
     },
     {
       "symbol": "VCEL",
-      "market_value": 4007.68,
-      "pnl_pct": 44.85
+      "market_value": 4019.2,
+      "pnl_pct": 45.27
     },
     {
       "symbol": "WK",
-      "market_value": 2607.02,
-      "pnl_pct": -5.29
+      "market_value": 2689.05,
+      "pnl_pct": -2.31
     }
   ],
   "sells": [],
   "trims": [],
-  "buys": [],
+  "buys": [
+    {
+      "symbol": "BLZE",
+      "shares": 266,
+      "limit_price": 10.45,
+      "judgment": 11.0,
+      "judgment_rank": 10,
+      "name": "Backblaze, Inc.",
+      "setup": {
+        "setup": false,
+        "near_high": false,
+        "tight": false,
+        "breakout": false
+      },
+      "status": "submitted",
+      "order_id": "e61779c2-4a37-4b06-99cc-7917bcd948e2"
+    }
+  ],
   "skipped": [
     {
       "symbol": "URGN",
@@ -59,10 +76,6 @@
       "reason": "below its 200-day average"
     },
     {
-      "symbol": "BLZE",
-      "reason": "below its 200-day average"
-    },
-    {
       "symbol": "KLIC",
       "reason": "below its 200-day average"
     },
@@ -74,7 +87,7 @@
   "failures": [],
   "alerts": [],
   "note": null,
-  "equity": 103636.09,
+  "equity": 104285.38,
   "setups": {
     "URGN": {
       "setup": false,
@@ -103,7 +116,7 @@
     "BLZE": {
       "setup": false,
       "near_high": false,
-      "tight": true,
+      "tight": false,
       "breakout": false
     },
     "KLIC": {
@@ -119,8 +132,11 @@
       "breakout": false
     }
   },
-  "budget": 41454.44,
-  "slot": 2763.63,
-  "invested": 18798.67,
-  "list_date": "2026-12-12"
+  "budget": 41714.15,
+  "slot": 2780.94,
+  "invested": 19210.73,
+  "list_date": "2026-12-12",
+  "stops_placed": [
+    "BLZE"
+  ]
 }

@@ -1,0 +1,153 @@
+{
+ "agent": "research_analyst",
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T14:23:24+00:00",
+ "status": "amber",
+ "headline": "Bear regime (SPY 716.8 below its 50MA and 200MA, RS threshold 90) with crypto/fintech gapping down premarket; HLT sits just 3.3% above its stop going into the open.",
+ "calls": [
+  {
+   "subject": "HLT",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "medium",
+   "evidence": [
+    "latest.json:positions[HLT].stop_loss",
+    "options_sentiment.json:reads[HLT]"
+   ],
+   "why": "Price 354.63 is only 3.3% above the 342.76 stop; options lean bullish (+2), so no bearish read, but a weak open could trigger the stop."
+  },
+  {
+   "subject": "WK",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "osint_latest.json:companies[WK].events(short_volume)",
+    "screener.json:rs_ranks.WK",
+    "osint_latest.json:companies[WK].detail.insiders_30d"
+   ],
+   "why": "Short volume spiked to 84% vs 68% average (z +2.0), RS rank 20 and $709k discretionary insider sells outweigh the agentic-AI/EY alliance headlines."
+  },
+  {
+   "subject": "KVYO",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:rs_ranks.KVYO",
+    "osint_latest.json:companies[KVYO].events(8-K)",
+    "options_sentiment.json:reads[KVYO]"
+   ],
+   "why": "RS rank 30, -10% on the position, an 8-K officer/director change and a bearish-tilt options read (-1, 9% of premium on calls)."
+  },
+  {
+   "subject": "TTAN",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:rs_ranks.TTAN",
+    "latest.json:positions[TTAN]",
+    "options_sentiment.json:reads[TTAN]"
+   ],
+   "why": "RS rank 28, -17% on the position, options -1 with bearish long-dated OI; 9.4% above stop."
+  },
+  {
+   "subject": "DG",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "options_sentiment.json:reads[DG].options_score",
+    "osint_latest.json:companies[DG].detail"
+   ],
+   "why": "Options bearish (-2) and $2.48M discretionary insider sells vs Citi upgrade/Oppenheimer PT raise headlines; Scott+Scott fiduciary probe is minor; mixed, 13.6% above stop."
+  },
+  {
+   "subject": "CTLP",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "high",
+   "evidence": [
+    "latest.json:positions[CTLP].untradable"
+   ],
+   "why": "Asset inactive on Alpaca (delisted or acquired) with no stop; position cannot be managed by the bot and needs manual reconciliation."
+  },
+  {
+   "subject": "RXO",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:candidates[RXO]",
+    "osint_latest.json:companies[RXO].events(13D/A)",
+    "options_sentiment.json:reads[RXO]"
+   ],
+   "why": "Top candidate (RS 98, thesis B, setup: fresh setup (8% from base) \u00b7 tight base); 13D/A activist stake is supportive but options are bearish (-2, 4,118 puts vs 63 calls) \u2014 conflicting."
+  },
+  {
+   "subject": "MRNA",
+   "direction": "bullish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:candidates[MRNA]"
+   ],
+   "why": "RS 99, thesis B (55), setup: extended 24% from base; no OSINT or options flags; one of only two A/B entries."
+  },
+  {
+   "subject": "KOD",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "medium",
+   "evidence": [
+    "osint_latest.json:companies[KOD].events(424B5)",
+    "options_sentiment.json:reads[KOD]"
+   ],
+   "why": "Two 424B5 offerings (possible dilution) override the bullish options read (+3, unusual calls); thesis C, not an entry under SELECTIVE."
+  },
+  {
+   "subject": "ORKA",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "medium",
+   "evidence": [
+    "osint_latest.json:companies[ORKA].events(424B5 x3)"
+   ],
+   "why": "Three 424B5 offerings (possible dilution), OSINT score -3, the weakest read in the file."
+  },
+  {
+   "subject": "SEZL",
+   "direction": "bullish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "options_sentiment.json:reads[SEZL]",
+    "screener.json:candidates[SEZL]"
+   ],
+   "why": "RS 98 with unusual opening calls (+3, 48% opening), but thesis D, so context only."
+  },
+  {
+   "subject": "NAVN",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "osint_latest.json:companies[NAVN]",
+    "options_sentiment.json:reads[NAVN]"
+   ],
+   "why": "Sour StockTwits (8 posts, thin) and $23.5M discretionary insider sells vs strongly bullish options (+3); conflicting."
+  }
+ ],
+ "notes": [
+  "CALL: SELECTIVE \u2014 screener regime is bear (SPY below 200MA, 3m -7%) and premarket trend buckets are weak 42 vs strong 21, so only A/B thesis entries (MRNA B, RXO B but bearish options, ZS B per premarket); no C/D names despite bullish options.",
+  "File dates: osint_latest, premarket, screener (09:16 ET), latest are today. options_sentiment and big_movers are from 2026-12-17 (prior close), ops_status from 2026-12-17 22:30 UTC, theses from 2026-12-12.",
+  "Screener health: universe_size 1356 (well above the ~518 expected; check whether the universe was expanded intentionally), price_source alpaca, data_coverage 99.7%, 50 final candidates.",
+  "Premarket gap alerts are all non-holdings: MSTR -6.3%, COIN -4.1%, HOOD -3.6%, ARM volume spike, QCOM crossed below 50MA; premarket avoids MSTR/COIN/HOOD/QCOM.",
+  "Holdings with no rs_rank in screener.json: ETON, REAL, VCEL, CTLP. MO is 5.4% above its stop, just outside the 5% band. REAL had a news surge (13 headlines, tone +0.08) and $1.84M discretionary insider sells; neutral.",
+  "Top candidates not held: RXO (RS98, B), MRNA (RS99, B), KOD (RS99, C, dilution), SEZL (RS98, D, unusual calls), CDNA (RS99, C, options +2).",
+  "Catalyst watch (watch-only, earnings dates are estimates): BB 12-24 (RS99, options +3), CCL today 12-18 (RS83), SNX 12-24 (RS86), DRI 12-24, CTAS 12-23 \u2014 all earnings_leader pattern. HON (earnings 12-21) has a bearish options read (-3).",
+  "Ops status amber (12 failure issues open >2 days, incl. Weekly Review failures since 2026-11-21); no red checks, so no notification.",
+  "Options reads are still being validated; treat as context only."
+ ]
+}

@@ -1,43 +1,84 @@
 {
-  "generated_at": "2026-12-17T06:00:53.583334-08:00",
+  "generated_at": "2026-12-18T06:01:03.579017-08:00",
   "recommendation": "NORMAL RUN \u2014 healthy trend environment, good signal candidates expected.",
   "trend_buckets": {
-    "strong": 18,
-    "mixed": 5,
-    "weak": 51
+    "strong": 21,
+    "mixed": 11,
+    "weak": 42
   },
   "gap_basis": "premarket",
-  "premarket_as_of": "2026-12-17T09:00:58-05:00",
-  "premarket_quotes": 69,
+  "premarket_as_of": "2026-12-18T09:01:03-05:00",
+  "premarket_quotes": 73,
   "no_premarket_quote": [
-    "WDAY",
-    "PCOR",
-    "APPF",
-    "NCNO",
     "PODD"
   ],
   "gap_alerts": [
     {
-      "ticker": "SHOP",
-      "prev_close": 168.26,
-      "current": 163.56,
-      "pct_chg": -2.79,
-      "ma50": 154.73,
+      "ticker": "MSTR",
+      "prev_close": 58.8,
+      "current": 55.1,
+      "pct_chg": -6.29,
+      "ma50": 108.81,
       "reasons": [
-        "volume spike 2.1x avg (prior session)"
+        "gap down -6.3%"
+      ]
+    },
+    {
+      "ticker": "COIN",
+      "prev_close": 92.87,
+      "current": 89.05,
+      "pct_chg": -4.12,
+      "ma50": 132.1,
+      "reasons": [
+        "gap down -4.1%"
+      ]
+    },
+    {
+      "ticker": "HOOD",
+      "prev_close": 72.43,
+      "current": 69.81,
+      "pct_chg": -3.62,
+      "ma50": 81.88,
+      "reasons": [
+        "gap down -3.6%"
+      ]
+    },
+    {
+      "ticker": "ARM",
+      "prev_close": 192.6,
+      "current": 187.5,
+      "pct_chg": -2.65,
+      "ma50": 194.6,
+      "reasons": [
+        "volume spike 2.2x avg (prior session)"
+      ]
+    },
+    {
+      "ticker": "QCOM",
+      "prev_close": 168.01,
+      "current": 165.59,
+      "pct_chg": -1.44,
+      "ma50": 167.6,
+      "reasons": [
+        "crossed BELOW 50MA (167.60)"
       ]
     }
   ],
-  "avoids": [],
+  "avoids": [
+    "MSTR",
+    "COIN",
+    "HOOD",
+    "QCOM"
+  ],
   "gap_up_priority": [],
   "top_candidates": [
     {
-      "ticker": "ANET",
-      "price": 204.11,
-      "ma50": 187.05,
-      "ret_5d": 4.7,
-      "ret_20d": 9.5,
-      "score": 0.079,
+      "ticker": "ZS",
+      "price": 268.91,
+      "ma50": 234.07,
+      "ret_5d": 2.5,
+      "ret_20d": 35.9,
+      "score": 0.1748,
       "gap_up": false,
       "thesis_grade": "B",
       "thesis_score": 57.0

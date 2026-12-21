@@ -1,45 +1,39 @@
-# OSINT brief — 2026-12-18
+# OSINT brief — 2026-12-21
 
 **OSINT: 5 companies with new signals**
 
-WK -1: Short-volume spike: 84% of volume vs 68% 20-day average (z +2.0) | ORKA -3: securities offering (possible dilution) | KOD -2: securities offering (possible dilution) | NAVN -1: StockTwits crowd sour: 50% bullish of 8 tagged posts | RXO +1: activist-style stake (13D) filed
+CDNA -1: Short-volume spike: 68% of volume vs 48% 20-day average (z +2.1) | KOD -1: securities offering (possible dilution) | NAVN -1: Heavy discretionary insider selling: $47,094,079 outside 10b5-1 plans, 4 seller(s) | ORKA -1: Short-volume spike: 68% of volume vs 39% 20-day average (z +2.2) | SLAB +0: Short volume collapsed: 17% vs 47% average (z -2.1)
 
-## WK · score -1 · holding
+## SLAB · score +0 · holding
 
-- 2026-12-18 **finra** Short-volume spike: 84% of volume vs 68% 20-day average (z +2.0)
+- 2026-12-21 **finra** Short volume collapsed: 17% vs 47% average (z -2.1)
+- 2026-12-18 **sec** 8-K: officer or director change ([link](https://www.sec.gov/Archives/edgar/data/1038074/000119312526503103/d199565d8k.htm))
 
-## KVYO · score +0 · holding
+## CDNA · score -1 · candidate
 
-- 2026-12-14 **sec** 8-K: officer or director change ([link](https://www.sec.gov/Archives/edgar/data/1835830/000183583026000051/kvyo-20261211.htm))
+- 2026-12-21 **finra** Short-volume spike: 68% of volume vs 48% 20-day average (z +2.1)
 
-## REAL · score +0 · holding
-
-- 2026-12-18 **news** News surge: 13 headlines in 24h vs 4.3/day, 11 outlets, tone +0.08
-
-## ORKA · score -3 · candidate
-
-- 2026-12-16 **sec** securities offering (possible dilution) ([link](https://www.sec.gov/Archives/edgar/data/907654/000121390026130195/ea0315712-424b5_oruka.htm))
-- 2026-12-14 **sec** securities offering (possible dilution) ([link](https://www.sec.gov/Archives/edgar/data/907654/000121390026129365/ea0309589-424b5_oruka.htm))
-- 2026-12-14 **sec** securities offering (possible dilution) ([link](https://www.sec.gov/Archives/edgar/data/907654/000121390026129341/ea0315442-424b5_oruka.htm))
-- 2026-12-17 **sec** 8-K: other event ([link](https://www.sec.gov/Archives/edgar/data/907654/000121390026130514/ea0315846-8k_oruka.htm))
-- 2026-12-14 **sec** 8-K: other event ([link](https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/ea0315351-8k_oruka.htm))
-
-## KOD · score -2 · candidate
+## KOD · score -1 · candidate
 
 - 2026-12-17 **sec** securities offering (possible dilution) ([link](https://www.sec.gov/Archives/edgar/data/1468748/000119312526501548/d184221d424b5.htm))
-- 2026-12-16 **sec** securities offering (possible dilution) ([link](https://www.sec.gov/Archives/edgar/data/1468748/000119312526498119/d184221d424b5.htm))
+- 2026-12-18 **sec** 8-K: other event ([link](https://www.sec.gov/Archives/edgar/data/1468748/000119312526503338/d134209d8k.htm))
 
 ## NAVN · score -1 · candidate
 
-- 2026-12-18 **stocktwits** StockTwits crowd sour: 50% bullish of 8 tagged posts
+- 2026-12-18 **sec** Heavy discretionary insider selling: $47,094,079 outside 10b5-1 plans, 4 seller(s)
 
-## RXO · score +1 · candidate
+## ORKA · score -1 · candidate
 
-- 2026-12-16 **sec** activist-style stake (13D) filed ([link](https://www.sec.gov/Archives/edgar/data/1929561/000119312526499360/xslSCHEDULE_13D_X02/primary_doc.xml))
-- 2026-12-18 **news** News surge: 5 headlines in 24h vs 1.2/day, 4 outlets, tone +0.00
+- 2026-12-21 **finra** Short-volume spike: 68% of volume vs 39% 20-day average (z +2.2)
+- 2026-12-17 **sec** 8-K: other event ([link](https://www.sec.gov/Archives/edgar/data/907654/000121390026130514/ea0315846-8k_oruka.htm))
+
+## BB · score +0 · candidate
+
+- 2026-12-18 **sec** periodic report filed ([link](https://www.sec.gov/Archives/edgar/data/1070235/000107023526000166/bbry-20261130.htm))
+- 2026-12-17 **sec** 8-K: results announced ([link](https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/bbry-20261217.htm))
 
 ## ENTG · score +0 · candidate
 
 - 2026-12-17 **federal_register** Transportation Department, Pipeline and Hazardous Materials Safety Administration: Hazardous Materials: Notice of Applications for Modification to Special Permits ([link](https://www.federalregister.gov/documents/2026/12/17/2026-25634/hazardous-materials-notice-of-applications-for-modification-to-special-permits))
 
-_No new signals: CTLP, DG, ETON, HLT, MO, SLAB, TTAN, VCEL, ADT, ATI, CBOE, CDNA, KNTK, LNG, MANE, RELY, SEZL, XMTR_
+_No new signals: BLZE, CTLP, DG, ETON, HLT, KVYO, MO, REAL, TTAN, VCEL, WK, ADT, ATI, CBOE, MANE, MRNA, RELY, RXO, SEZL, XMTR_

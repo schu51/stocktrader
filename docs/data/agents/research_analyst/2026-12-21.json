@@ -1,0 +1,201 @@
+{
+  "agent": "research_analyst",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T14:23:37+00:00",
+  "status": "amber",
+  "headline": "Bear regime (SPY 727 below both its 50MA and 200MA): HLT sits 2.3% above its stop, and CTLP is inactive on Alpaca with no stop, so it cannot be traded and needs a manual decision.",
+  "calls": [
+    {
+      "subject": "HLT",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "latest.json:positions[HLT].stop_loss=342.76",
+        "latest.json:positions[HLT].current_price=350.91",
+        "options_sentiment.json:reads[HLT].options_score=+2"
+      ],
+      "why": "Price is 2.3% above the stop and the position is down 4.5%. Bullish options (+2) are context only, so a stop hit is likely if the tape stays weak."
+    },
+    {
+      "subject": "CTLP",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "high",
+      "evidence": [
+        "latest.json:positions[CTLP].untradable",
+        "latest.json:positions[CTLP].stop_loss=null",
+        "osint_latest.json:companies[CTLP].failed=sec_company_lookup"
+      ],
+      "why": "The asset is inactive on Alpaca (delisted or acquired), has no stop and no data coverage, so this is an operational problem rather than a market read."
+    },
+    {
+      "subject": "KVYO",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "options_sentiment.json:reads[KVYO].options_score=-2",
+        "screener.json:rs_ranks.KVYO=24",
+        "latest.json:positions[KVYO].unrealized_pnl_pct=-9.48"
+      ],
+      "why": "Bearish options (10% of premium on calls), RS 24 and a 9.5% loss point to a laggard to trim."
+    },
+    {
+      "subject": "TTAN",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.TTAN=20",
+        "latest.json:positions[TTAN].unrealized_pnl_pct=-15.72"
+      ],
+      "why": "RS 20 and down 15.7%. Only a small routine CFO sale ($81k), so this is weak relative strength rather than news."
+    },
+    {
+      "subject": "WK",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.WK=14",
+        "osint_latest.json:companies[WK].detail.insiders_30d.discretionary_sell_value=709264",
+        "osint_latest.json:companies[WK].detail.short_share_latest=0.715"
+      ],
+      "why": "Weakest RS among holdings (14), with $0.7M of discretionary insider selling and 72% short share of volume."
+    },
+    {
+      "subject": "DG",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[DG].detail.headlines (Stifel upgrade to Buy, PT $170)",
+        "osint_latest.json:companies[DG].detail.insiders_30d.discretionary_sell_value=2481314",
+        "options_sentiment.json:reads[DG].options_score=-1",
+        "latest.json:positions[DG].stop_loss=135.94"
+      ],
+      "why": "A Stifel upgrade offsets $2.5M of discretionary insider sells and a bearish long-dated options tilt. Price is 5.6% above the stop, just outside the alert band."
+    },
+    {
+      "subject": "MO",
+      "direction": "unclear",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[MO].detail.headlines (improved ~\u00a329B Imperial Brands bid with Japan Tobacco)",
+        "latest.json:positions[MO].stop_loss=71.93"
+      ],
+      "why": "Raising a large M&A bid usually weighs on the acquirer. Price is 5.8% above the stop."
+    },
+    {
+      "subject": "ETON",
+      "direction": "unclear",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[ETON].detail.insiders_30d.discretionary_sell_value=7661024",
+        "osint_latest.json:companies[ETON].detail.short_share_latest=0.679",
+        "options_sentiment.json:reads[ETON].unusual_calls=true"
+      ],
+      "why": "$7.7M of discretionary insider selling and 68% short share sit against unusual bullish calls (+3) at a 52-week high. Mixed signals on a +20% winner."
+    },
+    {
+      "subject": "SLAB",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[SLAB].events (short volume 17% vs 47% avg, z -2.1; 8-K officer/director change)"
+      ],
+      "why": "Short-volume collapse is mildly constructive; the officer change 8-K is unspecified. RS 85 and holding up."
+    },
+    {
+      "subject": "RXO",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[RXO] rs_rank=98 thesis_grade=B fresh setup",
+        "options_sentiment.json:reads[RXO].options_score=-2"
+      ],
+      "why": "Top candidate and a B thesis with a fresh, tight base, but options are clearly bearish (5% of premium on calls). Wait for confirmation."
+    },
+    {
+      "subject": "MRNA",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[MRNA] rs_rank=99 thesis_grade=B sector_leader",
+        "options_sentiment.json:reads[MRNA].unusual_calls=true options_score=+3"
+      ],
+      "why": "The other B-grade candidate: healthcare leader with unusual opening call activity. Extended 23% from base."
+    },
+    {
+      "subject": "KOD",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "osint_latest.json:companies[KOD].events (424B5 2026-12-17, possible dilution)",
+        "options_sentiment.json:reads[KOD].options_score=+3"
+      ],
+      "why": "A fresh shelf offering means dilution and supply. The bullish options read does not offset it."
+    },
+    {
+      "subject": "NAVN",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "osint_latest.json:companies[NAVN].events (insider: $47.1M discretionary sells, 4 sellers)"
+      ],
+      "why": "Heavy discretionary insider selling outside 10b5-1 plans is the strongest negative OSINT signal today."
+    },
+    {
+      "subject": "CDNA",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[CDNA].events (short-volume spike 68% vs 48%, z +2.1)",
+        "headline: added to S&P 600 Health Care"
+      ],
+      "why": "Short-volume spike, partly offset by index-add demand."
+    },
+    {
+      "subject": "ORKA",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[ORKA].events (short-volume spike 68% vs 39%, z +2.2)",
+        "headline: UBS Buy, PT $160"
+      ],
+      "why": "Short-volume spike against a UBS target raise. Low conviction."
+    },
+    {
+      "subject": "BB",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "options_sentiment.json:reads[BB].unusual_calls=true options_score=+3",
+        "screener.json:rs_ranks.BB=99",
+        "osint_latest.json:companies[BB].events (10-Q, results 8-K 2026-12-17)"
+      ],
+      "why": "RS 99 leader with heavy opening call buying. The filings are routine post-results."
+    }
+  ],
+  "notes": [
+    "CALL: DEFENSIVE \u2014 screener regime is bear (SPY 727.39 < 200MA 731.55 and 50MA 739.63, 3m -5.6%, RS threshold 90), several holdings are weak (HLT near its stop, KVYO/TTAN/WK RS<25), and only 2 of the top candidates are B-grade (RXO with bearish options, MRNA extended). Premarket says 'NORMAL RUN', which conflicts with the regime; trust the regime.",
+    "File dates: screener, latest, premarket and osint are from today. options_sentiment.json and big_movers.json are from 2026-12-18 (Friday's session), theses.json is from 2026-12-19, and ops_status.json is from 2026-12-18 22:30Z, so the ops monitor has not run since Friday.",
+    "Ops status (stale, 12-18): AMBER, no red checks. 12 failure issues open more than 2 days (Weekly Review x5, Ops monitor red x4, Daily Eval, Macro Research x2).",
+    "Screener health: universe_size 1361 vs the expected ~518, which is an anomaly worth checking. price_source alpaca, data_coverage 0.997, final_count 50. BLZE, CTLP, ETON, REAL and VCEL have no rs_rank (missing from rs_ranks).",
+    "Holdings: no premarket gap alerts on any holding. Stops: HLT 2.3% above its stop; DG 5.6% and MO 5.8% are just outside the 5% band.",
+    "Top 5 candidates not held: RXO (RS 98, B, fresh tight base, options -2); LIFE (99, D, highly extended 44%); ECO (97, C, modest extension); INSW (95, C, modest extension); SEZL (98, D, highly extended, options +3). Under DEFENSIVE, only RXO and MRNA (99, B) qualify on grade.",
+    "Catalyst watch (watch-only, earnings dates are estimates): KBH 2026-12-22 (earnings_far_from_high, RS 8); BB 2026-12-24 (earnings_leader, RS 99); CTAS 2026-12-23 (earnings_leader, RS 70); DRI 2026-12-24 (earnings_leader, RS 79); SNX 2026-12-24 (earnings_leader, RS 84); GIS 2026-12-23 (earnings, RS 10); HON 2026-12-21 (earnings, RS 57); PAYX 2026-12-23 (earnings, RS 35); AAOZ None (theme_hot, RS None); ALAB None (theme_hot, RS 98); AMD None (theme_hot, RS 97); ANET None (theme_hot, RS 89); APLD None (theme_hot, RS 8); ARQQ None (theme_hot, RS 43); AVGO None (theme_hot, RS 65). BB already reported (results 8-K 2026-12-17), so its 12-24 estimate is likely stale. GIS options are -3 bearish.",
+    "Options reads are indicative, dated 12-18 and still being validated. Treat them as context, not proof."
+  ]
+}

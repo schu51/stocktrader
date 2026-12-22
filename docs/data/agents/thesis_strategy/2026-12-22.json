@@ -1,0 +1,30 @@
+{
+  "agent": "thesis_strategy",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T22:45:00+00:00",
+  "status": "amber",
+  "headline": "spy3 is one backtest gate from a streak: PF 1.58 vs the champion's 1.32, DD -17.5%, worst month -7.1% vs -9.5%, 5 of 6 folds, failing only second half (1.35 vs 1.44) and the forward sample (0 trades with the SPY filter shut); live still lags SPY's rally by 7.0pt over 30 days at -10.8% drawdown.",
+  "calls": [
+    {
+      "subject": "challenger:spy3",
+      "direction": "neutral",
+      "horizon_days": 20,
+      "confidence": "low",
+      "evidence": [
+        "eval_latest.json:tournament.challengers.spy3.gates",
+        "eval_latest.json:tournament.challengers.spy3.second_half",
+        "eval_latest.json:tournament.challengers.spy3.forward"
+      ],
+      "why": "strongest PF/drawdown/fold balance, but second half trails 1.35 vs 1.44 and forward needs 15 trades that the shut SPY filter is not producing, so a 5-eval streak within 20 days is unlikely."
+    }
+  ],
+  "notes": [
+    "No change to challengers.json: no 10-straight PF-gate miss of 0.3+ (spy1 0.31 tonight, 1 of last 10; be3 2 of 10); no errors; list full at 11; no untested weakness with 10+ trades.",
+    "Live: 0 closed today; 1 closed trade under sma200_exit; 11 open. Last 20 PF 0.26; 30d 10 trades PF 0.29. Account -1.0% vs SPY +6.0% (30d, 7.0pt lag) and -2.8% vs SPY -3.8% since 2026-11-12 (29 trading days, lead 1.0pt, up from 0.7pt); rollback_watch not watching/triggered. Drawdown -10.8%, the only alert.",
+    "Tracking: live -1.0% vs backtest +0.1%; same-window and matched-trade comparisons still point to period/rules, not execution. Stop fills clean (median -0.07%, worst MAR -0.76%, 0 gapped >2%).",
+    "Champion PF 1.32 (from 1.37), DD -17.9%, 11.6%/yr. risk40 (PF 1.40) and pullback (PF 1.38) pass every backtest gate but PF gain; cap98_tight PF 1.57 fails recent, first half, walk-forward.",
+    "Crossovers vs champion: death_cross_exit PF 1.28 / DD -17.8% (effective copy, 2 of 6 folds); sma50_exit PF 1.34 / DD -17.9%, 3 of 6 folds; golden20 PF 1.72 on 73 trades, 0.66 ex-best-5. Per-challenger 3-day close share still not reported by daily_eval.py (live: 27 of 105, 0% won).",
+    "Forward: 0 backtest trades since added for every rule set incl. champion (30/29/25 trading days); insufficient sample, not failure. Original eight (spy3 first) closest.",
+    "Theses: 5 active, validated 2026-12-19; macro_brief 2026-12-19 clean. No proposal or rollback PR needed."
+  ]
+}

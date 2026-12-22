@@ -1,0 +1,171 @@
+{
+ "agent": "research_analyst",
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T14:23:35+00:00",
+ "status": "amber",
+ "headline": "Screener flipped to bear regime (SPY 731.48 just under its 200MA 731.88) with chips gapping down 5-7% premarket and the book in a 10.7% drawdown; DG and HLT sit within 4% of their stops.",
+ "calls": [
+  {
+   "subject": "DG",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "medium",
+   "evidence": [
+    "latest.json:positions.DG.stop_loss",
+    "options_sentiment.json:reads.DG.options_score",
+    "screener.json:rs_ranks.DG"
+   ],
+   "why": "Price 140.96 is 3.6% above the 135.94 stop, options read -2 (puts outnumber calls) and RS rank 56; it is the largest position (5.4%)."
+  },
+  {
+   "subject": "HLT",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "latest.json:positions.HLT.stop_loss",
+    "options_sentiment.json:reads.HLT.options_score"
+   ],
+   "why": "Only 2.9% above the 342.76 stop at -3.9%, though options lean mildly bullish (+1); a stop hit is plausible in a weak tape."
+  },
+  {
+   "subject": "WK",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:rs_ranks.WK"
+   ],
+   "why": "RS rank 13, the weakest holding, at -6.0%; no OSINT or options offset (options 0)."
+  },
+  {
+   "subject": "KVYO",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:rs_ranks.KVYO",
+    "options_sentiment.json:reads.KVYO.options_score"
+   ],
+   "why": "RS rank 21, -7.4% unrealized, options mildly bearish (-1)."
+  },
+  {
+   "subject": "TTAN",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:rs_ranks.TTAN",
+    "options_sentiment.json:reads.TTAN.options_score"
+   ],
+   "why": "RS rank 22, -14.8% unrealized, options -1 with only 15% of premium on calls and bearish long-dated OI; 12% above stop."
+  },
+  {
+   "subject": "SLAB",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "osint_latest.json:companies.SLAB.events (8-K officer/director change 2026-12-18)"
+   ],
+   "why": "Officer/director-change 8-K without detail is routine; RS 86 and 26% stop cushion keep it intact."
+  },
+  {
+   "subject": "ETON",
+   "direction": "bullish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "options_sentiment.json:reads.ETON.options_score"
+   ],
+   "why": "Options +3 (724 calls vs 111 puts, 95% of premium on calls) on a +14% winner; context only, signal still being measured."
+  },
+  {
+   "subject": "RXO",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:candidates.RXO",
+    "options_sentiment.json:reads.RXO.options_score"
+   ],
+   "why": "Top candidate (RS 98, grade B, fresh tight base) but options read -2 with 4,014 puts vs 39 calls; conflicting signals, no edge from flow."
+  },
+  {
+   "subject": "LNG",
+   "direction": "bullish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:candidates.LNG",
+    "theses.json:TH-2026-0005"
+   ],
+   "why": "Grade B (thesis 65) with modest extension and tied to the active LNG/gas-oil dislocation thesis; the cleanest A/B entry if any are taken."
+  },
+  {
+   "subject": "SEZL",
+   "direction": "bullish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:candidates.SEZL",
+    "options_sentiment.json:reads.SEZL.options_score"
+   ],
+   "why": "RS 98, options +3 with 88% of calls opening new positions, but grade C and 23% extended."
+  },
+  {
+   "subject": "LIFE",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:candidates.LIFE",
+    "osint_latest.json:companies.LIFE.score",
+    "options_sentiment.json:reads.LIFE.options_score"
+   ],
+   "why": "RS 99 but grade D and 43% extended; StockTwits sour (9 posts, thin) versus options +2, so the read is unclear."
+  },
+  {
+   "subject": "KNTK",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "medium",
+   "evidence": [
+    "osint_latest.json:companies.KNTK.events"
+   ],
+   "why": "$41.7M of discretionary insider selling outside 10b5-1 plans alongside a new-debt material agreement and a news surge; the heavy sale outweighs the agreement."
+  },
+  {
+   "subject": "BAH",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "osint_latest.json:companies.BAH.events"
+   ],
+   "why": "Federal-awards spike ($4.5B in 30 days) rests on a loose name match and the stock is 50% extended, so it is discounted."
+  },
+  {
+   "subject": "DHT",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "osint_latest.json:companies.DHT.events",
+    "options_sentiment.json:reads.DHT.options_score"
+   ],
+   "why": "Short volume collapsed (40% vs 56%, z -2.0) and options +2 lean positive, but grade C and long-dated OI bearish."
+  }
+ ],
+ "notes": [
+  "CALL: DEFENSIVE \u2014 screener regime is bear (SPY below 200MA, RS threshold 90), portfolio drawdown is 10.7% (WARNING, limit 15%) and semis/AI hardware gap down 5-7% premarket (AMAT, KLAC, MRVL, VRT, ARM, AMD, NVDA); hold new entries to A/B names outside tech (LNG, RXO only with caution) and protect stops.",
+  "Premarket.json still says 'NORMAL RUN'; it was built at 06:01 PT before the screener's bear-regime read at 14:16 UTC, so the screener should win.",
+  "No holding appears in premarket gap_alerts; all 20 gap alerts/avoids are semis, AI infrastructure and fintech (none held).",
+  "CTLP is inactive on Alpaca (delisted or acquired) with no stop; risk assessment says ask the broker to close it.",
+  "Screener health: universe_size 1361 (expected ~518, check whether the universe was widened), price_source alpaca, data_coverage 99.7%, 50 final candidates.",
+  "Stale files: options_sentiment.json and big_movers.json are from 2026-12-21 (after close, normal for a pre-open read); ops_status.json is from 2026-12-21 22:31 UTC; theses.json from 2026-12-19. osint_latest, premarket, screener and latest are from today.",
+  "Ops amber, not red: 12 failure issues open over 2 days (mostly Weekly Review failures since 2026-11-14; Macro Research failures from 2026-10-31 and 2026-11-07).",
+  "Catalyst watch (watch-only): KBH earnings today (earnings far from high, lift 26x, but RS 6 and options -2 bearish), PAYX 12-23, SNX 12-24 (RS 84, options +2), JEF 12-28. Theme-hot names (AMD, AVGO, ANET, APLD, ALAB) are mostly in today's gap-down list.",
+  "Big movers: none recorded for 2026-12-21 (big_movers.today empty)."
+ ]
+}

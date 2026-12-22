@@ -1,39 +1,30 @@
-# OSINT brief — 2026-12-21
+# OSINT brief — 2026-12-22
 
 **OSINT: 5 companies with new signals**
 
-CDNA -1: Short-volume spike: 68% of volume vs 48% 20-day average (z +2.1) | KOD -1: securities offering (possible dilution) | NAVN -1: Heavy discretionary insider selling: $47,094,079 outside 10b5-1 plans, 4 seller(s) | ORKA -1: Short-volume spike: 68% of volume vs 39% 20-day average (z +2.2) | SLAB +0: Short volume collapsed: 17% vs 47% average (z -2.1)
+BAH +1: Federal awards spike: $4,540M in 30 days vs $629M/month pace; largest from General Services Administration (name match is loose) | LIFE -1: StockTwits crowd sour: 44% bullish of 9 tagged posts | SLAB +0: 8-K: officer or director change | DHT +0: Short volume collapsed: 40% vs 56% average (z -2.0) | KNTK +0: 8-K: MATERIAL AGREEMENT signed; new debt
 
 ## SLAB · score +0 · holding
 
-- 2026-12-21 **finra** Short volume collapsed: 17% vs 47% average (z -2.1)
 - 2026-12-18 **sec** 8-K: officer or director change ([link](https://www.sec.gov/Archives/edgar/data/1038074/000119312526503103/d199565d8k.htm))
 
-## CDNA · score -1 · candidate
+## BAH · score +1 · candidate
 
-- 2026-12-21 **finra** Short-volume spike: 68% of volume vs 48% 20-day average (z +2.1)
+- 2026-12-22 **usaspending** Federal awards spike: $4,540M in 30 days vs $629M/month pace; largest from General Services Administration (name match is loose)
 
-## KOD · score -1 · candidate
+## LIFE · score -1 · candidate
 
-- 2026-12-17 **sec** securities offering (possible dilution) ([link](https://www.sec.gov/Archives/edgar/data/1468748/000119312526501548/d184221d424b5.htm))
-- 2026-12-18 **sec** 8-K: other event ([link](https://www.sec.gov/Archives/edgar/data/1468748/000119312526503338/d134209d8k.htm))
+- 2026-12-22 **stocktwits** StockTwits crowd sour: 44% bullish of 9 tagged posts
 
-## NAVN · score -1 · candidate
+## DHT · score +0 · candidate
 
-- 2026-12-18 **sec** Heavy discretionary insider selling: $47,094,079 outside 10b5-1 plans, 4 seller(s)
+- 2026-12-22 **finra** Short volume collapsed: 40% vs 56% average (z -2.0)
 
-## ORKA · score -1 · candidate
+## KNTK · score +0 · candidate
 
-- 2026-12-21 **finra** Short-volume spike: 68% of volume vs 39% 20-day average (z +2.2)
-- 2026-12-17 **sec** 8-K: other event ([link](https://www.sec.gov/Archives/edgar/data/907654/000121390026130514/ea0315846-8k_oruka.htm))
+- 2026-12-21 **sec** 8-K: MATERIAL AGREEMENT signed; new debt ([link](https://www.sec.gov/Archives/edgar/data/1692787/000119312526505228/d378925d8k.htm))
+- 2026-12-21 **sec** Heavy discretionary insider selling: $41,719,616 outside 10b5-1 plans, 1 seller(s)
+- 2026-12-22 **news** News surge: 13 headlines in 24h vs 2.7/day, 8 outlets, tone +0.00
+- 2026-12-22 **finra** Short volume collapsed: 16% vs 44% average (z -2.1)
 
-## BB · score +0 · candidate
-
-- 2026-12-18 **sec** periodic report filed ([link](https://www.sec.gov/Archives/edgar/data/1070235/000107023526000166/bbry-20261130.htm))
-- 2026-12-17 **sec** 8-K: results announced ([link](https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/bbry-20261217.htm))
-
-## ENTG · score +0 · candidate
-
-- 2026-12-17 **federal_register** Transportation Department, Pipeline and Hazardous Materials Safety Administration: Hazardous Materials: Notice of Applications for Modification to Special Permits ([link](https://www.federalregister.gov/documents/2026/12/17/2026-25634/hazardous-materials-notice-of-applications-for-modification-to-special-permits))
-
-_No new signals: BLZE, CTLP, DG, ETON, HLT, KVYO, MO, REAL, TTAN, VCEL, WK, ADT, ATI, CBOE, MANE, MRNA, RELY, RXO, SEZL, XMTR_
+_No new signals: BLZE, CTLP, DG, ETON, HLT, KVYO, MO, REAL, TTAN, VCEL, WK, ADT, BIP, CBOE, ECO, ENTG, FRO, INSW, MRNA, RXO, SEZL, XMTR_

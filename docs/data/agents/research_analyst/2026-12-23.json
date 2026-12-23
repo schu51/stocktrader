@@ -1,0 +1,129 @@
+{
+ "agent": "research_analyst",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T14:23:37+00:00",
+ "status": "amber",
+ "headline": "Bear regime (SPY 728.70 below its 200MA 732.17) with chips gapping 5-10% premarket (MRVL -9.6%, AMD -7.1%, NVDA -5.0%); no holding gaps, but DG and HLT sit 3.6% and 2.4% above their stops and CTLP is untradable with no stop.",
+ "calls": [
+  {
+   "subject": "DG",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "medium",
+   "evidence": [
+    "latest.json:positions.DG.stop_loss",
+    "options_sentiment.json:reads.DG.options_score",
+    "osint_latest.json:companies.DG.detail.insiders_30d.discretionary_sell_value"
+   ],
+   "why": "Price 141.03 is only 3.6% above the 135.94 stop, the options read is -2 (long-dated OI bearish) and insiders sold $3.29M outside plans in 30 days; it is the largest position."
+  },
+  {
+   "subject": "HLT",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "latest.json:positions.HLT.stop_loss",
+    "options_sentiment.json:reads.HLT.options_score"
+   ],
+   "why": "Closest to its stop of any holding (351.15 vs 342.76, 2.4%) at -4.4%; options lean mildly bullish (+1), so a stop hit is about the tape, not news."
+  },
+  {
+   "subject": "TTAN",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "medium",
+   "evidence": [
+    "options_sentiment.json:reads.TTAN.options_score",
+    "screener.json:rs_ranks.TTAN",
+    "osint_latest.json:companies.TTAN.detail.insiders_30d.discretionary_sell_value"
+   ],
+   "why": "Options -3 (513 puts vs 277 calls, 14% premium on calls), RS rank 20, -17.0% unrealized and $4.84M discretionary insider selling; 9.6% above the stop."
+  },
+  {
+   "subject": "WK",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:rs_ranks.WK"
+   ],
+   "why": "RS rank 15, the weakest holding, at -5.1%; no OSINT event and too little options activity to offset."
+  },
+  {
+   "subject": "KVYO",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:rs_ranks.KVYO",
+    "options_sentiment.json:reads.KVYO.options_score"
+   ],
+   "why": "RS rank 23 and -8.3% unrealized; options neutral (0)."
+  },
+  {
+   "subject": "CTLP",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "latest.json:positions.CTLP.untradable",
+    "osint_latest.json:companies.CTLP.failed"
+   ],
+   "why": "Asset is inactive on Alpaca (delisted or acquired) with no stop and the SEC lookup failed; the bot cannot manage this position, it needs a manual check."
+  },
+  {
+   "subject": "KNTK",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "medium",
+   "evidence": [
+    "osint_latest.json:companies.KNTK.events"
+   ],
+   "why": "8-K material agreement with new debt plus $41.7M of discretionary insider selling outside 10b5-1 plans on 2026-12-21; the sale outweighs the filing."
+  },
+  {
+   "subject": "RXO",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:candidates.RXO",
+    "options_sentiment.json:reads.RXO.options_score"
+   ],
+   "why": "Top candidate (RS 98, thesis B, fresh setup (8% from base) \u00b7 tight base) but options are -2 with 4,014 puts vs 42 calls; context only, it argues for waiting on the entry."
+  },
+  {
+   "subject": "LIFE",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "osint_latest.json:companies.LIFE.events",
+    "options_sentiment.json:reads.LIFE.options_score",
+    "screener.json:candidates.LIFE"
+   ],
+   "why": "RS 99 but thesis D; OSINT -1 rests on only 9 StockTwits posts while options show unusual calls (99% opening, +2), so the signals cancel."
+  },
+  {
+   "subject": "BAH",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "osint_latest.json:companies.BAH.events"
+   ],
+   "why": "Federal awards spike ($4,540M in 30 days vs $629M/month) but the name match is loose, so it is discounted; RS 92, thesis C."
+  }
+ ],
+ "notes": [
+  "CALL: DEFENSIVE \u2014 screener is in bear mode (RS threshold 90) and semis are gapping hard premarket; protect DG/HLT stops and take no new entries below thesis grade B (premarket.json still says NORMAL RUN, which ignores the regime).",
+  "File dates: screener, premarket, latest and osint are from today; options_sentiment.json and big_movers.json are from 2026-12-22 close, theses.json from 2026-12-19, ops_status.json from 2026-12-22 22:31 UTC (amber, not red: 13 failure issues open >2 days, mostly Weekly Review).",
+  "Screener health: universe_size 1361 (expected ~518 \u2014 the universe has grown or changed, worth checking), price_source alpaca, data_coverage 0.997, 50 candidates; sector leaders energy, healthcare, technology, utilities.",
+  "OSINT: only 3 companies with signals (BAH +1, LIFE -1, KNTK 0) and no holding has an event; every holding scores 0. Holdings with discretionary insider selling in 30 days: ETON $7.66M, TTAN $4.84M, DG $3.29M, REAL $1.84M.",
+  "Options (context, still being measured): bearish on TTAN -3 and DG -2; bullish with unusual calls on candidates FRO +3, BB +3, REPL +3, SEZL +2, MRNA +2, LIFE +2. ETON +3 is the most bullish holding read.",
+  "No rs_rank for BLZE, ETON, REAL, VCEL, CTLP (outside the screener universe). MO is 6.0% above its stop, just outside the 5% line.",
+  "Top 5 candidates not held: RXO RS 98 grade B (fresh setup (8% from base) \u00b7 tight base); SEZL RS 98 grade C (extended 22% from base \u00b7 room to run in BB); LIFE RS 99 grade D (highly extended 47% \u2014 late entry risk \u00b7 BB overextended (%B=0.98)); ECO RS 98 grade D (extended 20% from base); INSW RS 96 grade C (modest extension (19% from base) \u00b7 BB overextended (%B=0.91)). Only RXO is grade B, and its options are bearish.",
+  "Catalyst watch (watch-only, earnings dates are estimates): PAYX earnings 2026-12-23 (RS 44), SNX 2026-12-24 (RS 79), JEF 2026-12-28 (RS 14, options -3 bearish). Theme-hot watch list: APLD, ARRY, CIFR, CORZ, CRWD, DAC and others, but APLD is itself gapping -6.9%."
+ ]
+}

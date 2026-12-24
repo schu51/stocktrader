@@ -1,0 +1,169 @@
+{
+  "agent": "research_analyst",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T14:23:55+00:00",
+  "status": "amber",
+  "headline": "Drawdown is 10.7% (WARNING, action required) going into a thin Christmas Eve half-day; TTAN (options -3, RS 21) and DG (3.3% above stop, options -2) are the holdings most at risk, HLT is 2.9% above its stop, and ETON insiders sold $18.7M outside 10b5-1 plans.",
+  "calls": [
+    {
+      "subject": "TTAN",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "options_sentiment.json:reads.TTAN.options_score",
+        "screener.json:rs_ranks.TTAN",
+        "latest.json:positions.TTAN.unrealized_pnl_pct"
+      ],
+      "why": "Options read -3 (604 puts vs 120 calls, 6% of premium on calls), RS rank 21 and -18.3% open loss; price 67.50 is 8.2% above the 61.94 stop."
+    },
+    {
+      "subject": "DG",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "latest.json:positions.DG.stop_loss",
+        "options_sentiment.json:reads.DG.options_score",
+        "screener.json:rs_ranks.DG"
+      ],
+      "why": "Price 140.55 is only 3.3% above the 135.94 stop, options read -2 with bearish long-dated OI, RS rank 55."
+    },
+    {
+      "subject": "HLT",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "latest.json:positions.HLT.stop_loss",
+        "options_sentiment.json:reads.HLT.options_score",
+        "screener.json:rs_ranks.HLT"
+      ],
+      "why": "Closest holding to its stop (353.13 vs 342.76, 2.9% away) but options lean +2 (95% of premium on calls), so signals conflict."
+    },
+    {
+      "subject": "ETON",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies.ETON.score",
+        "osint_latest.json:summary"
+      ],
+      "why": "OSINT -1: $18.7M of discretionary insider selling outside 10b5-1 plans by 3 sellers into a +11% position; options mildly +1 and the stop (46.65) is far below."
+    },
+    {
+      "subject": "KVYO",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.KVYO",
+        "options_sentiment.json:reads.KVYO.options_score"
+      ],
+      "why": "RS rank 18 and -8.9% open loss with options -1; laggard but 17.7% above its stop."
+    },
+    {
+      "subject": "WK",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.WK",
+        "options_sentiment.json:reads.WK.options_score"
+      ],
+      "why": "RS rank 13, the weakest holding on relative strength, options -1 on put skew."
+    },
+    {
+      "subject": "LNG",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "screener.json:candidates.LNG",
+        "options_sentiment.json:reads.LNG.options_score",
+        "theses.json:theses(US gas-oil dislocation, active)"
+      ],
+      "why": "Only A-grade thesis candidate in the top 5 (73), RS 90, fresh setup 12% from base, options +1, and it sits inside the active LNG-export thesis."
+    },
+    {
+      "subject": "RXO",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates.RXO",
+        "options_sentiment.json:reads.RXO.options_score"
+      ],
+      "why": "Top-ranked candidate (RS 98, grade B, fresh tight base) fits the active rail/intermodal thesis, but options are -2 (4,014 puts vs 42 calls), so the setup and the flow disagree."
+    },
+    {
+      "subject": "ECO",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates.ECO",
+        "options_sentiment.json:reads.ECO.options_score"
+      ],
+      "why": "RS 99 but grade D and 22% extended from base, options -1; not an A/B entry."
+    },
+    {
+      "subject": "LIFE",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates.LIFE",
+        "osint_latest.json:companies.LIFE.score",
+        "options_sentiment.json:reads.LIFE.options_score"
+      ],
+      "why": "Grade D, 47% extended with BB overextended; StockTwits sour (only 9 posts) against options +3 call buying, so the read is unclear."
+    },
+    {
+      "subject": "XMTR",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates.XMTR",
+        "options_sentiment.json:reads.XMTR.options_score"
+      ],
+      "why": "RS 97 but grade D and 36% extended (late-entry risk), options neutral."
+    },
+    {
+      "subject": "BAH",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies.BAH.score",
+        "options_sentiment.json:reads.BAH.options_score"
+      ],
+      "why": "Federal awards spiked to $5,385M in 30 days vs a $629M/month pace, but the name match is loose and the stock is 49% extended (grade C)."
+    },
+    {
+      "subject": "JEF",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:catalyst_watch.JEF",
+        "options_sentiment.json:reads.JEF.options_score"
+      ],
+      "why": "Catalyst watch only: earnings est. 2026-12-28 with RS 13 and options -3 (3,142 puts vs 145 calls); watch-only, not a trade."
+    }
+  ],
+  "notes": [
+    "CALL: SELECTIVE \u2014 regime is neutral (SPY 734.44 above its 200MA but below its 50MA), drawdown is 10.66% of a 15% limit with action_required, today is a half-day with no premarket quotes, so take only A/B thesis entries (LNG A; RXO, CPAY, COLD B; ZS B in premarket top list).",
+    "Data dates: osint_latest, premarket, screener and latest are from today (2026-12-24). options_sentiment and big_movers are from yesterday's close (2026-12-23), ops_status from 2026-12-23 22:31 UTC, theses from 2026-12-19.",
+    "Premarket: gap_basis unavailable and 0 premarket quotes, so there are no gap alerts. That means no gap data at all, not that no holdings gapped.",
+    "Screener health: universe_size 1361 (expected ~518, so the universe has grown or changed; check it was intended), price_source alpaca, data_coverage 99.7%, 283 RS-qualifying, 50 final candidates.",
+    "CTLP: asset is inactive on Alpaca (delisted or acquired), stop_loss null, $3,147 position. It cannot be traded or protected and needs manual resolution.",
+    "OSINT (5 with signals of 27 covered): ETON -1 heavy discretionary insider selling (bearish, low-medium); BAH +1 federal awards spike, loose name match (bullish, low); LIFE -1 crowd sour on 9 posts (unclear); ADT 8-K other event and CBOE/FRO SEC rule notices are routine (neutral); DHT short-volume/velocity flags at score 0 (unclear).",
+    "Options context (still being measured; treat as context, not proof): unusual call buying with >90% opening on FRO +3, BIP +3, LIFE +3 among candidates; bearish on held TTAN -3, DG -2 and candidate RXO -2.",
+    "Catalyst watch (watch-only): earnings pattern (lift 12.6) on SNX (est. today, RS 84), JEF (12-28, options -3), CAG and CALM (12-30, RS 15-16); theme_hot on ASTS, CCJ, DNN. big_movers today: none recorded.",
+    "Ops amber: 13 failure issues open >2 days (Weekly Review failed 5 weeks running #62-#69; Macro Research #12/#15; Daily Eval #53; Ops monitor red #34-#54). No red checks.",
+    "Account: portfolio 104,166.97, cash 44.6% (target 10%); latest.json exits skipped at the opening run and left to the 10:00 run."
+  ]
+}

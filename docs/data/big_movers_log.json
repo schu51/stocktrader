@@ -6968,7 +6968,8 @@
    "why": "Frequency Electronics gapped up ~26% and closed +29% after its fiscal Q2 results (8-K item 2.02 filed 12/9) beat expectations.",
    "lesson": "Only the earnings date was visible: the stock was 32% below its 52-week high with a 1.7x volume surge and busy, positive-leaning news, but it sat outside the universe and failed the momentum gate.",
    "drift": {
-    "d5": 0.1865
+    "d5": 0.1865,
+    "d10": 0.1673
    }
   },
   {
@@ -7003,7 +7004,8 @@
    "why": "UVIX is a 2x leveraged long-VIX-futures ETF, so its +28% reflects a jump in equity volatility during a risk-off day (inverse-semis SOXS also rose 20%+), not company news.",
    "lesson": "nothing visible beforehand; leveraged volatility/inverse ETFs should be excluded from big-mover learning rather than labeled.",
    "drift": {
-    "d5": -0.2607
+    "d5": -0.2607,
+    "d10": -0.4376
    }
   },
   {
@@ -7249,7 +7251,10 @@
     "Arqit Quantum FY 2026 Earnings Call Transcript"
    ],
    "why": "Arqit reported full fiscal-2026 results (revenue up about 87% on defense and AI-encryption demand) on a day the quantum group and the Nasdaq rallied hard, and the stock added about 21%.",
-   "lesson": "Results were scheduled (preliminary FY numbers came out in October), but ARQQ was RS rank 12, 55% off its high and failed the momentum gate; only the earnings_far_from_high pattern would have flagged it."
+   "lesson": "Results were scheduled (preliminary FY numbers came out in October), but ARQQ was RS rank 12, 55% off its high and failed the momentum gate; only the earnings_far_from_high pattern would have flagged it.",
+   "drift": {
+    "d5": 0.1822
+   }
   },
   {
    "symbol": "BEG",
@@ -7275,7 +7280,10 @@
     "SPY +3.3% the same day"
    ],
    "why": "Bloom Energy (BE) rose about 11% on fresh analyst upgrades reviving the AI-power trade, and BEG (Leverage Shares) is a 2x long BE ETF, so it doubled that; the market_move label only reflects SPY's rally.",
-   "lesson": "Leveraged single-stock ETF: the move is just 2x the underlying's day; distance from the 52-week high is decay, not a setup. Exclude leveraged ETFs from mover stats."
+   "lesson": "Leveraged single-stock ETF: the move is just 2x the underlying's day; distance from the 52-week high is decay, not a setup. Exclude leveraged ETFs from mover stats.",
+   "drift": {
+    "d5": 0.0075
+   }
   },
   {
    "symbol": "BEX",
@@ -7305,7 +7313,10 @@
     "FARN: Durable BEXMAB responses and FDA-backed phase III planning broaden the MDS pathway"
    ],
    "why": "Bloom Energy (BE) rose about 11% on fresh analyst upgrades reviving the AI-power trade, and BEX (Tradr) is a 2x long BE ETF, so it doubled that; the 'regulatory' label came from a false-match Faron (BEXMAB) headline.",
-   "lesson": "Leveraged single-stock ETF: the move is just 2x the underlying's day; distance from the 52-week high is decay, not a setup. Exclude leveraged ETFs from mover stats."
+   "lesson": "Leveraged single-stock ETF: the move is just 2x the underlying's day; distance from the 52-week high is decay, not a setup. Exclude leveraged ETFs from mover stats.",
+   "drift": {
+    "d5": 0.0028
+   }
   },
   {
    "symbol": "IONL",
@@ -7335,7 +7346,10 @@
     "SPY +3.3% the same day"
    ],
    "why": "GraniteShares 2x long IONQ ETF; IonQ rose about 8% as the tech rally lifted quantum stocks, so it roughly doubled that.",
-   "lesson": "Leveraged single-stock ETF: the move is just 2x the underlying's day; distance from the 52-week high is decay, not a setup. Exclude leveraged ETFs from mover stats."
+   "lesson": "Leveraged single-stock ETF: the move is just 2x the underlying's day; distance from the 52-week high is decay, not a setup. Exclude leveraged ETFs from mover stats.",
+   "drift": {
+    "d5": -0.1054
+   }
   },
   {
    "symbol": "IONX",
@@ -7365,7 +7379,10 @@
     "Inox Wind seeks approval for \u20b94,000 crore related party deals"
    ],
    "why": "Defiance 2x long IONQ ETF; IonQ rose about 8% as the tech rally lifted quantum stocks, so it roughly doubled that (the 'regulatory' label came from a false-match Inox Wind headline).",
-   "lesson": "Leveraged single-stock ETF: the move is just 2x the underlying's day; distance from the 52-week high is decay, not a setup. Exclude leveraged ETFs from mover stats."
+   "lesson": "Leveraged single-stock ETF: the move is just 2x the underlying's day; distance from the 52-week high is decay, not a setup. Exclude leveraged ETFs from mover stats.",
+   "drift": {
+    "d5": -0.1064
+   }
   },
   {
    "symbol": "MEI",
@@ -7391,7 +7408,10 @@
     "2026-12-17: 8-K material agreement (item 1.01)"
    ],
    "why": "Methode Electronics filed an 8-K to sell its Hetronic business to Allgon for a $100M base price, with proceeds to cut debt, ahead of its first Investor Day, and the stock bounced about 38% after a guidance-cut plunge a week earlier.",
-   "lesson": "Nothing visible beforehand for the deal itself; MEI was down about 51% in a month (beaten_down, a low-lift pattern) and failed the momentum gate."
+   "lesson": "Nothing visible beforehand for the deal itself; MEI was down about 51% in a month (beaten_down, a low-lift pattern) and failed the momentum gate.",
+   "drift": {
+    "d5": -0.0436
+   }
   },
   {
    "symbol": "NVDL",
@@ -7425,7 +7445,10 @@
     "NVDL Jan 2027 10.500 put (NVDL270122P00010500) Interactive Stock Chart - Yahoo Finance"
    ],
    "why": "NVDL is a 2x long Nvidia ETF; NVDA rose about 11% as AI stocks led the S&P 500 to a ~3% gain and the Nasdaq ~4%, so it roughly doubled that.",
-   "lesson": "Leveraged single-stock ETF: the move is just 2x the underlying's day; distance from the 52-week high is decay, not a setup. Exclude leveraged ETFs from mover stats."
+   "lesson": "Leveraged single-stock ETF: the move is just 2x the underlying's day; distance from the 52-week high is decay, not a setup. Exclude leveraged ETFs from mover stats.",
+   "drift": {
+    "d5": 0.0365
+   }
   },
   {
    "symbol": "NVDU",
@@ -7459,7 +7482,10 @@
     "NVDU Dec 2026 90.000 put (NVDU261218P00090000) interactive stock chart"
    ],
    "why": "NVDU is a 2x long Nvidia ETF; NVDA rose about 11% as AI stocks led the S&P 500 to a ~3% gain and the Nasdaq ~4%, so it roughly doubled that.",
-   "lesson": "Leveraged single-stock ETF: the move is just 2x the underlying's day; distance from the 52-week high is decay, not a setup. Exclude leveraged ETFs from mover stats."
+   "lesson": "Leveraged single-stock ETF: the move is just 2x the underlying's day; distance from the 52-week high is decay, not a setup. Exclude leveraged ETFs from mover stats.",
+   "drift": {
+    "d5": 0.0353
+   }
   },
   {
    "symbol": "NVDX",
@@ -7493,7 +7519,10 @@
     "NVDX Dec 2026 8.500 call (NVDX261231C00008500) interactive stock chart"
    ],
    "why": "NVDX is a 2x long Nvidia ETF; NVDA rose about 11% as AI stocks led the S&P 500 to a ~3% gain and the Nasdaq ~4%, so it roughly doubled that.",
-   "lesson": "Leveraged single-stock ETF: the move is just 2x the underlying's day; distance from the 52-week high is decay, not a setup. Exclude leveraged ETFs from mover stats."
+   "lesson": "Leveraged single-stock ETF: the move is just 2x the underlying's day; distance from the 52-week high is decay, not a setup. Exclude leveraged ETFs from mover stats.",
+   "drift": {
+    "d5": 0.0057
+   }
   },
   {
    "symbol": "WOLF",
@@ -7523,7 +7552,10 @@
     "Wolfspeed Inc (WOLF) Earnings Dates, Call Summary & Reports"
    ],
    "why": "Wolfspeed jumped about 37% after announcing a $600M strategic collaboration with Micron, including a $200M Micron equity stake, on a chip-led rally day; the 'earnings' label came from a generic earnings-dates page.",
-   "lesson": "Nothing visible beforehand: WOLF was RS rank 95 but 73% below its high, trend down, and failed the momentum gate; the deal was a surprise."
+   "lesson": "Nothing visible beforehand: WOLF was RS rank 95 but 73% below its high, trend down, and failed the momentum gate; the deal was a surprise.",
+   "drift": {
+    "d5": -0.0895
+   }
   },
   {
    "symbol": "ARQQ",
@@ -7676,6 +7708,38 @@
    ],
    "why": "AXTQ is a 2x short AXT Inc (AXTI) ETF; AXTI fell about 15% as China chip export-curb news hit AI optical stocks (Coherent about -12%, Applied Optoelectronics about -10%), so the inverse fund rose. The '2 ai_optical peers rose 8%+' evidence is the inverse funds AXTQ and AAOZ themselves, not real peers rising.",
    "lesson": "Nothing visible beforehand; it is the mirror of a falling stock. Inverse/leveraged ETF; exclude it from mover stats and from the theme_hot watch scoring (its 'hit' today is a short-side move, not a momentum signal)."
+  },
+  {
+   "symbol": "XIFR",
+   "date": "2026-12-24",
+   "ret": 0.9564,
+   "gap": 0.9691,
+   "in_universe": false,
+   "sector": "other",
+   "themes": [],
+   "pre": {
+    "rs_rank": 4,
+    "ret_1m": -0.147,
+    "ret_3m": -0.474,
+    "dist_52w_high": -0.584,
+    "trend_up": false,
+    "momentum_gate": false,
+    "vol_surge": 5.34,
+    "theme_heat": null,
+    "news_before": {
+     "n_7d": 19,
+     "tone": -0.053
+    }
+   },
+   "catalyst": "mna",
+   "catalyst_rule": "mna",
+   "evidence": [
+    "XPLR Infrastructure shares surge 97% on $11-a-share take-private deal",
+    "Why Is XPLR Infrastructure (XIFR) Stock Up in Premarket Trading Today? Ares Buyout",
+    "XPLR Infrastructure Signs $11-per-Unit Buyout Deal With Ares"
+   ],
+   "why": null,
+   "lesson": null
   }
  ],
  "watch_log": [
@@ -10424,6 +10488,95 @@
      "symbol": "FLY",
      "pattern": "theme_hot",
      "ret": 0.002,
+     "hit": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "results": [
+    {
+     "symbol": "CAG",
+     "pattern": "earnings",
+     "ret": 0.0234,
+     "hit": false
+    },
+    {
+     "symbol": "CALM",
+     "pattern": "earnings",
+     "ret": -0.0089,
+     "hit": false
+    },
+    {
+     "symbol": "JEF",
+     "pattern": "earnings",
+     "ret": 0.0091,
+     "hit": false
+    },
+    {
+     "symbol": "SNX",
+     "pattern": "earnings",
+     "ret": -0.0032,
+     "hit": false
+    },
+    {
+     "symbol": "ASTS",
+     "pattern": "theme_hot",
+     "ret": -0.0256,
+     "hit": false
+    },
+    {
+     "symbol": "CCJ",
+     "pattern": "theme_hot",
+     "ret": -0.0007,
+     "hit": false
+    },
+    {
+     "symbol": "DNN",
+     "pattern": "theme_hot",
+     "ret": 0.0149,
+     "hit": false
+    },
+    {
+     "symbol": "FLY",
+     "pattern": "theme_hot",
+     "ret": -0.0239,
+     "hit": false
+    },
+    {
+     "symbol": "GD",
+     "pattern": "theme_hot",
+     "ret": 0.0057,
+     "hit": false
+    },
+    {
+     "symbol": "KTOS",
+     "pattern": "theme_hot",
+     "ret": -0.0087,
+     "hit": false
+    },
+    {
+     "symbol": "LHX",
+     "pattern": "theme_hot",
+     "ret": 0.0012,
+     "hit": false
+    },
+    {
+     "symbol": "LMT",
+     "pattern": "theme_hot",
+     "ret": 0.0068,
+     "hit": false
+    },
+    {
+     "symbol": "LUNR",
+     "pattern": "theme_hot",
+     "ret": -0.003,
+     "hit": false
+    },
+    {
+     "symbol": "NOC",
+     "pattern": "theme_hot",
+     "ret": 0.0063,
      "hit": false
     }
    ]
@@ -42845,7 +42998,8 @@
    "n_1d": 13,
    "pace": 6.67,
    "surge": 1.95,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0234
   },
   {
    "date": "2026-12-23",
@@ -42854,7 +43008,8 @@
    "n_1d": 7,
    "pace": 6.67,
    "surge": 1.05,
-   "tone": 0.143
+   "tone": 0.143,
+   "next_ret": -0.0089
   },
   {
    "date": "2026-12-23",
@@ -42863,7 +43018,8 @@
    "n_1d": 3,
    "pace": 2.33,
    "surge": 1.29,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0032
   },
   {
    "date": "2026-12-23",
@@ -42872,7 +43028,8 @@
    "n_1d": 5,
    "pace": 15.83,
    "surge": 0.32,
-   "tone": -0.2
+   "tone": -0.2,
+   "next_ret": -0.0256
   },
   {
    "date": "2026-12-23",
@@ -42881,7 +43038,8 @@
    "n_1d": 11,
    "pace": 14.0,
    "surge": 0.79,
-   "tone": 0.182
+   "tone": 0.182,
+   "next_ret": -0.0007
   },
   {
    "date": "2026-12-23",
@@ -42890,7 +43048,8 @@
    "n_1d": 4,
    "pace": 6.33,
    "surge": 0.63,
-   "tone": 0.25
+   "tone": 0.25,
+   "next_ret": 0.0149
   },
   {
    "date": "2026-12-23",
@@ -42899,7 +43058,8 @@
    "n_1d": 11,
    "pace": 7.83,
    "surge": 1.4,
-   "tone": 0.091
+   "tone": 0.091,
+   "next_ret": -0.0239
   },
   {
    "date": "2026-12-23",
@@ -42908,7 +43068,8 @@
    "n_1d": 4,
    "pace": 7.5,
    "surge": 0.53,
-   "tone": 0.75
+   "tone": 0.75,
+   "next_ret": 0.0057
   },
   {
    "date": "2026-12-23",
@@ -42917,7 +43078,8 @@
    "n_1d": 0,
    "pace": 5.33,
    "surge": 0.0,
-   "tone": null
+   "tone": null,
+   "next_ret": null
   },
   {
    "date": "2026-12-23",
@@ -42926,7 +43088,8 @@
    "n_1d": 9,
    "pace": 14.67,
    "surge": 0.61,
-   "tone": 0.111
+   "tone": 0.111,
+   "next_ret": -0.0087
   },
   {
    "date": "2026-12-23",
@@ -42935,7 +43098,8 @@
    "n_1d": 2,
    "pace": 5.17,
    "surge": 0.39,
-   "tone": -0.5
+   "tone": -0.5,
+   "next_ret": 0.0012
   },
   {
    "date": "2026-12-23",
@@ -42944,7 +43108,8 @@
    "n_1d": 15,
    "pace": 14.17,
    "surge": 1.06,
-   "tone": 0.2
+   "tone": 0.2,
+   "next_ret": 0.0068
   },
   {
    "date": "2026-12-23",
@@ -42953,7 +43118,8 @@
    "n_1d": 28,
    "pace": 9.5,
    "surge": 2.95,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.003
   },
   {
    "date": "2026-12-23",
@@ -42962,7 +43128,8 @@
    "n_1d": 13,
    "pace": 7.0,
    "surge": 1.86,
-   "tone": 0.077
+   "tone": 0.077,
+   "next_ret": 0.0063
   },
   {
    "date": "2026-12-23",
@@ -42971,7 +43138,8 @@
    "n_1d": 13,
    "pace": 11.83,
    "surge": 1.1,
-   "tone": 0.077
+   "tone": 0.077,
+   "next_ret": 0.0033
   },
   {
    "date": "2026-12-23",
@@ -42980,7 +43148,8 @@
    "n_1d": 2,
    "pace": 3.67,
    "surge": 0.55,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0113
   },
   {
    "date": "2026-12-23",
@@ -42989,7 +43158,8 @@
    "n_1d": 11,
    "pace": 8.17,
    "surge": 1.35,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.007
   },
   {
    "date": "2026-12-23",
@@ -42998,7 +43168,8 @@
    "n_1d": 5,
    "pace": 5.33,
    "surge": 0.94,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0124
   },
   {
    "date": "2026-12-23",
@@ -43007,7 +43178,8 @@
    "n_1d": 9,
    "pace": 15.17,
    "surge": 0.59,
-   "tone": 0.111
+   "tone": 0.111,
+   "next_ret": -0.0025
   },
   {
    "date": "2026-12-23",
@@ -43016,7 +43188,8 @@
    "n_1d": 27,
    "pace": 12.17,
    "surge": 2.22,
-   "tone": -0.037
+   "tone": -0.037,
+   "next_ret": -0.0124
   },
   {
    "date": "2026-12-23",
@@ -43025,7 +43198,8 @@
    "n_1d": 9,
    "pace": 6.0,
    "surge": 1.5,
-   "tone": 0.111
+   "tone": 0.111,
+   "next_ret": 0.0133
   },
   {
    "date": "2026-12-23",
@@ -43034,7 +43208,8 @@
    "n_1d": 2,
    "pace": 5.83,
    "surge": 0.34,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.01
   },
   {
    "date": "2026-12-23",
@@ -43043,7 +43218,8 @@
    "n_1d": 2,
    "pace": 4.83,
    "surge": 0.41,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0043
   },
   {
    "date": "2026-12-23",
@@ -43052,7 +43228,8 @@
    "n_1d": 10,
    "pace": 15.0,
    "surge": 0.67,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0054
   },
   {
    "date": "2026-12-23",
@@ -43061,7 +43238,8 @@
    "n_1d": 20,
    "pace": 13.33,
    "surge": 1.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0117
   },
   {
    "date": "2026-12-23",
@@ -43070,7 +43248,8 @@
    "n_1d": 7,
    "pace": 7.5,
    "surge": 0.93,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0108
   },
   {
    "date": "2026-12-23",
@@ -43079,7 +43258,8 @@
    "n_1d": 8,
    "pace": 4.67,
    "surge": 1.71,
-   "tone": 0.125
+   "tone": 0.125,
+   "next_ret": 0.0082
   },
   {
    "date": "2026-12-23",
@@ -43088,7 +43268,8 @@
    "n_1d": 24,
    "pace": 12.67,
    "surge": 1.89,
-   "tone": 0.042
+   "tone": 0.042,
+   "next_ret": 0.0155
   },
   {
    "date": "2026-12-23",
@@ -43097,7 +43278,8 @@
    "n_1d": 8,
    "pace": 9.67,
    "surge": 0.83,
-   "tone": 0.25
+   "tone": 0.25,
+   "next_ret": 0.0184
   },
   {
    "date": "2026-12-23",
@@ -43106,7 +43288,8 @@
    "n_1d": 11,
    "pace": 7.67,
    "surge": 1.43,
-   "tone": 0.091
+   "tone": 0.091,
+   "next_ret": 0.0047
   },
   {
    "date": "2026-12-23",
@@ -43115,7 +43298,8 @@
    "n_1d": 6,
    "pace": 2.5,
    "surge": 2.4,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.002
   },
   {
    "date": "2026-12-23",
@@ -43124,7 +43308,8 @@
    "n_1d": 7,
    "pace": 3.33,
    "surge": 2.1,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0918
   },
   {
    "date": "2026-12-23",
@@ -43133,7 +43318,8 @@
    "n_1d": 0,
    "pace": 3.67,
    "surge": 0.0,
-   "tone": null
+   "tone": null,
+   "next_ret": 0.0026
   },
   {
    "date": "2026-12-23",
@@ -43142,7 +43328,8 @@
    "n_1d": 3,
    "pace": 6.33,
    "surge": 0.47,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0113
   },
   {
    "date": "2026-12-23",
@@ -43151,7 +43338,8 @@
    "n_1d": 6,
    "pace": 12.5,
    "surge": 0.48,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0151
   },
   {
    "date": "2026-12-23",
@@ -43160,7 +43348,8 @@
    "n_1d": 23,
    "pace": 12.83,
    "surge": 1.79,
-   "tone": 0.261
+   "tone": 0.261,
+   "next_ret": -0.0032
   },
   {
    "date": "2026-12-23",
@@ -43169,7 +43358,8 @@
    "n_1d": 9,
    "pace": 15.0,
    "surge": 0.6,
-   "tone": -0.111
+   "tone": -0.111,
+   "next_ret": -0.038
   },
   {
    "date": "2026-12-23",
@@ -43178,7 +43368,8 @@
    "n_1d": 7,
    "pace": 1.17,
    "surge": 6.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0749
   },
   {
    "date": "2026-12-23",
@@ -43187,7 +43378,8 @@
    "n_1d": 14,
    "pace": 13.17,
    "surge": 1.06,
-   "tone": 0.143
+   "tone": 0.143,
+   "next_ret": 0.0019
   },
   {
    "date": "2026-12-23",
@@ -43196,7 +43388,8 @@
    "n_1d": 4,
    "pace": 8.67,
    "surge": 0.46,
-   "tone": 0.25
+   "tone": 0.25,
+   "next_ret": -0.0057
   },
   {
    "date": "2026-12-23",
@@ -43205,7 +43398,8 @@
    "n_1d": 8,
    "pace": 12.17,
    "surge": 0.66,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0126
   },
   {
    "date": "2026-12-23",
@@ -43214,7 +43408,8 @@
    "n_1d": 8,
    "pace": 7.0,
    "surge": 1.14,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0047
   },
   {
    "date": "2026-12-23",
@@ -43223,7 +43418,8 @@
    "n_1d": 7,
    "pace": 8.0,
    "surge": 0.88,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0112
   },
   {
    "date": "2026-12-23",
@@ -43232,7 +43428,8 @@
    "n_1d": 6,
    "pace": 4.17,
    "surge": 1.44,
-   "tone": -0.167
+   "tone": -0.167,
+   "next_ret": 0.0015
   },
   {
    "date": "2026-12-23",
@@ -43241,7 +43438,8 @@
    "n_1d": 0,
    "pace": 0.17,
    "surge": 0.0,
-   "tone": null
+   "tone": null,
+   "next_ret": -0.0669
   },
   {
    "date": "2026-12-23",
@@ -43250,7 +43448,8 @@
    "n_1d": 1,
    "pace": 1.17,
    "surge": 0.86,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.002
   },
   {
    "date": "2026-12-23",
@@ -43259,7 +43458,8 @@
    "n_1d": 0,
    "pace": 1.5,
    "surge": 0.0,
-   "tone": null
+   "tone": null,
+   "next_ret": 0.008
   },
   {
    "date": "2026-12-23",
@@ -43268,7 +43468,8 @@
    "n_1d": 5,
    "pace": 2.0,
    "surge": 2.5,
-   "tone": 0.4
+   "tone": 0.4,
+   "next_ret": 0.0192
   },
   {
    "date": "2026-12-23",
@@ -43277,7 +43478,8 @@
    "n_1d": 2,
    "pace": 5.67,
    "surge": 0.35,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.1165
   },
   {
    "date": "2026-12-23",
@@ -43286,7 +43488,8 @@
    "n_1d": 1,
    "pace": 2.67,
    "surge": 0.38,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0256
   },
   {
    "date": "2026-12-23",
@@ -43295,7 +43498,8 @@
    "n_1d": 12,
    "pace": 4.33,
    "surge": 2.77,
-   "tone": 0.417
+   "tone": 0.417,
+   "next_ret": -0.0018
   },
   {
    "date": "2026-12-23",
@@ -43304,7 +43508,8 @@
    "n_1d": 11,
    "pace": 14.83,
    "surge": 0.74,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0036
   },
   {
    "date": "2026-12-23",
@@ -43313,7 +43518,8 @@
    "n_1d": 6,
    "pace": 4.67,
    "surge": 1.29,
-   "tone": -0.333
+   "tone": -0.333,
+   "next_ret": 0.011
   },
   {
    "date": "2026-12-23",
@@ -43322,7 +43528,8 @@
    "n_1d": 38,
    "pace": 10.33,
    "surge": 3.68,
-   "tone": 0.158
+   "tone": 0.158,
+   "next_ret": -0.0011
   },
   {
    "date": "2026-12-23",
@@ -43331,7 +43538,8 @@
    "n_1d": 26,
    "pace": 12.33,
    "surge": 2.11,
-   "tone": -0.038
+   "tone": -0.038,
+   "next_ret": -0.0256
   },
   {
    "date": "2026-12-23",
@@ -43340,7 +43548,8 @@
    "n_1d": 5,
    "pace": 15.83,
    "surge": 0.32,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0014
   },
   {
    "date": "2026-12-23",
@@ -43349,7 +43558,8 @@
    "n_1d": 10,
    "pace": 15.0,
    "surge": 0.67,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0644
   },
   {
    "date": "2026-12-23",
@@ -43358,7 +43568,8 @@
    "n_1d": 9,
    "pace": 6.67,
    "surge": 1.35,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": null
   },
   {
    "date": "2026-12-23",
@@ -43367,7 +43578,8 @@
    "n_1d": 27,
    "pace": 12.17,
    "surge": 2.22,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0165
   },
   {
    "date": "2026-12-23",
@@ -43376,7 +43588,8 @@
    "n_1d": 12,
    "pace": 14.67,
    "surge": 0.82,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0355
   },
   {
    "date": "2026-12-23",
@@ -43385,7 +43598,8 @@
    "n_1d": 15,
    "pace": 9.33,
    "surge": 1.61,
-   "tone": 0.067
+   "tone": 0.067,
+   "next_ret": 0.0064
   },
   {
    "date": "2026-12-23",
@@ -43394,7 +43608,8 @@
    "n_1d": 6,
    "pace": 7.17,
    "surge": 0.84,
-   "tone": 0.167
+   "tone": 0.167,
+   "next_ret": 0.0066
   },
   {
    "date": "2026-12-23",
@@ -43403,7 +43618,8 @@
    "n_1d": 3,
    "pace": 3.17,
    "surge": 0.95,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0123
   },
   {
    "date": "2026-12-23",
@@ -43412,7 +43628,8 @@
    "n_1d": 11,
    "pace": 7.83,
    "surge": 1.4,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.005
   },
   {
    "date": "2026-12-23",
@@ -43421,7 +43638,8 @@
    "n_1d": 14,
    "pace": 14.33,
    "surge": 0.98,
-   "tone": -0.071
+   "tone": -0.071,
+   "next_ret": -0.0293
   },
   {
    "date": "2026-12-23",
@@ -43430,7 +43648,8 @@
    "n_1d": 19,
    "pace": 13.5,
    "surge": 1.41,
-   "tone": 0.053
+   "tone": 0.053,
+   "next_ret": 0.0187
   },
   {
    "date": "2026-12-23",
@@ -43439,7 +43658,8 @@
    "n_1d": 7,
    "pace": 6.17,
    "surge": 1.14,
-   "tone": -0.143
+   "tone": -0.143,
+   "next_ret": 0.0018
   },
   {
    "date": "2026-12-23",
@@ -43448,7 +43668,8 @@
    "n_1d": 3,
    "pace": 5.17,
    "surge": 0.58,
-   "tone": 0.333
+   "tone": 0.333,
+   "next_ret": 0.0184
   },
   {
    "date": "2026-12-23",
@@ -43457,7 +43678,8 @@
    "n_1d": 1,
    "pace": 2.33,
    "surge": 0.43,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.006
   },
   {
    "date": "2026-12-23",
@@ -43466,7 +43688,8 @@
    "n_1d": 12,
    "pace": 14.67,
    "surge": 0.82,
-   "tone": -0.083
+   "tone": -0.083,
+   "next_ret": 0.01
   },
   {
    "date": "2026-12-23",
@@ -43475,7 +43698,8 @@
    "n_1d": 15,
    "pace": 14.17,
    "surge": 1.06,
-   "tone": 0.333
+   "tone": 0.333,
+   "next_ret": 0.0235
   },
   {
    "date": "2026-12-23",
@@ -43484,7 +43708,8 @@
    "n_1d": 1,
    "pace": 0.17,
    "surge": 1.0,
-   "tone": 1.0
+   "tone": 1.0,
+   "next_ret": null
   },
   {
    "date": "2026-12-23",
@@ -43493,7 +43718,8 @@
    "n_1d": 3,
    "pace": 3.67,
    "surge": 0.82,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.011
   },
   {
    "date": "2026-12-23",
@@ -43502,7 +43728,8 @@
    "n_1d": 24,
    "pace": 7.33,
    "surge": 3.27,
-   "tone": 0.042
+   "tone": 0.042,
+   "next_ret": 0.0018
   },
   {
    "date": "2026-12-23",
@@ -43511,7 +43738,8 @@
    "n_1d": 4,
    "pace": 1.33,
    "surge": 3.0,
-   "tone": -0.25
+   "tone": -0.25,
+   "next_ret": 0.0083
   },
   {
    "date": "2026-12-23",
@@ -43520,7 +43748,8 @@
    "n_1d": 1,
    "pace": 3.0,
    "surge": 0.33,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0018
   },
   {
    "date": "2026-12-23",
@@ -43529,7 +43758,8 @@
    "n_1d": 7,
    "pace": 12.0,
    "surge": 0.58,
-   "tone": -0.143
+   "tone": -0.143,
+   "next_ret": -0.0042
   },
   {
    "date": "2026-12-23",
@@ -43538,7 +43768,8 @@
    "n_1d": 0,
    "pace": 1.5,
    "surge": 0.0,
-   "tone": null
+   "tone": null,
+   "next_ret": 0.0043
   },
   {
    "date": "2026-12-23",
@@ -43547,7 +43778,8 @@
    "n_1d": 4,
    "pace": 2.0,
    "surge": 2.0,
-   "tone": 0.25
+   "tone": 0.25,
+   "next_ret": 0.0219
   },
   {
    "date": "2026-12-23",
@@ -43556,7 +43788,8 @@
    "n_1d": 15,
    "pace": 4.17,
    "surge": 3.6,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0122
   },
   {
    "date": "2026-12-23",
@@ -43565,7 +43798,8 @@
    "n_1d": 2,
    "pace": 2.83,
    "surge": 0.71,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0039
   },
   {
    "date": "2026-12-23",
@@ -43574,7 +43808,8 @@
    "n_1d": 5,
    "pace": 8.17,
    "surge": 0.61,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0036
   },
   {
    "date": "2026-12-23",
@@ -43583,7 +43818,8 @@
    "n_1d": 5,
    "pace": 9.67,
    "surge": 0.52,
-   "tone": 0.2
+   "tone": 0.2,
+   "next_ret": 0.0133
   },
   {
    "date": "2026-12-23",
@@ -43592,7 +43828,8 @@
    "n_1d": 6,
    "pace": 5.0,
    "surge": 1.2,
-   "tone": 0.167
+   "tone": 0.167,
+   "next_ret": 0.0124
   },
   {
    "date": "2026-12-23",
@@ -43601,7 +43838,8 @@
    "n_1d": 5,
    "pace": 7.33,
    "surge": 0.68,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0104
   },
   {
    "date": "2026-12-23",
@@ -43610,7 +43848,8 @@
    "n_1d": 20,
    "pace": 13.33,
    "surge": 1.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0074
   },
   {
    "date": "2026-12-23",
@@ -43619,7 +43858,8 @@
    "n_1d": 14,
    "pace": 14.33,
    "surge": 0.98,
-   "tone": 0.214
+   "tone": 0.214,
+   "next_ret": 0.013
   },
   {
    "date": "2026-12-23",
@@ -43628,7 +43868,8 @@
    "n_1d": 5,
    "pace": 3.17,
    "surge": 1.58,
-   "tone": 0.2
+   "tone": 0.2,
+   "next_ret": 0.0192
   },
   {
    "date": "2026-12-23",
@@ -43637,7 +43878,8 @@
    "n_1d": 4,
    "pace": 7.5,
    "surge": 0.53,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0463
   },
   {
    "date": "2026-12-23",
@@ -43646,7 +43888,8 @@
    "n_1d": 13,
    "pace": 5.0,
    "surge": 2.6,
-   "tone": -0.231
+   "tone": -0.231,
+   "next_ret": 0.0014
   },
   {
    "date": "2026-12-23",
@@ -43655,7 +43898,8 @@
    "n_1d": 16,
    "pace": 14.0,
    "surge": 1.14,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.014
   },
   {
    "date": "2026-12-23",
@@ -43664,7 +43908,8 @@
    "n_1d": 4,
    "pace": 8.67,
    "surge": 0.46,
-   "tone": -0.25
+   "tone": -0.25,
+   "next_ret": 0.0027
   },
   {
    "date": "2026-12-23",
@@ -43673,7 +43918,8 @@
    "n_1d": 3,
    "pace": 7.0,
    "surge": 0.43,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0118
   },
   {
    "date": "2026-12-23",
@@ -43682,7 +43928,8 @@
    "n_1d": 1,
    "pace": 2.0,
    "surge": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0007
   },
   {
    "date": "2026-12-23",
@@ -43691,7 +43938,8 @@
    "n_1d": 10,
    "pace": 5.5,
    "surge": 1.82,
-   "tone": -0.1
+   "tone": -0.1,
+   "next_ret": -0.0196
   },
   {
    "date": "2026-12-23",
@@ -43700,7 +43948,8 @@
    "n_1d": 9,
    "pace": 7.83,
    "surge": 1.15,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.0001
   },
   {
    "date": "2026-12-23",
@@ -43709,7 +43958,8 @@
    "n_1d": 5,
    "pace": 6.33,
    "surge": 0.79,
-   "tone": -0.2
+   "tone": -0.2,
+   "next_ret": -0.01
   },
   {
    "date": "2026-12-23",
@@ -43718,7 +43968,8 @@
    "n_1d": 23,
    "pace": 12.83,
    "surge": 1.79,
-   "tone": -0.043
+   "tone": -0.043,
+   "next_ret": 0.0302
   },
   {
    "date": "2026-12-23",
@@ -43727,7 +43978,8 @@
    "n_1d": 13,
    "pace": 7.5,
    "surge": 1.73,
-   "tone": 0.077
+   "tone": 0.077,
+   "next_ret": 0.007
   },
   {
    "date": "2026-12-23",
@@ -43736,7 +43988,8 @@
    "n_1d": 0,
    "pace": 1.5,
    "surge": 0.0,
-   "tone": null
+   "tone": null,
+   "next_ret": 0.001
   },
   {
    "date": "2026-12-23",
@@ -43745,7 +43998,8 @@
    "n_1d": 2,
    "pace": 2.17,
    "surge": 0.92,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0055
   },
   {
    "date": "2026-12-23",
@@ -43754,7 +44008,8 @@
    "n_1d": 3,
    "pace": 7.5,
    "surge": 0.4,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0077
   },
   {
    "date": "2026-12-23",
@@ -43763,7 +44018,8 @@
    "n_1d": 28,
    "pace": 12.0,
    "surge": 2.33,
-   "tone": -0.036
+   "tone": -0.036,
+   "next_ret": 0.0005
   },
   {
    "date": "2026-12-23",
@@ -43772,7 +44028,8 @@
    "n_1d": 2,
    "pace": 2.5,
    "surge": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.001
   },
   {
    "date": "2026-12-23",
@@ -43781,7 +44038,8 @@
    "n_1d": 0,
    "pace": 2.83,
    "surge": 0.0,
-   "tone": null
+   "tone": null,
+   "next_ret": 0.0099
   },
   {
    "date": "2026-12-23",
@@ -43790,7 +44048,8 @@
    "n_1d": 5,
    "pace": 6.5,
    "surge": 0.77,
-   "tone": -0.2
+   "tone": -0.2,
+   "next_ret": 0.009
   },
   {
    "date": "2026-12-23",
@@ -43799,7 +44058,8 @@
    "n_1d": 8,
    "pace": 7.83,
    "surge": 1.02,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0056
   },
   {
    "date": "2026-12-23",
@@ -43808,7 +44068,8 @@
    "n_1d": 7,
    "pace": 3.33,
    "surge": 2.1,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.002
   },
   {
    "date": "2026-12-23",
@@ -43817,7 +44078,8 @@
    "n_1d": 41,
    "pace": 9.17,
    "surge": 4.47,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": -0.005
   },
   {
    "date": "2026-12-23",
@@ -43826,7 +44088,8 @@
    "n_1d": 5,
    "pace": 7.17,
    "surge": 0.7,
-   "tone": 0.0
+   "tone": 0.0,
+   "next_ret": 0.0088
   },
   {
    "date": "2026-12-23",
@@ -43835,7 +44098,8 @@
    "n_1d": 1,
    "pace": 2.0,
    "surge": 0.5,
-   "tone": -1.0
+   "tone": -1.0,
+   "next_ret": 0.0193
   },
   {
    "date": "2026-12-23",
@@ -43844,7 +44108,1079 @@
    "n_1d": 7,
    "pace": 14.67,
    "surge": 0.48,
+   "tone": 0.143,
+   "next_ret": 0.0062
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "XIFR",
+   "group": "mover",
+   "n_1d": 27,
+   "pace": 3.17,
+   "surge": 8.53,
+   "tone": 0.296
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "AYI",
+   "group": "watch",
+   "n_1d": 1,
+   "pace": 4.5,
+   "surge": 0.22,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CAG",
+   "group": "watch",
+   "n_1d": 17,
+   "pace": 7.67,
+   "surge": 2.22,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CALM",
+   "group": "watch",
+   "n_1d": 5,
+   "pace": 5.0,
+   "surge": 1.0,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "JEF",
+   "group": "watch",
+   "n_1d": 11,
+   "pace": 4.83,
+   "surge": 2.28,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "MKC",
+   "group": "watch",
+   "n_1d": 2,
+   "pace": 4.83,
+   "surge": 0.41,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "AAL",
+   "group": "theme",
+   "n_1d": 30,
+   "pace": 8.33,
+   "surge": 3.6,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "AAOZ",
+   "group": "theme",
+   "n_1d": 0,
+   "pace": 3.17,
+   "surge": 0.0,
+   "tone": null
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "AEM",
+   "group": "theme",
+   "n_1d": 9,
+   "pace": 8.17,
+   "surge": 1.1,
+   "tone": 0.333
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "AFRM",
+   "group": "theme",
+   "n_1d": 6,
+   "pace": 13.83,
+   "surge": 0.43,
+   "tone": 0.167
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "AI",
+   "group": "theme",
+   "n_1d": 15,
+   "pace": 14.17,
+   "surge": 1.06,
+   "tone": -0.2
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "AIT",
+   "group": "theme",
+   "n_1d": 5,
+   "pace": 4.5,
+   "surge": 1.11,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "ALAB",
+   "group": "theme",
+   "n_1d": 4,
+   "pace": 16.0,
+   "surge": 0.25,
+   "tone": 0.25
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "ALK",
+   "group": "theme",
+   "n_1d": 4,
+   "pace": 7.33,
+   "surge": 0.55,
+   "tone": 0.25
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "ALKS",
+   "group": "theme",
+   "n_1d": 5,
+   "pace": 5.67,
+   "surge": 0.88,
+   "tone": 0.4
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "ALNY",
+   "group": "theme",
+   "n_1d": 5,
+   "pace": 5.17,
+   "surge": 0.97,
+   "tone": 0.2
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "AMD",
+   "group": "theme",
+   "n_1d": 11,
+   "pace": 14.83,
+   "surge": 0.74,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "AMGN",
+   "group": "theme",
+   "n_1d": 6,
+   "pace": 15.67,
+   "surge": 0.38,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "ANET",
+   "group": "theme",
+   "n_1d": 7,
+   "pace": 15.5,
+   "surge": 0.45,
    "tone": 0.143
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "ANF",
+   "group": "theme",
+   "n_1d": 4,
+   "pace": 7.5,
+   "surge": 0.53,
+   "tone": -0.25
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "APA",
+   "group": "theme",
+   "n_1d": 5,
+   "pace": 4.0,
+   "surge": 1.25,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "APLD",
+   "group": "theme",
+   "n_1d": 10,
+   "pace": 15.0,
+   "surge": 0.67,
+   "tone": 0.1
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "APP",
+   "group": "theme",
+   "n_1d": 7,
+   "pace": 10.0,
+   "surge": 0.7,
+   "tone": 0.286
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "AR",
+   "group": "theme",
+   "n_1d": 7,
+   "pace": 9.17,
+   "surge": 0.76,
+   "tone": 0.286
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "ARGX",
+   "group": "theme",
+   "n_1d": 1,
+   "pace": 3.67,
+   "surge": 0.27,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "ARQQ",
+   "group": "theme",
+   "n_1d": 1,
+   "pace": 3.0,
+   "surge": 0.33,
+   "tone": -1.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "ARRY",
+   "group": "theme",
+   "n_1d": 0,
+   "pace": 3.33,
+   "surge": 0.0,
+   "tone": null
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "ASTS",
+   "group": "theme",
+   "n_1d": 3,
+   "pace": 16.17,
+   "surge": 0.19,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "ATI",
+   "group": "theme",
+   "n_1d": 7,
+   "pace": 5.83,
+   "surge": 1.2,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "AU",
+   "group": "theme",
+   "n_1d": 3,
+   "pace": 9.5,
+   "surge": 0.32,
+   "tone": -0.333
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "AVAV",
+   "group": "theme",
+   "n_1d": 2,
+   "pace": 11.67,
+   "surge": 0.17,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "AVGO",
+   "group": "theme",
+   "n_1d": 32,
+   "pace": 11.33,
+   "surge": 2.82,
+   "tone": 0.156
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "AXTI",
+   "group": "theme",
+   "n_1d": 7,
+   "pace": 15.33,
+   "surge": 0.46,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "AXTQ",
+   "group": "theme",
+   "n_1d": 1,
+   "pace": 3.33,
+   "surge": 0.3,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "B",
+   "group": "theme",
+   "n_1d": 14,
+   "pace": 14.33,
+   "surge": 0.98,
+   "tone": 0.071
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "BBY",
+   "group": "theme",
+   "n_1d": 8,
+   "pace": 12.33,
+   "surge": 0.65,
+   "tone": 0.25
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "BE",
+   "group": "theme",
+   "n_1d": 20,
+   "pace": 11.67,
+   "surge": 1.71,
+   "tone": 0.05
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "BEAM",
+   "group": "theme",
+   "n_1d": 7,
+   "pace": 7.5,
+   "surge": 0.93,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "BIIB",
+   "group": "theme",
+   "n_1d": 11,
+   "pace": 12.17,
+   "surge": 0.9,
+   "tone": 0.091
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "BJ",
+   "group": "theme",
+   "n_1d": 6,
+   "pace": 7.0,
+   "surge": 0.86,
+   "tone": 0.167
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "BKR",
+   "group": "theme",
+   "n_1d": 1,
+   "pace": 8.0,
+   "surge": 0.12,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "BLDR",
+   "group": "theme",
+   "n_1d": 1,
+   "pace": 5.17,
+   "surge": 0.19,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "BMNZ",
+   "group": "theme",
+   "n_1d": 0,
+   "pace": 0.33,
+   "surge": 0.0,
+   "tone": null
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "BMRN",
+   "group": "theme",
+   "n_1d": 3,
+   "pace": 1.0,
+   "surge": 3.0,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "BOKF",
+   "group": "theme",
+   "n_1d": 1,
+   "pace": 1.83,
+   "surge": 0.55,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "BRVE",
+   "group": "theme",
+   "n_1d": 2,
+   "pace": 2.5,
+   "surge": 0.8,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "BTDR",
+   "group": "theme",
+   "n_1d": 6,
+   "pace": 5.0,
+   "surge": 1.2,
+   "tone": 0.167
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "BURL",
+   "group": "theme",
+   "n_1d": 5,
+   "pace": 2.83,
+   "surge": 1.76,
+   "tone": 0.4
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "BWXT",
+   "group": "theme",
+   "n_1d": 5,
+   "pace": 6.0,
+   "surge": 0.83,
+   "tone": 0.6
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CAH",
+   "group": "theme",
+   "n_1d": 4,
+   "pace": 5.33,
+   "surge": 0.75,
+   "tone": 0.25
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CCJ",
+   "group": "theme",
+   "n_1d": 11,
+   "pace": 14.83,
+   "surge": 0.74,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CEG",
+   "group": "theme",
+   "n_1d": 8,
+   "pace": 14.83,
+   "surge": 0.54,
+   "tone": -0.25
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CFG",
+   "group": "theme",
+   "n_1d": 6,
+   "pace": 5.33,
+   "surge": 1.12,
+   "tone": 0.167
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CHWY",
+   "group": "theme",
+   "n_1d": 6,
+   "pace": 15.67,
+   "surge": 0.38,
+   "tone": 0.167
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CIEN",
+   "group": "theme",
+   "n_1d": 9,
+   "pace": 15.17,
+   "surge": 0.59,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CIFR",
+   "group": "theme",
+   "n_1d": 14,
+   "pace": 13.0,
+   "surge": 1.08,
+   "tone": 0.071
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CLSK",
+   "group": "theme",
+   "n_1d": 5,
+   "pace": 15.17,
+   "surge": 0.33,
+   "tone": 0.2
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CMA",
+   "group": "theme",
+   "n_1d": 4,
+   "pace": 8.0,
+   "surge": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "COHR",
+   "group": "theme",
+   "n_1d": 4,
+   "pace": 16.0,
+   "surge": 0.25,
+   "tone": 0.5
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "COIN",
+   "group": "theme",
+   "n_1d": 15,
+   "pace": 14.17,
+   "surge": 1.06,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "COP",
+   "group": "theme",
+   "n_1d": 6,
+   "pace": 11.33,
+   "surge": 0.53,
+   "tone": -0.167
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "COR",
+   "group": "theme",
+   "n_1d": 4,
+   "pace": 5.67,
+   "surge": 0.71,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CORZ",
+   "group": "theme",
+   "n_1d": 1,
+   "pace": 3.5,
+   "surge": 0.29,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "COST",
+   "group": "theme",
+   "n_1d": 11,
+   "pace": 8.5,
+   "surge": 1.29,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CRDO",
+   "group": "theme",
+   "n_1d": 12,
+   "pace": 14.67,
+   "surge": 0.82,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CRM",
+   "group": "theme",
+   "n_1d": 16,
+   "pace": 14.0,
+   "surge": 1.14,
+   "tone": 0.062
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CROX",
+   "group": "theme",
+   "n_1d": 3,
+   "pace": 6.67,
+   "surge": 0.45,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CRS",
+   "group": "theme",
+   "n_1d": 1,
+   "pace": 7.5,
+   "surge": 0.13,
+   "tone": 1.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CRSP",
+   "group": "theme",
+   "n_1d": 1,
+   "pace": 3.17,
+   "surge": 0.32,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CRWD",
+   "group": "theme",
+   "n_1d": 11,
+   "pace": 14.83,
+   "surge": 0.74,
+   "tone": 0.273
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CRWV",
+   "group": "theme",
+   "n_1d": 15,
+   "pace": 14.17,
+   "surge": 1.06,
+   "tone": 0.267
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CTRA",
+   "group": "theme",
+   "n_1d": 0,
+   "pace": 0.33,
+   "surge": 0.0,
+   "tone": null
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CVS",
+   "group": "theme",
+   "n_1d": 11,
+   "pace": 14.83,
+   "surge": 0.74,
+   "tone": 0.091
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CVX",
+   "group": "theme",
+   "n_1d": 14,
+   "pace": 14.33,
+   "surge": 0.98,
+   "tone": 0.143
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CW",
+   "group": "theme",
+   "n_1d": 2,
+   "pace": 5.0,
+   "surge": 0.4,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CWVX",
+   "group": "theme",
+   "n_1d": 0,
+   "pace": 0.67,
+   "surge": 0.0,
+   "tone": null
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "DAC",
+   "group": "theme",
+   "n_1d": 3,
+   "pace": 7.17,
+   "surge": 0.42,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "DAL",
+   "group": "theme",
+   "n_1d": 3,
+   "pace": 11.83,
+   "surge": 0.25,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "DAMD",
+   "group": "theme",
+   "n_1d": 0,
+   "pace": 0.0,
+   "surge": 0.0,
+   "tone": null
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "TKR",
+   "group": "control",
+   "n_1d": 4,
+   "pace": 2.67,
+   "surge": 1.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "WHR",
+   "group": "control",
+   "n_1d": 2,
+   "pace": 7.33,
+   "surge": 0.27,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "HXL",
+   "group": "control",
+   "n_1d": 1,
+   "pace": 1.17,
+   "surge": 0.86,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "ESI",
+   "group": "control",
+   "n_1d": 5,
+   "pace": 4.0,
+   "surge": 1.25,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "RYN",
+   "group": "control",
+   "n_1d": 1,
+   "pace": 1.33,
+   "surge": 0.75,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "FPS",
+   "group": "control",
+   "n_1d": 4,
+   "pace": 6.5,
+   "surge": 0.62,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "HSIC",
+   "group": "control",
+   "n_1d": 0,
+   "pace": 0.83,
+   "surge": 0.0,
+   "tone": null
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "MP",
+   "group": "control",
+   "n_1d": 16,
+   "pace": 14.0,
+   "surge": 1.14,
+   "tone": 0.125
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "ADPT",
+   "group": "control",
+   "n_1d": 4,
+   "pace": 1.83,
+   "surge": 2.18,
+   "tone": 0.25
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CHE",
+   "group": "control",
+   "n_1d": 6,
+   "pace": 7.67,
+   "surge": 0.78,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "ISRG",
+   "group": "control",
+   "n_1d": 8,
+   "pace": 15.33,
+   "surge": 0.52,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "SHEL",
+   "group": "control",
+   "n_1d": 8,
+   "pace": 15.33,
+   "surge": 0.52,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "JBS",
+   "group": "control",
+   "n_1d": 5,
+   "pace": 6.0,
+   "surge": 0.83,
+   "tone": 0.2
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "DXCM",
+   "group": "control",
+   "n_1d": 1,
+   "pace": 9.83,
+   "surge": 0.1,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "TM",
+   "group": "control",
+   "n_1d": 9,
+   "pace": 9.17,
+   "surge": 0.98,
+   "tone": -0.111
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "PODD",
+   "group": "control",
+   "n_1d": 4,
+   "pace": 11.5,
+   "surge": 0.35,
+   "tone": 0.25
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "SAIL",
+   "group": "control",
+   "n_1d": 2,
+   "pace": 7.83,
+   "surge": 0.26,
+   "tone": 0.5
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "MFC",
+   "group": "control",
+   "n_1d": 6,
+   "pace": 5.33,
+   "surge": 1.12,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "POR",
+   "group": "control",
+   "n_1d": 4,
+   "pace": 3.5,
+   "surge": 1.14,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "YOU",
+   "group": "control",
+   "n_1d": 12,
+   "pace": 14.67,
+   "surge": 0.82,
+   "tone": 0.167
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "DINO",
+   "group": "control",
+   "n_1d": 3,
+   "pace": 6.5,
+   "surge": 0.46,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CTRE",
+   "group": "control",
+   "n_1d": 1,
+   "pace": 1.83,
+   "surge": 0.55,
+   "tone": 1.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "GMED",
+   "group": "control",
+   "n_1d": 1,
+   "pace": 2.0,
+   "surge": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "MC",
+   "group": "control",
+   "n_1d": 9,
+   "pace": 7.0,
+   "surge": 1.29,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "APG",
+   "group": "control",
+   "n_1d": 7,
+   "pace": 7.83,
+   "surge": 0.89,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "SOLS",
+   "group": "control",
+   "n_1d": 8,
+   "pace": 3.33,
+   "surge": 2.4,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "OTIS",
+   "group": "control",
+   "n_1d": 2,
+   "pace": 8.33,
+   "surge": 0.24,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "PFG",
+   "group": "control",
+   "n_1d": 4,
+   "pace": 5.17,
+   "surge": 0.77,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "PCOR",
+   "group": "control",
+   "n_1d": 1,
+   "pace": 1.83,
+   "surge": 0.55,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CAKE",
+   "group": "control",
+   "n_1d": 3,
+   "pace": 9.17,
+   "surge": 0.33,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "STWD",
+   "group": "control",
+   "n_1d": 3,
+   "pace": 8.33,
+   "surge": 0.36,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "IOT",
+   "group": "control",
+   "n_1d": 5,
+   "pace": 13.17,
+   "surge": 0.38,
+   "tone": 0.2
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "CMI",
+   "group": "control",
+   "n_1d": 7,
+   "pace": 15.5,
+   "surge": 0.45,
+   "tone": 0.286
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "PPL",
+   "group": "control",
+   "n_1d": 12,
+   "pace": 6.5,
+   "surge": 1.85,
+   "tone": -0.083
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "FLG",
+   "group": "control",
+   "n_1d": 4,
+   "pace": 3.33,
+   "surge": 1.2,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "SSD",
+   "group": "control",
+   "n_1d": 5,
+   "pace": 8.33,
+   "surge": 0.6,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "TROW",
+   "group": "control",
+   "n_1d": 2,
+   "pace": 2.83,
+   "surge": 0.71,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "PLNT",
+   "group": "control",
+   "n_1d": 2,
+   "pace": 2.67,
+   "surge": 0.75,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "VSXY",
+   "group": "control",
+   "n_1d": 1,
+   "pace": 1.5,
+   "surge": 0.67,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "GE",
+   "group": "control",
+   "n_1d": 10,
+   "pace": 15.0,
+   "surge": 0.67,
+   "tone": 0.2
   }
  ]
 }

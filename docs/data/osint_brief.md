@@ -1,8 +1,8 @@
-# OSINT brief — 2026-12-24
+# OSINT brief — 2026-12-25
 
 **OSINT: 5 companies with new signals**
 
-ETON -1: Heavy discretionary insider selling: $18,700,029 outside 10b5-1 plans, 3 seller(s) | BAH +1: Federal awards spike: $5,385M in 30 days vs $629M/month pace; largest from General Services Administration (name match is loose) | LIFE -1: StockTwits crowd sour: 44% bullish of 9 tagged posts | ADT +0: 8-K: other event | CBOE +0: Securities and Exchange Commission: The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS
+ETON -1: Heavy discretionary insider selling: $18,700,029 outside 10b5-1 plans, 3 seller(s) | BAH +1: Federal awards spike: $5,394M in 30 days vs $629M/month pace; largest from General Services Administration (name match is loose) | BIP -1: Short-volume spike: 80% of volume vs 54% 20-day average (z +2.2) | LIFE -1: StockTwits crowd sour: 44% bullish of 9 tagged posts | ADT +0: 8-K: other event
 
 ## ETON · score -1 · holding
 
@@ -10,11 +10,16 @@ ETON -1: Heavy discretionary insider selling: $18,700,029 outside 10b5-1 plans, 
 
 ## BAH · score +1 · candidate
 
-- 2026-12-24 **usaspending** Federal awards spike: $5,385M in 30 days vs $629M/month pace; largest from General Services Administration (name match is loose)
+- 2026-12-25 **usaspending** Federal awards spike: $5,394M in 30 days vs $629M/month pace; largest from General Services Administration (name match is loose)
+- 2026-12-25 **finra** Short volume collapsed: 23% vs 67% average (z -6.5)
+
+## BIP · score -1 · candidate
+
+- 2026-12-25 **finra** Short-volume spike: 80% of volume vs 54% 20-day average (z +2.2)
 
 ## LIFE · score -1 · candidate
 
-- 2026-12-24 **stocktwits** StockTwits crowd sour: 44% bullish of 9 tagged posts
+- 2026-12-25 **stocktwits** StockTwits crowd sour: 44% bullish of 9 tagged posts
 
 ## ADT · score +0 · candidate
 
@@ -24,14 +29,18 @@ ETON -1: Heavy discretionary insider selling: $18,700,029 outside 10b5-1 plans, 
 
 - 2026-12-23 **federal_register** Securities and Exchange Commission: The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS ([link](https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms))
 
-## DHT · score +0 · candidate
-
-- 2026-12-24 **news** News surge: 15 headlines in 24h vs 3.0/day, 8 outlets, tone +0.00
-- 2026-12-24 **finra** Short volume collapsed: 36% vs 54% average (z -2.3)
-
 ## FRO · score +0 · candidate
 
 - 2026-12-23 **federal_register** Transportation Department, Federal Railroad Administration: Passenger Equipment Safety Standards; Standards for High-Speed Trainsets ([link](https://www.federalregister.gov/documents/2026/12/23/2026-26135/passenger-equipment-safety-standards-standards-for-high-speed-trainsets))
 - 2026-12-23 **federal_register** Commerce Department, International Trade Administration: Frozen Warmwater Shrimp From India: Preliminary Results and Intent To Rescind, in Part, of Countervailing Duty Administrative Review; 2024-2025 ([link](https://www.federalregister.gov/documents/2026/12/23/2026-26091/frozen-warmwater-shrimp-from-india-preliminary-results-and-intent-to-rescind-in-part-of))
 
-_No new signals: BLZE, CTLP, DG, HLT, KVYO, MO, REAL, SLAB, TTAN, VCEL, WK, BIP, ECO, INSW, LNG, MRNA, RELY, RXO, SEZL, XMTR_
+## TRGP · score +0 · candidate
+
+- 2026-12-25 **finra** Short-volume spike: 87% of volume vs 61% 20-day average (z +2.5)
+- 2026-12-21 **sec** 8-K: MATERIAL AGREEMENT signed; new debt ([link](https://www.sec.gov/Archives/edgar/data/1389170/000119312526503758/d160598d8k.htm))
+
+## VVV · score +0 · candidate
+
+- 2026-12-25 **finra** Short volume collapsed: 15% vs 52% average (z -3.5)
+
+_No new signals: BLZE, CTLP, DG, HLT, KVYO, MO, REAL, SLAB, TTAN, VCEL, WK, DHT, ECO, INSW, LNG, RELY, RXO, XMTR_

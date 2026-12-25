@@ -1,0 +1,30 @@
+{
+  "agent": "thesis_strategy",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T22:38:32+00:00",
+  "status": "amber",
+  "headline": "Holiday eval with no new session: tournament unchanged and nothing near a streak, while the live account's lag to SPY since the sma200_exit rules widened to 0.4pt (-2.7% vs -2.3%) at -10.7% drawdown.",
+  "calls": [
+    {
+      "subject": "challenger:spy3",
+      "direction": "neutral",
+      "horizon_days": 20,
+      "confidence": "low",
+      "evidence": [
+        "eval_latest.json:tournament.challengers.spy3.gates",
+        "eval_latest.json:tournament.challengers.spy3.second_half",
+        "eval_latest.json:tournament.challengers.spy3.forward"
+      ],
+      "why": "best PF/drawdown balance (1.53, -17.4%) but second half trails the champion (1.38 vs 1.52) and forward has 0 trades, so a 5-eval streak within 20 days is unlikely."
+    }
+  ],
+  "notes": [
+    "No change to challengers.json: no 10-straight PF-gate miss of 0.3+ (largest spy1 0.25); no errors; list full at 11; no untested weakness with 10+ trades.",
+    "Eval ran on a market holiday: backtest figures identical to 12-24 and forward trading-day counts did not advance (32/31/27).",
+    "Live: 0 closed; 1 closed trade under sma200_exit; 11 open. Last 20 PF 0.26; 30d 9 trades PF 0.33. Account $104,156 (-$240 vs 12-24 on a closed day: a re-mark), drawdown -10.7%, the only alert.",
+    "Account vs SPY: since 2026-11-12 -2.7% vs -2.3% (lag 0.4pt, was 0.2pt; rollback_watch not watching); 30d -1.9% vs +3.3%.",
+    "Tracking: live -1.9% vs backtest +0.15% (30d); same-window and matched-trade comparisons still point to period/rules, not execution. Stop fills clean (median -0.07%, worst MAR -0.76%, 0 gapped >2%).",
+    "Crossovers vs champion: death_cross_exit PF 1.38 / DD -18.0% (effective copy); sma50_exit PF 1.38 / DD -17.8%; golden20 PF 1.72 on 73 trades, 0.66 ex-best-5. Per-challenger 3-day close share still not reported (live: 27 of 105, 0% won).",
+    "Theses: 5 active, last validated 2026-12-19 (6 days; re-check due by 2026-12-27); macro_brief 2026-12-19 clean. No proposal or rollback PR needed."
+  ]
+}

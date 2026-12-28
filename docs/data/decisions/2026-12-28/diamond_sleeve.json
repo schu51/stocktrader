@@ -1,0 +1,184 @@
+[
+ {
+  "at": "2026-12-28T15:31:06+00:00",
+  "job": "diamond_sleeve",
+  "kind": "buy",
+  "symbol": "BB",
+  "output": {
+   "request": {
+    "symbol": "BB",
+    "qty": "211",
+    "side": "buy",
+    "type": "limit",
+    "time_in_force": "day",
+    "limit_price": "13.15",
+    "client_order_id": "dmd-BB-20261228153106"
+   },
+   "order_id": "ce3bdc15-9a08-45fa-bdd4-31a48244063e",
+   "status": "pending_new",
+   "error": null
+  },
+  "why": {
+   "reason": "diamond list pick",
+   "rule": "sleeve_buy",
+   "facts": {
+    "shares": 211,
+    "limit_price": 13.15,
+    "judgment": 11.0,
+    "judgment_rank": 10,
+    "name": "BLACKBERRY Ltd",
+    "setup": {
+     "setup": false,
+     "near_high": true,
+     "tight": false,
+     "breakout": false
+    }
+   }
+  },
+  "rule_version": {
+   "code": "7de70b0",
+   "rules": "sma200_exit",
+   "gates": [
+    "atr_stop",
+    "ma50_room"
+   ],
+   "weights": 3
+  },
+  "inputs": {
+   "screener.json": {
+    "at": "2026-12-28T14:16:03.895310",
+    "sha": "2bbd1d17bf27"
+   },
+   "latest.json": {
+    "at": "2026-12-28T15:01:20.905071",
+    "sha": "1c4f95a26688"
+   },
+   "trades.json": {
+    "at": null,
+    "sha": "36ab5d58004d"
+   },
+   "experiments.json": {
+    "at": "2026-12-26T13:16:39.698521",
+    "sha": "e3c0663d4cad"
+   },
+   "theses.json": {
+    "at": "2026-12-26T14:25:44.274550",
+    "sha": "e397e1e9f2b8"
+   },
+   "weights.json": {
+    "at": null,
+    "sha": "7b16bf1c6a04"
+   },
+   "universe.json": {
+    "at": "2026-12-26T12:01:28+00:00",
+    "sha": "4443d0695497"
+   },
+   "premarket.json": {
+    "at": "2026-12-28T06:01:23.609950-08:00",
+    "sha": "3f61c8c2bfd6"
+   },
+   "sma50_cache.json": {
+    "at": "2026-12-28",
+    "sha": "6a956225a094"
+   },
+   "osint_latest.json": {
+    "at": "2026-12-28T13:04:56+00:00",
+    "sha": "dd395a1e7ebc"
+   },
+   "options_sentiment.json": {
+    "at": "2026-12-25T21:17:10+00:00",
+    "sha": "c53519cef886"
+   },
+   "big_movers.json": {
+    "at": "2026-12-25T21:31:13+00:00",
+    "sha": "898fa43b213f"
+   }
+  }
+ },
+ {
+  "at": "2026-12-28T15:31:11+00:00",
+  "job": "diamond_sleeve",
+  "kind": "stop",
+  "symbol": "BB",
+  "output": {
+   "request": {
+    "symbol": "BB",
+    "qty": "211",
+    "side": "sell",
+    "type": "stop",
+    "time_in_force": "gtc",
+    "stop_price": "9.86"
+   },
+   "order_id": "dcd2bd6c-cd85-449c-9155-eab0727dec6e",
+   "status": "pending_new",
+   "error": null
+  },
+  "why": {
+   "reason": "missing stop placed (sleeve disaster stop \u2192 25% below entry)",
+   "rule": "stop_placement",
+   "facts": {
+    "stop_price": 9.86,
+    "qty": 211
+   }
+  },
+  "rule_version": {
+   "code": "7de70b0",
+   "rules": "sma200_exit",
+   "gates": [
+    "atr_stop",
+    "ma50_room"
+   ],
+   "weights": 3
+  },
+  "inputs": {
+   "screener.json": {
+    "at": "2026-12-28T14:16:03.895310",
+    "sha": "2bbd1d17bf27"
+   },
+   "latest.json": {
+    "at": "2026-12-28T15:01:20.905071",
+    "sha": "1c4f95a26688"
+   },
+   "trades.json": {
+    "at": null,
+    "sha": "36ab5d58004d"
+   },
+   "experiments.json": {
+    "at": "2026-12-26T13:16:39.698521",
+    "sha": "e3c0663d4cad"
+   },
+   "theses.json": {
+    "at": "2026-12-26T14:25:44.274550",
+    "sha": "e397e1e9f2b8"
+   },
+   "weights.json": {
+    "at": null,
+    "sha": "7b16bf1c6a04"
+   },
+   "universe.json": {
+    "at": "2026-12-26T12:01:28+00:00",
+    "sha": "4443d0695497"
+   },
+   "premarket.json": {
+    "at": "2026-12-28T06:01:23.609950-08:00",
+    "sha": "3f61c8c2bfd6"
+   },
+   "sma50_cache.json": {
+    "at": "2026-12-28",
+    "sha": "6a956225a094"
+   },
+   "osint_latest.json": {
+    "at": "2026-12-28T13:04:56+00:00",
+    "sha": "dd395a1e7ebc"
+   },
+   "options_sentiment.json": {
+    "at": "2026-12-25T21:17:10+00:00",
+    "sha": "c53519cef886"
+   },
+   "big_movers.json": {
+    "at": "2026-12-25T21:31:13+00:00",
+    "sha": "898fa43b213f"
+   }
+  }
+ }
+]

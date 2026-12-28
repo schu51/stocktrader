@@ -1,108 +1,191 @@
 {
- "date": "2026-12-24",
- "generated_at": "2026-12-25T21:31:13+00:00",
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T21:38:00+00:00",
  "threshold": 0.2,
- "today": [
-  {
-   "symbol": "XIFR",
-   "date": "2026-12-24",
-   "ret": 0.9564,
-   "gap": 0.9691,
-   "in_universe": false,
-   "sector": "other",
-   "themes": [],
-   "pre": {
-    "rs_rank": 4,
-    "ret_1m": -0.147,
-    "ret_3m": -0.474,
-    "dist_52w_high": -0.584,
-    "trend_up": false,
-    "momentum_gate": false,
-    "vol_surge": 5.34,
-    "theme_heat": null,
-    "news_before": {
-     "n_7d": 8,
-     "tone": -0.125
-    }
-   },
-   "catalyst": "mna",
-   "catalyst_rule": "mna",
-   "evidence": [
-    "Why Is XPLR Infrastructure (XIFR) Stock Up in Premarket Trading Today? Ares Buyout",
-    "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash"
-   ],
-   "why": "XPLR Infrastructure (NextEra's former yieldco) nearly doubled after agreeing to be taken private by Ares at $11 per unit.",
-   "lesson": "Little a momentum bot could use: RS rank 4, 58% below its 52-week high and failing the momentum gate; the only hint was volume 5.3x normal the day before, which on its own (volume_surge lift 2.6) is not tradeable."
-  }
- ],
+ "today": [],
  "watch": [
+  {
+   "symbol": "ASST",
+   "pattern": "earnings_far_from_high",
+   "why": "earnings due, 40%+ below the 52-week high",
+   "hit_rate": 0.03307,
+   "lift": 26.61,
+   "earnings_expected": "2027-01-04",
+   "sector": "financials",
+   "ret_1m": -0.198,
+   "rs_rank": 39,
+   "earnings_source": "estimate"
+  },
+  {
+   "symbol": "APO",
+   "pattern": "earnings",
+   "why": "earnings report due",
+   "hit_rate": 0.01544,
+   "lift": 12.42,
+   "earnings_expected": "2027-01-01",
+   "sector": "financials",
+   "ret_1m": -0.021,
+   "rs_rank": 21,
+   "earnings_source": "estimate"
+  },
   {
    "symbol": "AYI",
    "pattern": "earnings",
    "why": "earnings report due",
-   "hit_rate": 0.01561,
-   "lift": 12.66,
+   "hit_rate": 0.01544,
+   "lift": 12.42,
    "earnings_expected": "2026-12-31",
    "sector": "industrials",
-   "ret_1m": -0.013,
-   "rs_rank": 27,
+   "ret_1m": -0.001,
+   "rs_rank": 33,
    "earnings_source": "estimate"
   },
   {
    "symbol": "CAG",
    "pattern": "earnings",
    "why": "earnings report due",
-   "hit_rate": 0.01561,
-   "lift": 12.66,
+   "hit_rate": 0.01544,
+   "lift": 12.42,
    "earnings_expected": "2026-12-30",
    "sector": "consumer_defensive",
-   "ret_1m": -0.103,
-   "rs_rank": 19,
+   "ret_1m": -0.123,
+   "rs_rank": 21,
    "earnings_source": "estimate"
   },
   {
    "symbol": "CALM",
    "pattern": "earnings",
    "why": "earnings report due",
-   "hit_rate": 0.01561,
-   "lift": 12.66,
+   "hit_rate": 0.01544,
+   "lift": 12.42,
    "earnings_expected": "2026-12-30",
    "sector": "consumer_defensive",
-   "ret_1m": -0.067,
-   "rs_rank": 15,
+   "ret_1m": -0.074,
+   "rs_rank": 14,
    "earnings_source": "estimate"
   },
   {
-   "symbol": "JEF",
+   "symbol": "MCHP",
    "pattern": "earnings",
    "why": "earnings report due",
-   "hit_rate": 0.01561,
-   "lift": 12.66,
-   "earnings_expected": "2026-12-28",
-   "sector": "financials",
-   "ret_1m": 0.022,
-   "rs_rank": 12,
+   "hit_rate": 0.01544,
+   "lift": 12.42,
+   "earnings_expected": "2027-01-04",
+   "sector": "technology",
+   "ret_1m": 0.18,
+   "rs_rank": 36,
    "earnings_source": "estimate"
   },
   {
    "symbol": "MKC",
    "pattern": "earnings",
    "why": "earnings report due",
-   "hit_rate": 0.01561,
-   "lift": 12.66,
+   "hit_rate": 0.01544,
+   "lift": 12.42,
    "earnings_expected": "2026-12-31",
    "sector": "consumer_defensive",
-   "ret_1m": -0.019,
-   "rs_rank": 15,
+   "ret_1m": -0.023,
+   "rs_rank": 16,
+   "earnings_source": "estimate"
+  },
+  {
+   "symbol": "NEE",
+   "pattern": "earnings",
+   "why": "earnings report due",
+   "hit_rate": 0.01544,
+   "lift": 12.42,
+   "earnings_expected": "2027-01-01",
+   "sector": "utilities",
+   "ret_1m": -0.008,
+   "rs_rank": 53,
+   "earnings_source": "estimate"
+  },
+  {
+   "symbol": "PTEN",
+   "pattern": "earnings",
+   "why": "earnings report due",
+   "hit_rate": 0.01544,
+   "lift": 12.42,
+   "earnings_expected": "2027-01-04",
+   "sector": "energy",
+   "ret_1m": 0.13,
+   "rs_rank": 93,
+   "earnings_source": "estimate"
+  },
+  {
+   "symbol": "SATS",
+   "pattern": "earnings",
+   "why": "earnings report due",
+   "hit_rate": 0.01544,
+   "lift": 12.42,
+   "earnings_expected": "2027-01-04",
+   "sector": "other",
+   "ret_1m": -0.051,
+   "rs_rank": null,
+   "earnings_source": "estimate"
+  },
+  {
+   "symbol": "TSLA",
+   "pattern": "earnings",
+   "why": "earnings report due",
+   "hit_rate": 0.01544,
+   "lift": 12.42,
+   "earnings_expected": "2027-01-01",
+   "sector": "consumer_cyclical",
+   "ret_1m": 0.015,
+   "rs_rank": 25,
+   "earnings_source": "estimate"
+  },
+  {
+   "symbol": "WEC",
+   "pattern": "earnings",
+   "why": "earnings report due",
+   "hit_rate": 0.01544,
+   "lift": 12.42,
+   "earnings_expected": "2027-01-04",
+   "sector": "utilities",
+   "ret_1m": -0.01,
+   "rs_rank": 65,
    "earnings_source": "estimate"
   }
  ],
- "watch_scored_today": [],
+ "watch_scored_today": [
+  {
+   "symbol": "AYI",
+   "pattern": "earnings",
+   "ret": 0.0104,
+   "hit": false
+  },
+  {
+   "symbol": "CAG",
+   "pattern": "earnings",
+   "ret": 0.0163,
+   "hit": false
+  },
+  {
+   "symbol": "CALM",
+   "pattern": "earnings",
+   "ret": -0.0076,
+   "hit": false
+  },
+  {
+   "symbol": "JEF",
+   "pattern": "earnings",
+   "ret": 0.0007,
+   "hit": false
+  },
+  {
+   "symbol": "MKC",
+   "pattern": "earnings",
+   "ret": 0.0126,
+   "hit": false
+  }
+ ],
  "watch_record": {
-  "days": 30,
-  "names": 448,
+  "days": 31,
+  "names": 453,
   "hits": 7,
-  "avg_next_day": 0.0005
+  "avg_next_day": 0.0006
  },
  "lessons": {
   "profile_1y": {
@@ -128,9 +211,9 @@
    "earnings_share": 0.27
   },
   "precursors": {
-   "stock_days": 371490,
-   "jumps": 458,
-   "base_rate": 0.00123,
+   "stock_days": 366062,
+   "jumps": 455,
+   "base_rate": 0.00124,
    "patterns": [
     {
      "pattern": "earnings_theme_hot",
@@ -138,7 +221,7 @@
      "days": 145,
      "hits": 5,
      "hit_rate": 0.03448,
-     "lift": 27.97,
+     "lift": 27.74,
      "share_of_all_jumps": 0.011,
      "avg_day_return": -0.0104,
      "watchable": true
@@ -146,76 +229,76 @@
     {
      "pattern": "earnings_far_from_high",
      "description": "earnings due, 40%+ below the 52-week high",
-     "days": 1403,
+     "days": 1391,
      "hits": 46,
-     "hit_rate": 0.03279,
-     "lift": 26.59,
-     "share_of_all_jumps": 0.1,
-     "avg_day_return": 0.0017,
+     "hit_rate": 0.03307,
+     "lift": 26.61,
+     "share_of_all_jumps": 0.101,
+     "avg_day_return": 0.0014,
      "watchable": true
     },
     {
      "pattern": "earnings_beaten_down",
      "description": "earnings due, down 15%+ in a month",
-     "days": 857,
+     "days": 839,
      "hits": 19,
-     "hit_rate": 0.02217,
-     "lift": 17.98,
-     "share_of_all_jumps": 0.041,
-     "avg_day_return": 0.0012,
+     "hit_rate": 0.02265,
+     "lift": 18.22,
+     "share_of_all_jumps": 0.042,
+     "avg_day_return": 0.0013,
      "watchable": true
     },
     {
      "pattern": "earnings_leader",
      "description": "earnings due, passes the momentum gate",
-     "days": 2124,
+     "days": 2096,
      "hits": 43,
-     "hit_rate": 0.02024,
-     "lift": 16.42,
-     "share_of_all_jumps": 0.094,
-     "avg_day_return": 0.0032,
+     "hit_rate": 0.02052,
+     "lift": 16.51,
+     "share_of_all_jumps": 0.095,
+     "avg_day_return": 0.0035,
      "watchable": true
     },
     {
      "pattern": "earnings",
      "description": "earnings report due",
-     "days": 10378,
-     "hits": 162,
-     "hit_rate": 0.01561,
-     "lift": 12.66,
-     "share_of_all_jumps": 0.354,
-     "avg_day_return": 0.0031,
+     "days": 10301,
+     "hits": 159,
+     "hit_rate": 0.01544,
+     "lift": 12.42,
+     "share_of_all_jumps": 0.349,
+     "avg_day_return": 0.0032,
      "watchable": true
     },
     {
      "pattern": "theme_hot",
      "description": "theme peers up 10%+ in a week, no earnings",
-     "days": 3776,
+     "days": 3653,
      "hits": 23,
-     "hit_rate": 0.00609,
-     "lift": 4.94,
-     "share_of_all_jumps": 0.05,
-     "avg_day_return": 0.0015,
+     "hit_rate": 0.0063,
+     "lift": 5.07,
+     "share_of_all_jumps": 0.051,
+     "avg_day_return": 0.0018,
      "watchable": true
     },
     {
      "pattern": "beaten_down",
      "description": "down 15%+ in a month, no earnings",
-     "days": 30435,
+     "days": 29793,
      "hits": 109,
-     "hit_rate": 0.00358,
-     "lift": 2.9,
-     "share_of_all_jumps": 0.238,
-     "avg_day_return": 0.0026,
+     "hit_rate": 0.00366,
+     "lift": 2.94,
+     "share_of_all_jumps": 0.24,
+     "avg_day_return": 0.0027,
      "watchable": false
     },
     {
      "pattern": "volume_surge",
      "description": "volume 2x+ normal the day before, no earnings",
-     "days": 13062,
+     "days": 12920,
      "hits": 42,
-     "hit_rate": 0.00322,
-     "lift": 2.61,
+     "hit_rate": 0.00325,
+     "lift": 2.62,
      "share_of_all_jumps": 0.092,
      "avg_day_return": 0.0033,
      "watchable": false
@@ -223,83 +306,83 @@
     {
      "pattern": "momentum_leader",
      "description": "passes the momentum gate, no earnings",
-     "days": 73520,
+     "days": 72330,
      "hits": 64,
-     "hit_rate": 0.00087,
+     "hit_rate": 0.00088,
      "lift": 0.71,
-     "share_of_all_jumps": 0.14,
+     "share_of_all_jumps": 0.141,
      "avg_day_return": 0.0006,
      "watchable": false
     }
    ]
   },
   "news_precursors": {
-   "rows": 3325,
-   "base_rate": 0.00541,
+   "rows": 3442,
+   "base_rate": 0.00523,
    "control_base_rate": 0.0,
    "patterns": [
     {
      "pattern": "news_surge",
      "description": "headlines 3x+ their normal pace in the last day",
-     "days": 455,
+     "days": 458,
      "hits": 4,
-     "hit_rate": 0.00879,
-     "lift": 1.62,
+     "hit_rate": 0.00873,
+     "lift": 1.67,
      "avg_next_day": -0.007,
      "watchable": false
     },
     {
      "pattern": "news_positive",
      "description": "last day's headlines lean positive",
-     "days": 962,
+     "days": 994,
      "hits": 1,
-     "hit_rate": 0.00104,
+     "hit_rate": 0.00101,
      "lift": 0.19,
-     "avg_next_day": -0.0059,
+     "avg_next_day": -0.0057,
      "watchable": false
     },
     {
      "pattern": "news_surge_positive",
      "description": "headline surge with positive tone",
-     "days": 170,
+     "days": 171,
      "hits": 1,
-     "hit_rate": 0.00588,
-     "lift": 1.09,
-     "avg_next_day": -0.0138,
+     "hit_rate": 0.00585,
+     "lift": 1.12,
+     "avg_next_day": -0.0137,
      "watchable": false
     }
    ]
   },
   "possible_new_themes": [],
   "themes_hot": {
-   "ai_compute": 0.028,
-   "ai_power": 0.024,
-   "memory_storage": 0.018,
-   "quantum": -0.016,
-   "crypto": 0.042,
-   "space": 0.054,
-   "defense_tech": 0.067,
+   "ai_compute": -0.016,
+   "ai_power": 0.004,
+   "memory_storage": 0.002,
+   "quantum": -0.163,
+   "crypto": -0.015,
+   "space": -0.083,
+   "defense_tech": 0.035,
    "obesity_drugs": -0.003,
-   "uranium": 0.053,
-   "software_ai_apps": 0.015,
-   "biotech": -0.026,
-   "regional_banks": 0.026,
-   "oil_gas": 0.067,
-   "homebuilders": -0.016,
-   "rate_sensitive_fintech": 0.03,
-   "retail_consumer": -0.008,
-   "shipping": 0.057,
-   "gold_miners": 0.021,
-   "copper": -0.01,
-   "cybersecurity": 0.078,
-   "pharmacy_distribution": 0.047,
-   "solar": 0.01,
-   "airlines": 0.035,
-   "defense_suppliers": 0.037,
-   "lng_natgas": 0.063,
-   "discount_retail": 0.002,
-   "industrial_distributors": 0.018,
-   "ai_optical": -0.087
+   "uranium": 0.0,
+   "software_ai_apps": -0.004,
+   "biotech": -0.025,
+   "regional_banks": 0.019,
+   "oil_gas": 0.058,
+   "homebuilders": -0.001,
+   "rate_sensitive_fintech": 0.001,
+   "retail_consumer": -0.007,
+   "shipping": 0.039,
+   "gold_miners": 0.016,
+   "copper": -0.012,
+   "cybersecurity": 0.026,
+   "pharmacy_distribution": 0.038,
+   "solar": 0.009,
+   "airlines": 0.006,
+   "defense_suppliers": 0.03,
+   "lng_natgas": 0.013,
+   "discount_retail": 0.008,
+   "industrial_distributors": 0.007,
+   "ai_optical": -0.083
   },
   "after_the_jump": {
    "mna": {
@@ -326,10 +409,10 @@
    "earnings": {
     "events": 63,
     "d5": {
-     "n": 62,
-     "mean": 0.0088,
-     "median": -0.0021,
-     "win": 0.5
+     "n": 63,
+     "mean": 0.0063,
+     "median": -0.0049,
+     "win": 0.49
     },
     "d10": {
      "n": 60,
@@ -407,15 +490,15 @@
    "theme_move": {
     "events": 91,
     "d5": {
-     "n": 88,
-     "mean": -0.0005,
-     "median": -0.0238,
-     "win": 0.45
+     "n": 90,
+     "mean": -0.0092,
+     "median": -0.0265,
+     "win": 0.44
     },
     "d10": {
-     "n": 84,
-     "mean": -0.0439,
-     "median": -0.0801,
+     "n": 85,
+     "mean": -0.048,
+     "median": -0.0803,
      "win": 0.32
     },
     "d20": {
@@ -491,10 +574,10 @@
    "unknown": {
     "events": 21,
     "d5": {
-     "n": 20,
-     "mean": -0.0696,
-     "median": 0.033,
-     "win": 0.55
+     "n": 21,
+     "mean": -0.0789,
+     "median": 0.031,
+     "win": 0.52
     },
     "d10": {
      "n": 19,
@@ -503,30 +586,30 @@
      "win": 0.37
     },
     "d20": {
-     "n": 16,
-     "mean": -0.0496,
-     "median": -0.0155,
-     "win": 0.31
+     "n": 17,
+     "mean": -0.0782,
+     "median": -0.0259,
+     "win": 0.29
     }
    },
    "all": {
     "events": 228,
     "d5": {
-     "n": 222,
-     "mean": -0.0136,
-     "median": -0.0081,
-     "win": 0.49
+     "n": 226,
+     "mean": -0.0186,
+     "median": -0.0125,
+     "win": 0.48
     },
     "d10": {
-     "n": 206,
-     "mean": -0.0439,
-     "median": -0.0391,
+     "n": 207,
+     "mean": -0.0456,
+     "median": -0.04,
      "win": 0.37
     },
     "d20": {
-     "n": 175,
-     "mean": -0.0385,
-     "median": -0.045,
+     "n": 176,
+     "mean": -0.0413,
+     "median": -0.0455,
      "win": 0.43
     }
    }

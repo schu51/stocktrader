@@ -1,0 +1,186 @@
+{
+  "agent": "research_analyst",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T14:23:25+00:00",
+  "status": "amber",
+  "headline": "DG is 4.2% above its stop with a bearish options read (-3) and $3.3M of discretionary insider selling, while CTLP is inactive on Alpaca and cannot be traded; portfolio drawdown is 10.7% (WARNING).",
+  "calls": [
+    {
+      "subject": "DG",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "latest.json:positions.DG.stop_loss",
+        "options_sentiment.json:reads.DG.options_score",
+        "osint_latest.json:companies.DG.detail.insiders_30d",
+        "screener.json:rs_ranks.DG"
+      ],
+      "why": "141.87 vs stop 135.94 (4.2%), options -3 with long-dated OI bearish, 5 insiders sold $3.3M discretionary, RS 50; the likeliest stop-out among holdings."
+    },
+    {
+      "subject": "HLT",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "latest.json:positions.HLT.stop_loss",
+        "options_sentiment.json:reads.HLT.options_score",
+        "screener.json:rs_ranks.HLT"
+      ],
+      "why": "Only 4.3% above its stop (342.76) but options lean bullish (+2) and RS 64; watch the stop, no negative news."
+    },
+    {
+      "subject": "TTAN",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "options_sentiment.json:reads.TTAN.options_score",
+        "osint_latest.json:companies.TTAN.detail.insiders_30d",
+        "screener.json:rs_ranks.TTAN",
+        "latest.json:positions.TTAN.unrealized_pnl_pct"
+      ],
+      "why": "Down 16%, RS 23, options -3 (7% of premium on calls) and $4.8M discretionary insider selling: weak momentum with no offsetting catalyst."
+    },
+    {
+      "subject": "KVYO",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "options_sentiment.json:reads.KVYO.options_score",
+        "screener.json:rs_ranks.KVYO"
+      ],
+      "why": "RS 24 and options -2; laggard, 18% above its stop so no urgency."
+    },
+    {
+      "subject": "WK",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.WK"
+      ],
+      "why": "RS 13, far below the momentum bar; 20% above its stop."
+    },
+    {
+      "subject": "ETON",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies.ETON.detail.insiders_30d",
+        "options_sentiment.json:reads.ETON.options_score"
+      ],
+      "why": "$18.7M discretionary insider selling after a run to near the 52-week high is worth noting, but options lean +1 and the stop is 34% away."
+    },
+    {
+      "subject": "MO",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "options_sentiment.json:reads.MO"
+      ],
+      "why": "Unusual call activity (138k calls vs 3.6k puts, 97% opening); options are context only, and MO sits 5.7% above its stop."
+    },
+    {
+      "subject": "LNG",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "screener.json:candidates.LNG",
+        "options_sentiment.json:reads.LNG",
+        "theses.json:TH-2026-0005"
+      ],
+      "why": "RS 90, thesis B (65) tied to the active LNG-export thesis, modest extension with room to run, options +3: the cleanest A/B entry today."
+    },
+    {
+      "subject": "RXO",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates.RXO",
+        "options_sentiment.json:reads.RXO"
+      ],
+      "why": "RS 98, thesis B (56), fresh tight base, but options -2 (4,014 puts vs 42 calls) argue for a smaller size or waiting for confirmation."
+    },
+    {
+      "subject": "SEZL",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates.SEZL"
+      ],
+      "why": "RS 99 but thesis C (45) and 20% from base; does not pass a SELECTIVE A/B filter."
+    },
+    {
+      "subject": "ECO",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates.ECO",
+        "options_sentiment.json:reads.ECO"
+      ],
+      "why": "RS 98, thesis D, 23% extended; skip."
+    },
+    {
+      "subject": "LIFE",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates.LIFE",
+        "options_sentiment.json:reads.LIFE",
+        "osint_latest.json:companies.LIFE.events"
+      ],
+      "why": "RS 99 with bullish opening calls (+3), but thesis D, 49% extended and the StockTwits crowd is sour: late-entry risk."
+    },
+    {
+      "subject": "BAH",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies.BAH.events",
+        "screener.json:rs_ranks.BAH"
+      ],
+      "why": "Federal awards spike ($5.4B in 30 days vs a $629M/month pace) and short volume collapsed; RS 91, but the awards name match is loose."
+    },
+    {
+      "subject": "TRGP",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies.TRGP.events"
+      ],
+      "why": "Short-volume spike (87% vs 61% average, z +2.5) on a C-grade candidate; a sharp shift but a single-day FINRA read."
+    },
+    {
+      "subject": "JEF",
+      "direction": "bearish",
+      "horizon_days": 1,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:catalyst_watch",
+        "options_sentiment.json:reads.JEF"
+      ],
+      "why": "Catalyst watch only: earnings est. today with options -2 (1% of premium on calls); RS 12, not a trade."
+    }
+  ],
+  "notes": [
+    "CALL: SELECTIVE \u2014 the regime is bull and premarket says NORMAL, but the portfolio drawdown is 10.7% (WARNING, action_required), AI/crypto names are gapping down (SMCI, APLD, CRWV, ARM, MSTR, COIN), and only LNG/RXO carry B theses, so take A/B thesis entries only.",
+    "Stale inputs: options_sentiment.json is from 2026-12-25, big_movers.json from 2026-12-24 (catalyst watch is that list), theses.json from 2026-12-26, ops_status.json from 2026-12-25 (amber: 13 old failure issues, no red). osint_latest, premarket, screener and latest are from today.",
+    "Screener health: universe_size 1349 (expected ~518, so the universe has grown or the config changed; worth checking), price_source alpaca, data_coverage 99.7%, 50 final candidates.",
+    "CTLP (281 sh, about $3.1k) is flagged 'asset is inactive on Alpaca (delisted or acquired)' and has no stop; OSINT SEC lookup failed too. Needs a manual resolution.",
+    "Catalyst watch (earnings, pattern lift 12.7x, watch-only): JEF 12-28, CAG 12-30 (options +2), CALM 12-30, AYI 12-31, MKC 12-31 (options +3, unusual calls). All have RS below 30.",
+    "Holdings with no RS rank in the screener: BLZE, ETON, REAL, VCEL, CTLP.",
+    "RELY (candidate) shows $1.19M of insider open-market buys by 2 insiders in 30 days, a mild positive, though it is not in the top candidates."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "agent": "thesis_strategy",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T22:38:29+00:00",
+  "status": "amber",
+  "headline": "The 3-year window roll cut the champion's profit factor to 1.29 (from 1.38): risk40 now misses only the PF-gain gate by 0.01 and spy3 only the second half, but nothing is ready to propose and the account still trails SPY by 0.2pt since the sma200_exit rules at -10.6% drawdown.",
+  "calls": [
+    {
+      "subject": "challenger:risk40",
+      "direction": "neutral",
+      "horizon_days": 20,
+      "confidence": "low",
+      "evidence": [
+        "eval_latest.json:tournament.challengers.risk40.gates",
+        "eval_latest.json:tournament.challengers.risk40.profit_factor",
+        "eval_latest.json:tournament.challengers.risk40.forward"
+      ],
+      "why": "passes every backtest gate but PF gain (+0.09 vs +0.10 needed), yet its edge has swung 0.01-0.11 over 10 evals and forward has 0 trades, so a 5-eval streak within 20 days is unlikely."
+    },
+    {
+      "subject": "challenger:spy3",
+      "direction": "neutral",
+      "horizon_days": 20,
+      "confidence": "low",
+      "evidence": [
+        "eval_latest.json:tournament.challengers.spy3.second_half",
+        "eval_latest.json:tournament.challengers.spy3.forward"
+      ],
+      "why": "best PF/drawdown balance (1.48, -17.5%) but second half trails the champion (1.26 vs 1.40) and forward has 0 trades."
+    }
+  ],
+  "notes": [
+    "No change to challengers.json: no 10-straight PF-gate miss of 0.3+ (largest tonight be3 0.24; only spy1 on 12-22 reached 0.3 in the last 10); no errors; list full at 11; no untested weakness with 10+ trades.",
+    "Live: 0 closed; 1 closed trade under sma200_exit; 12 open (was 11). Last 20 PF 0.26; 30d 7 trades PF 0.61. Account $104,181, drawdown -10.6%, the only alert.",
+    "Account vs SPY: since 2026-11-12 -2.7% vs -2.5% (lag 0.2pt, was 0.4pt; 33 trading days; rollback_watch not watching); 30d -1.4% vs +1.7%.",
+    "Tracking: live -1.4% vs backtest +0.07% (30d); same-window and matched-trade comparisons still point to period/rules, not execution. Stop fills clean (median -0.07%, worst MAR -0.76%, 0 gapped >2%).",
+    "Crossovers vs champion: death_cross_exit PF 1.33 (+0.05) / DD -18.0%, fails only PF gain and forward (first real separation from the champion, in the 2025-H1 fold); sma50_exit PF 1.36 / DD -18.0%; golden20 PF 1.74 on 70 trades, 0.59 ex-best-5. Per-challenger 3-day close share still not reported (live: 27 of 105, 0% won).",
+    "Forward: 0 backtest trades since added for every rule set incl. champion (33/32/28 trading days): insufficient sample, not failure.",
+    "Theses: 5 active, re-validated 2026-12-26; macro_brief 2026-12-26 clean. No proposal or rollback PR needed."
+  ]
+}

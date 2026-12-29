@@ -1,0 +1,181 @@
+{
+ "agent": "research_analyst",
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T14:23:47+00:00",
+ "status": "amber",
+ "headline": "Thin day for entries: only LNG and RXO are B-grade setups near their base, and RXO's options are heavily put-skewed; on the book, HLT is 4.4% above its stop and TTAN/DG carry bearish options reads.",
+ "calls": [
+  {
+   "subject": "TTAN",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "medium",
+   "evidence": [
+    "latest.json:positions.TTAN",
+    "screener.json:rs_ranks.TTAN=16",
+    "options_sentiment.json:reads.TTAN.options_score=-2",
+    "osint_latest.json:companies.TTAN.detail.insiders_30d.discretionary_sell_value=4842894"
+   ],
+   "why": "Down 17% from cost with RS 16, bearish long-dated options and $4.8M of discretionary insider selling; a collapse in short volume (z -2.1) is the only offset."
+  },
+  {
+   "subject": "DG",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "options_sentiment.json:reads.DG.options_score=-2",
+    "osint_latest.json:companies.DG.detail.insiders_30d.discretionary_sell_value=4134419",
+    "latest.json:positions.DG.stop_loss=135.94"
+   ],
+   "why": "Options read -2 with bearish long-dated OI, $4.1M of discretionary insider sells, and the price only 5.6% above the stop."
+  },
+  {
+   "subject": "HLT",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "latest.json:positions.HLT.current_price=358.35,stop_loss=342.76",
+    "options_sentiment.json:reads.HLT.options_score=2"
+   ],
+   "why": "Price is 4.4% above the stop, so a normal down day could trigger it, though options lean bullish (+2)."
+  },
+  {
+   "subject": "KVYO",
+   "direction": "bearish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:rs_ranks.KVYO=23",
+    "latest.json:positions.KVYO.unrealized_pnl_pct=-8.4"
+   ],
+   "why": "RS 23 and down 8.4% from cost, with no OSINT or options support."
+  },
+  {
+   "subject": "WK",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "osint_latest.json:companies.WK.events(velocity 2026-12-29)",
+    "screener.json:rs_ranks.WK=14",
+    "osint_latest.json:companies.WK.detail.insiders_30d.discretionary_sell_value=709264"
+   ],
+   "why": "News surged (20 headlines in 24h, tone +0.10) without a clear catalyst, on a name with RS 14 that is down 5.6% from cost; this could go either way."
+  },
+  {
+   "subject": "MO",
+   "direction": "bullish",
+   "horizon_days": 5,
+   "confidence": "medium",
+   "evidence": [
+    "options_sentiment.json:reads.MO.options_score=3,unusual_calls=true",
+    "osint_latest.json:companies.MO.events(short_volume z -4.7)",
+    "screener.json:rs_ranks.MO=80"
+   ],
+   "why": "Calls are 98% of premium and mostly opening, and short volume collapsed (z -4.7), with RS 80."
+  },
+  {
+   "subject": "BB",
+   "direction": "bullish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "osint_latest.json:companies.BB.events(8-K officer/director change)",
+    "osint_latest.json:companies.BB.detail.headlines(FY2027 EPS guidance raise)",
+    "screener.json:rs_ranks.BB=99",
+    "osint_latest.json:companies.BB.detail.insiders_30d.discretionary_sell_value=2614850"
+   ],
+   "why": "RS 99, 3% from the 52-week high, and a headline reports a FY2027 EPS guidance raise (unverified); the 8-K is a routine officer change, and $2.6M of discretionary insider sells tempers the read."
+  },
+  {
+   "subject": "LNG",
+   "direction": "bullish",
+   "horizon_days": 5,
+   "confidence": "medium",
+   "evidence": [
+    "screener.json:candidates.LNG(rs 90, grade B, 13% from base, sector leader)",
+    "options_sentiment.json:reads.LNG.options_score=3,unusual_calls=true",
+    "theses.json:TH-2026-0005"
+   ],
+   "why": "Best candidate: a B-grade sector leader with room to run, unusual opening calls (+3), and it sits inside the active LNG/gas thesis."
+  },
+  {
+   "subject": "RXO",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:candidates.RXO(rs 98, grade B, fresh setup 8% from base, tight base)",
+    "options_sentiment.json:reads.RXO.options_score=-2"
+   ],
+   "why": "Cleanest chart setup on the list (fits TH-2026-0010 freight), but the options read is lopsided: 4,014 puts vs 42 calls. Wait for confirmation."
+  },
+  {
+   "subject": "TRGP",
+   "direction": "bullish",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:candidates.TRGP(rs 89, grade C, 19% from base, sector leader)",
+    "options_sentiment.json:reads.TRGP.options_score=0"
+   ],
+   "why": "An energy sector leader with modest extension, but a C grade keeps it out under a SELECTIVE call."
+  },
+  {
+   "subject": "XMTR",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:candidates.XMTR(rs 97, grade C, 35% extended)"
+   ],
+   "why": "Strong RS, but late-entry risk at 35% extended with a C grade."
+  },
+  {
+   "subject": "LIFE",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "screener.json:candidates.LIFE(rs 99, grade D, 49% extended)",
+    "osint_latest.json:companies.LIFE.score=-1",
+    "options_sentiment.json:reads.LIFE.options_score=3"
+   ],
+   "why": "Bullish calls (+3, 96% opening) conflict with a sour crowd and a news surge with negative tone, on a stock that is 49% extended with a D grade."
+  },
+  {
+   "subject": "RELY",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "osint_latest.json:companies.RELY.events(short-volume spike z +2.3)",
+    "osint_latest.json:companies.RELY.detail.insiders_30d.buy_value=1188955"
+   ],
+   "why": "A short-volume spike conflicts with $1.19M of insider buying on a stock 36% extended."
+  },
+  {
+   "subject": "BAH",
+   "direction": "neutral",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "osint_latest.json:companies.BAH.events(federal awards spike, loose name match)",
+    "screener.json:candidates.BAH(47% extended, grade C)"
+   ],
+   "why": "The $5.4B awards spike rests on a loose name match, and the stock is already 47% extended."
+  }
+ ],
+ "notes": [
+  "CALL: SELECTIVE \u2014 the regime is bull and premarket says NORMAL RUN, but SPY is only just above its 50/200MA (3m -3.0%), AMD/ARM/PODD crossed below their 50MA premarket, and only LNG, RXO (plus premarket's NET/ZS) are B-grade with workable setups; the rest of the top list is C/D and 25-49% extended.",
+  "Freshness: osint_latest, premarket, screener (14:16 UTC) and latest are from today. options_sentiment and big_movers are from 2026-12-28, ops_status is from 2026-12-28 22:31 UTC, and theses is from 2026-12-26.",
+  "Screener health: universe_size 1349 (the expected size is ~518, so the universe has changed or expanded; please confirm this is intended), price_source alpaca, data_coverage 99.7%, 50 final candidates.",
+  "CTLP: latest.json marks it untradable (inactive on Alpaca, delisted or acquired) with no stop, and OSINT's SEC lookup failed; the position ($3.1K) needs manual resolution.",
+  "No holdings appear in premarket gap_alerts. No holding has a negative OSINT score.",
+  "Catalyst watch (watch-only): ASST (earnings_far_from_high, lift 26.6, earnings ~2027-01-04 est.), PTEN (RS 93, earnings ~2027-01-04), and earnings-pattern names CAG/CALM 12-30, AYI/MKC 12-31, APO/NEE/TSLA 01-01, MCHP/SATS/WEC 01-04. All dates are estimates. The 31-day watch record is 7 hits out of 453 names, avg next day +0.06%, so the edge is thin.",
+  "Ops status is amber (not red): 13 failure issues open more than 2 days (Weekly Review, Ops monitor, Daily Eval, Macro Research). No notification sent.",
+  "Options reads are still being measured; treat them as context, not proof."
+ ]
+}

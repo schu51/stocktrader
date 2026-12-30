@@ -1,0 +1,28 @@
+{
+  "agent": "thesis_strategy",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T22:38:44+00:00",
+  "status": "green",
+  "headline": "pullback clears the profit-factor gate for the first time in 10 evals (PF 1.46 vs a 1.45 bar) and risk40 misses it by 0.01, but neither can be promoted: pullback wins only 3 of 6 walk-forward folds and the held-out forward window is still empty for every rule set.",
+  "calls": [
+    {
+      "subject": "challenger:risk40",
+      "direction": "neutral",
+      "horizon_days": 20,
+      "confidence": "low",
+      "evidence": [
+        "eval_latest.json:tournament.challengers.risk40.gates",
+        "eval_latest.json:tournament.challengers.risk40.forward"
+      ],
+      "why": "Passes every backtest gate but the PF gain (by 0.01); the forward gate needs 15 trades and has 0, so no promotion within 20 days."
+    }
+  ],
+  "notes": [
+    "No change to research/challengers.json: no 10-straight PF-gate miss of 0.3+ (only spy1 once, 12-22), no errors, list full at 11, no new weakness backed by 10+ trades.",
+    "Live: last 20 trades PF 0.26, 35% win; drawdown -10.4% (only alert, improved from -10.7%). Since 2026-11-12 account -2.4% vs SPY -3.7% (lead 1.3pt); rollback_watch not triggered.",
+    "Tracking gap -1.2pt (live -1.1% vs backtest +0.08% over 30d); same-window and matched-trade comparisons point to period/rules, not execution. Stops clean (0 gapped >2%).",
+    "spy3 PF 1.58, worst month -8.0% vs -9.5%, fails only second half (1.31 vs 1.41) and forward.",
+    "Crossovers: death_cross_exit back to a copy of the champion (PF 1.34 vs 1.35, same DD); sma50_exit PF 1.39, same DD, lower win rate; golden20 PF 1.99 on only 67 trades, concentrated (0.68 ex-best-5). Per-challenger 3-day close share still not reported by daily_eval.py.",
+    "Theses: 5 active, re-validated 2026-12-26; macro_brief 2026-12-26, no error."
+  ]
+}

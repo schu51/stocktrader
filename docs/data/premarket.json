@@ -1,85 +1,92 @@
 {
-  "generated_at": "2026-12-29T06:01:02.171010-08:00",
+  "generated_at": "2026-12-30T06:01:32.984420-08:00",
   "recommendation": "NORMAL RUN \u2014 healthy trend environment, good signal candidates expected.",
   "trend_buckets": {
-    "strong": 28,
-    "mixed": 16,
-    "weak": 30
+    "strong": 27,
+    "mixed": 13,
+    "weak": 35
   },
   "gap_basis": "premarket",
-  "premarket_as_of": "2026-12-29T09:01:00-05:00",
-  "premarket_quotes": 63,
+  "premarket_as_of": "2026-12-30T09:01:32-05:00",
+  "premarket_quotes": 68,
   "no_premarket_quote": [
-    "ON",
-    "TEAM",
-    "WDAY",
     "PCOR",
-    "APPF",
-    "VEEV",
     "NCNO",
-    "PWR",
-    "DUOL",
     "DXCM",
-    "HWM"
+    "PODD",
+    "HWM",
+    "LHX",
+    "AXON"
   ],
   "gap_alerts": [
     {
-      "ticker": "PODD",
-      "prev_close": 143.86,
-      "current": 142.15,
-      "pct_chg": -1.19,
-      "ma50": 143.19,
+      "ticker": "ZS",
+      "prev_close": 293.71,
+      "current": 302.77,
+      "pct_chg": 3.08,
+      "ma50": 243.27,
       "reasons": [
-        "crossed BELOW 50MA (143.19)"
+        "gap UP 3.1% above 50MA \u2014 momentum alert"
       ]
     },
     {
-      "ticker": "ARM",
-      "prev_close": 187.12,
-      "current": 185.0,
-      "pct_chg": -1.13,
-      "ma50": 186.68,
+      "ticker": "S",
+      "prev_close": 36.58,
+      "current": 37.74,
+      "pct_chg": 3.18,
+      "ma50": 26.91,
       "reasons": [
-        "crossed BELOW 50MA (186.68)"
+        "gap UP 3.2% above 50MA \u2014 momentum alert"
       ]
     },
     {
-      "ticker": "AMD",
-      "prev_close": 484.13,
-      "current": 478.87,
-      "pct_chg": -1.09,
-      "ma50": 483.88,
+      "ticker": "OKTA",
+      "prev_close": 242.5,
+      "current": 250.56,
+      "pct_chg": 3.32,
+      "ma50": 204.71,
       "reasons": [
-        "crossed BELOW 50MA (483.88)"
+        "gap UP 3.3% above 50MA \u2014 momentum alert"
+      ]
+    },
+    {
+      "ticker": "CRWD",
+      "prev_close": 263.13,
+      "current": 271.95,
+      "pct_chg": 3.35,
+      "ma50": 239.99,
+      "reasons": [
+        "gap UP 3.4% above 50MA \u2014 momentum alert"
       ]
     }
   ],
-  "avoids": [
-    "PODD",
-    "ARM",
-    "AMD"
+  "avoids": [],
+  "gap_up_priority": [
+    "ZS",
+    "S",
+    "OKTA",
+    "CRWD"
   ],
-  "gap_up_priority": [],
   "top_candidates": [
     {
       "ticker": "NET",
-      "price": 393.82,
-      "ma50": 321.25,
-      "ret_5d": 5.1,
-      "ret_20d": 32.7,
-      "score": 0.2036,
+      "price": 397.54,
+      "ma50": 323.28,
+      "ret_5d": -0.1,
+      "ret_20d": 19.8,
+      "score": 0.151,
       "gap_up": false,
       "thesis_grade": "B",
       "thesis_score": 58.0
     },
     {
       "ticker": "ZS",
-      "price": 289.85,
-      "ma50": 241.55,
-      "ret_5d": 1.9,
-      "ret_20d": 21.0,
-      "score": 0.1488,
-      "gap_up": false,
+      "price": 293.71,
+      "ma50": 243.27,
+      "ret_5d": 2.6,
+      "ret_20d": 12.8,
+      "score": 0.1291,
+      "gap_up": true,
       "thesis_grade": "B",
       "thesis_score": 57.0
     }

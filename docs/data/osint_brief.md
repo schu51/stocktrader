@@ -1,8 +1,12 @@
-# OSINT brief — 2026-12-29
+# OSINT brief — 2026-12-30
 
 **OSINT: 5 companies with new signals**
 
-BAH +1: Federal awards spike: $5,394M in 30 days vs $629M/month pace; largest from General Services Administration (name match is loose) | LIFE -1: StockTwits crowd sour: 50% bullish of 10 tagged posts | RELY -1: Short-volume spike: 75% of volume vs 56% 20-day average (z +2.3) | BB +0: 8-K: officer or director change | MO +0: Short volume collapsed: 41% vs 60% average (z -4.7)
+VCEL -1: Short-volume spike: 68% of volume vs 39% 20-day average (z +3.4) | BAH +1: Federal awards spike: $5,394M in 30 days vs $629M/month pace; largest from General Services Administration (name match is loose) | INSW -1: News surge: 5 headlines in 24h vs 1.5/day, 4 outlets, tone -0.20 | LIFE -1: StockTwits crowd sour: 60% bullish of 10 tagged posts | TRGP +1: News surge: 5 headlines in 24h vs 1.5/day, 5 outlets, tone +0.60
+
+## VCEL · score -1 · holding
+
+- 2026-12-30 **finra** Short-volume spike: 68% of volume vs 39% 20-day average (z +3.4)
 
 ## BB · score +0 · holding
 
@@ -10,27 +14,35 @@ BAH +1: Federal awards spike: $5,394M in 30 days vs $629M/month pace; largest fr
 
 ## MO · score +0 · holding
 
-- 2026-12-29 **finra** Short volume collapsed: 41% vs 60% average (z -4.7)
-
-## TTAN · score +0 · holding
-
-- 2026-12-29 **finra** Short volume collapsed: 38% vs 63% average (z -2.1)
+- 2026-12-30 **finra** Short volume collapsed: 40% vs 58% average (z -3.2)
 
 ## WK · score +0 · holding
 
-- 2026-12-29 **news** News surge: 20 headlines in 24h vs 4.5/day, 5 outlets, tone +0.10
+- 2026-12-30 **news** News surge: 24 headlines in 24h vs 4.5/day, 4 outlets, tone -0.04
 
 ## BAH · score +1 · candidate
 
-- 2026-12-29 **usaspending** Federal awards spike: $5,394M in 30 days vs $629M/month pace; largest from General Services Administration (name match is loose)
+- 2026-12-30 **usaspending** Federal awards spike: $5,394M in 30 days vs $629M/month pace; largest from General Services Administration (name match is loose)
+
+## INSW · score -1 · candidate
+
+- 2026-12-30 **news** News surge: 5 headlines in 24h vs 1.5/day, 4 outlets, tone -0.20
 
 ## LIFE · score -1 · candidate
 
-- 2026-12-29 **stocktwits** StockTwits crowd sour: 50% bullish of 10 tagged posts
-- 2026-12-29 **news** News surge: 30 headlines in 24h vs 7.8/day, 11 outlets, tone -0.07
+- 2026-12-30 **stocktwits** StockTwits crowd sour: 60% bullish of 10 tagged posts
 
-## RELY · score -1 · candidate
+## TRGP · score +1 · candidate
 
-- 2026-12-29 **finra** Short-volume spike: 75% of volume vs 56% 20-day average (z +2.3)
+- 2026-12-30 **news** News surge: 5 headlines in 24h vs 1.5/day, 5 outlets, tone +0.60
 
-_No new signals: BLZE, CTLP, DG, ETON, HLT, KVYO, REAL, SLAB, VCEL, ADT, BIP, CBOE, DHT, ECO, FRO, INSW, LNG, RXO, SEZL, TRGP, XMTR_
+## CBOE · score +0 · candidate
+
+- 2026-12-29 **federal_register** Securities and Exchange Commission: Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing of a Proposed Rule Change To Amend Rule 11.009 To Introduce a Shared Price Improvement Mechanism ([link](https://www.federalregister.gov/documents/2026/12/29/2026-26443/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to))
+
+## FRO · score +0 · candidate
+
+- 2026-12-30 **news** News surge: 25 headlines in 24h vs 6.5/day, 17 outlets, tone +0.04
+- 2026-12-29 **federal_register** Federal Communications Commission: Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities ([link](https://www.federalregister.gov/documents/2026/12/29/2026-26381/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional))
+
+_No new signals: BLZE, CTLP, DG, ETON, HLT, KVYO, REAL, SLAB, TTAN, ADT, BIP, DHT, ECO, LNG, NUE, RELY, RXO, XMTR_

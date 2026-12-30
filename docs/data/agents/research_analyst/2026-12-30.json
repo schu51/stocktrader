@@ -1,0 +1,197 @@
+{
+  "agent": "research_analyst",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T14:23:28+00:00",
+  "status": "amber",
+  "headline": "HLT is 3.2% above its stop and DG 4.8%. TTAN carries a -3 options read with RS 14. Regime is 'bull' but SPY is only 0.1% above its 50MA and the top candidates are mostly grade C/D, so entries should be selective.",
+  "calls": [
+    {
+      "subject": "HLT",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "latest.json:positions[HLT].current_price",
+        "latest.json:positions[HLT].stop_loss"
+      ],
+      "why": "At 354.05 vs stop 342.76 it sits 3.2% above the stop and is down 3.6%, so a normal down day could trigger the exit."
+    },
+    {
+      "subject": "DG",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "latest.json:positions[DG].stop_loss",
+        "options_sentiment.json:reads[DG]"
+      ],
+      "why": "4.8% above its 135.94 stop; options neutral (0) with long-dated OI tilting bearish, no OSINT events."
+    },
+    {
+      "subject": "TTAN",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "options_sentiment.json:reads[TTAN].options_score",
+        "screener.json:rs_ranks.TTAN",
+        "latest.json:positions[TTAN]"
+      ],
+      "why": "Options clearly bearish (-3, 6% of premium on calls), RS rank 14 and -18.6% unrealized; 7.9% above the stop. Options are context, not proof."
+    },
+    {
+      "subject": "VCEL",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[VCEL].events[finra short_volume]",
+        "osint_latest.json:companies[VCEL].detail.insiders_30d"
+      ],
+      "why": "Short volume spiked to 68% vs 39% average (z +3.4) plus $308K discretionary insider sells; position is +43% so a pullback has room, stop is 29.7% below."
+    },
+    {
+      "subject": "WK",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[WK].events[news velocity]",
+        "screener.json:rs_ranks.WK"
+      ],
+      "why": "News surge (24 headlines vs 4.5/day) with flat tone -0.04 and RS rank 15; momentum laggard, reason for the surge unknown from the files."
+    },
+    {
+      "subject": "KVYO",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.KVYO",
+        "latest.json:positions[KVYO]"
+      ],
+      "why": "RS rank 21 and -6.4% unrealized; no OSINT or options signal, a weak-momentum holding."
+    },
+    {
+      "subject": "MO",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "options_sentiment.json:reads[MO]",
+        "osint_latest.json:companies[MO].events[finra short_volume]"
+      ],
+      "why": "Options +3 with unusual opening calls (99% of premium) and short volume collapsed to 40% vs 58% average; RS 82."
+    },
+    {
+      "subject": "BB",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[BB].events[8-K]",
+        "osint_latest.json:companies[BB].detail.insiders_30d",
+        "options_sentiment.json:reads[BB]"
+      ],
+      "why": "Price strength (RS 99, options +3) is offset by $2.6M discretionary sells from 5 insiders and an 8-K officer/director change; above the 52-week high, with the stop 28.5% below."
+    },
+    {
+      "subject": "CTLP",
+      "direction": "neutral",
+      "horizon_days": 1,
+      "confidence": "high",
+      "evidence": [
+        "latest.json:positions[CTLP].untradable",
+        "latest.json:positions[CTLP].stop_loss"
+      ],
+      "why": "Asset inactive on Alpaca (delisted or acquired), with no stop and no options read; it needs manual handling, not a market call."
+    },
+    {
+      "subject": "RXO",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[RXO]",
+        "options_sentiment.json:reads[RXO]"
+      ],
+      "why": "RS 98, thesis B, setup: fresh setup (8% from base) \u00b7 tight base; options -2; options bearish clashes with price momentum."
+    },
+    {
+      "subject": "LNG",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[LNG]",
+        "options_sentiment.json:reads[LNG]"
+      ],
+      "why": "RS 90, thesis B, setup: modest extension (15% from base) \u00b7 room to run in BB; options 2."
+    },
+    {
+      "subject": "LIFE",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[LIFE]",
+        "options_sentiment.json:reads[LIFE]"
+      ],
+      "why": "RS 99, thesis D, setup: highly extended 50% \u2014 late entry risk; options 3; OSINT -1 (StockTwits crowd sour, weak signal)."
+    },
+    {
+      "subject": "ECO",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[ECO]",
+        "options_sentiment.json:reads[ECO]"
+      ],
+      "why": "RS 99, thesis D, setup: highly extended 32% \u2014 late entry risk \u00b7 BB overextended (%B=1.03); options 0."
+    },
+    {
+      "subject": "XMTR",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[XMTR]",
+        "options_sentiment.json:reads[XMTR]"
+      ],
+      "why": "RS 96, thesis C, setup: highly extended 34% \u2014 late entry risk; options 1."
+    },
+    {
+      "subject": "BAH",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[BAH].events[usaspending awards]"
+      ],
+      "why": "Federal awards spike ($5.4B in 30 days vs $629M/month) but the name match is loose; RS 93, grade C."
+    },
+    {
+      "subject": "INSW",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies[INSW].events[news velocity]",
+        "osint_latest.json:companies[INSW].detail.insiders_30d",
+        "options_sentiment.json:reads[INSW]"
+      ],
+      "why": "Negative-tone news surge and $5.1M discretionary insider sells against options +2; mixed, grade D."
+    }
+  ],
+  "notes": [
+    "CALL: SELECTIVE - SPY is barely above its 50MA (736.27 vs 735.34) and down 3.1% over 3 months, and only RXO and LNG among the top non-held candidates carry an A/B thesis grade; premarket.json still says NORMAL RUN.",
+    "Screener health: universe_size 1349 (expected ~518, a big jump worth checking), price_source alpaca, data_coverage 0.997, final_count 50. Holdings BLZE, ETON, REAL, VCEL have no rs_rank.",
+    "Stale inputs: options_sentiment.json and big_movers.json are from 2026-12-29, theses.json from 2026-12-26, ops_status.json from 2026-12-29 22:30Z. Today: osint_latest, premarket, screener, latest.",
+    "Ops is amber (not red): 14 failure issues open more than 2 days, mostly Weekly Review failures (#62-#70) and old ops-monitor and macro-research issues.",
+    "Premarket gap alerts (not held): ZS +3.1%, S +3.2%, OKTA +3.3%, CRWD +3.4%, all above their 50MA. Cybersecurity is gapping up as a group. NET and ZS are the premarket top candidates (grade B).",
+    "CTLP is inactive on Alpaca with no stop: flag it for manual reconciliation.",
+    "Catalyst watch (watch-only): ASST 2027-01-04 (earnings_far_from_high), PENG 2027-01-05 (earnings_far_from_high), APO 2027-01-01 (earnings), AYI 2026-12-31 (earnings), CAG 2026-12-30 (earnings), CALM 2026-12-30 (earnings), LW 2027-01-05 (earnings), MCHP 2027-01-04 (earnings), MKC 2026-12-31 (earnings), NEE 2027-01-01 (earnings). Options are bullish on MKC (+3), CAG (+2) and SATS (+2) ahead of earnings. CAG and CALM report today. Earnings dates are estimates.",
+    "Big movers today: none recorded (big_movers.json is from 12-29). Active theses: TH-2026-0005, 0009, 0010, 0011, 0012."
+  ]
+}

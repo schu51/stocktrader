@@ -1,0 +1,72 @@
+{
+  "agent": "performance_risk",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T21:55:00+00:00",
+  "status": "amber",
+  "headline": "The account fell to 10.88% below its Oct 6 peak ($103,908.25 vs $116,590.55), the screener regime flipped to BEAR, and the last 20 trades still lose badly (profit factor 0.26). TTAN and KVYO stay broken (both have stops), WK and HLT are weakening (HLT is 2.2% above its stop), and CTLP is on its sixteenth session with no stop and no way to trade it.",
+  "calls": [
+    {
+      "subject": "TTAN",
+      "direction": "broken",
+      "horizon_days": 10,
+      "confidence": "high",
+      "evidence": [
+        "screener.json:rs_ranks.TTAN=16",
+        "latest.json:positions.TTAN.unrealized_pnl_pct=-17.68",
+        "options_sentiment.json:reads.TTAN.options_score=-3",
+        "alphavantage:REALTIME_PUT_CALL_RATIO"
+      ],
+      "why": "RS 16 and down 17.7% (from -16.6%) are two lags. The options file is bearish (-3, 464 puts vs 113 calls), but live full-chain put/call is 0.15, so options are not counted as a third lag. The stop at 61.94 is 8.9% below (10.1% yesterday)."
+    },
+    {
+      "subject": "KVYO",
+      "direction": "broken",
+      "horizon_days": 10,
+      "confidence": "medium",
+      "evidence": [
+        "screener.json:rs_ranks.KVYO=19",
+        "latest.json:positions.KVYO.unrealized_pnl_pct=-7.83",
+        "options_sentiment.json:reads.KVYO.options_score=0",
+        "alphavantage:REALTIME_PUT_CALL_RATIO"
+      ],
+      "why": "RS 19 and down 7.8% are two lags. Options are neutral and live put/call is 0.12. The stop at 15.71 is 18.6% below."
+    },
+    {
+      "subject": "WK",
+      "direction": "broken",
+      "horizon_days": 10,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.WK=14",
+        "latest.json:positions.WK.unrealized_pnl_pct=-3.48",
+        "options_sentiment.json:reads.WK.options_score=-1",
+        "alphavantage:REALTIME_PUT_CALL_RATIO"
+      ],
+      "why": "Weakening, not broken: RS 14 is the only firm lag. It is down 3.5%, and the options file reads -1 with options_bearish false. Live put/call returned no value on any expiry. With RS this low in a bear regime I still expect the thesis to fail. The stop at 49.16 is 22.3% below."
+    },
+    {
+      "subject": "HLT",
+      "direction": "broken",
+      "horizon_days": 10,
+      "confidence": "low",
+      "evidence": [
+        "latest.json:positions.HLT.stop_loss=342.76",
+        "latest.json:positions.HLT.current_price=350.32",
+        "latest.json:positions.HLT.unrealized_pnl_pct=-4.66",
+        "screener.json:rs_ranks.HLT=70",
+        "options_sentiment.json:reads.HLT.options_score=2",
+        "alphavantage:REALTIME_PUT_CALL_RATIO"
+      ],
+      "why": "Newly weakening: at 350.32 it is 2.2% above its 342.76 stop, inside the 3% line, and down 4.7%, just short of the 5% loss lag. RS 70, options +2 and live put/call 0.81 do not lag. In a bear regime, one normal down day stops it out, so I expect an exit within 10 days."
+    }
+  ],
+  "notes": [
+    "BAD NEWS FIRST: drawdown is -10.88% ($103,908.25 at the 21:30Z sync vs the $116,590.55 peak on 2026-10-06), worse than -10.52% on 12-30. It is past the 10% caution line (risk_assessment WARNING, action_required) and 4.12 points short of the 15% red line. The screener regime flipped to BEAR today: SPY 729.61 is below its 200MA (733.99) and 50MA (734.66), 3-month -4.2%, and the RS bar rose to 90. Last 20 closed trades (eval_latest.json live.last_20_trades, dated 12-30): profit factor 0.26, 35% won, avg win +4.51% vs avg loss -12.32%, expectancy -6.43%, -$3,219.16. Last 30 days: 7 trades, PF 0.61. All-time: 105 trades, PF 0.59, -$5,877.26. 30-day account return -1.10% vs SPY +0.50% (as of 12-30).",
+    "Today: $103,908.25 vs $104,322.21 on 12-30, -$413.96 (-0.40%). Postmarket at 21:16Z had $103,948.49. Unrealized P&L is +$1,211.14 (from +$1,625.10) on 13 positions: 8 winners and 5 losers (BLZE, which turned negative at -1.6%, plus HLT, KVYO, TTAN and WK). Cash is $63,433.40 (about 61%). Orders: none. daily_opening_buys ranked 50 names (regime bear, RS threshold 90, universe 1,349; rejected 1,203 on RS, 4 on quality, 49 technical). The main strategy generated 0 buy signals and submitted 0 orders, and no decision record gives a skip reason. That makes 38 runs with no main-strategy order since 2026-11-09. No exits, no stops updated, and no closed trades.",
+    "Thesis health of 13 holdings: 8 intact (BB, BLZE, DG, ETON, MO, REAL, SLAB, VCEL), 2 weakening (WK, and HLT, which is new today), 2 broken (KVYO, TTAN), and CTLP cannot be assessed (no price feed, options or RS). Lag tests: RS under 50, a loss of 5%+, within 3% of the stop, negative OSINT, a bearish options read (unless live full-chain put/call is under 1.0). Watch: DG is 3.5% above its 135.94 stop (RS 63, options 0), just outside the 3% line. BLZE has OSINT -1 (news surge, 6 headlines, tone -0.33) but osint_negative is false. BB is at RS 99 and options +3, with $2.6M of discretionary insider sales. BLZE, CTLP, ETON, REAL and VCEL have no rs_rank in screener.json.",
+    "Execution: (1) CTLP (281 sh, $3,147.20, +5.3%) is still inactive at Alpaca with no stop. The exit monitor tried a 10.69 stop 13 times today, and each attempt failed with 'asset CTLP is not active'. CTLP is also missing from trades.json (12 OPEN vs 13 broker positions), and options_sentiment failed on it ('no price'). This is the sixteenth session; it needs a manual broker check. (2) No stop fills today. eval stop_fills: 10 recorded, worst slip -0.76% (MAR), none past 2%. (3) The live vs backtest 30-day gap is -1.18 points (-1.10% vs +0.08%), inside the 3-point limit.",
+    "Patterns (trade_attribution.json 15:46Z, 105 closed trades; last close 2026-12-16, so nothing changed this week). (1) 27 trades closed within 3 days: 0% won, -$4,556 (20+, ready for a decision). (2) Trend-break exits: 69 trades, 16% won, -$5,244 (20+). (3) Bought 15%+ above the 50-day: 33% won, avg +2.9%, vs 20% and -3.4% otherwise (20+). (4) stop_gapped exits: 8 trades, 0% won, avg -14.3%: under 10, so watch only. (5) Earnings-tagged trades: 23 trades, 43% won, +0.18%, vs 82 trades, 18%, -2.3%. The Nov-10 rules' backtest won 57% vs live 24% over the same window. The current rules have 1 closed trade (-25.0%), too few to judge.",
+    "Stale or odd inputs: eval_latest.json is from 2026-12-30 21:56Z (tonight's eval has not run yet). experiments.json and theses.json are from 2026-12-26. latest.json's body is from the 15:01Z run (sync 21:30Z). ops_status (15:46Z) is amber: 14 failure issues have been open more than 2 days, including the Weekly Review, which has failed every week since 11-14. Fresh today: postmarket (21:16Z), options_sentiment (21:17Z), osint (13:02Z), screener (14:16Z), trade_attribution, decisions, research_analyst. The universe is 1,349 names vs about 518 expected.",
+    "Alpha Vantage: 4 of 5 budgeted calls, one at a time, no rate limit. REALTIME_PUT_CALL_RATIO at close, full chain: TTAN 0.15 (0.18 on 12-30), KVYO 0.12 (0.40), WK no value on any expiry (15.3 on 12-30, thin), HLT 0.81 (first read). The research analyst's record this morning has no live put/call ratios, so the changes are close-to-close from the 12-30 record. Treat these ratios as context."
+  ]
+}

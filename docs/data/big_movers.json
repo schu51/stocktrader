@@ -1,77 +1,31 @@
 {
- "date": "2026-12-30",
- "generated_at": "2026-12-30T21:32:46+00:00",
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T21:32:40+00:00",
  "threshold": 0.2,
- "today": [
-  {
-   "symbol": "JLHL",
-   "date": "2026-12-30",
-   "ret": 0.7704,
-   "gap": 0.5361,
-   "in_universe": false,
-   "sector": "other",
-   "themes": [],
-   "pre": {
-    "rs_rank": 99,
-    "ret_1m": 1.022,
-    "ret_3m": 1.68,
-    "dist_52w_high": -0.814,
-    "trend_up": false,
-    "momentum_gate": false,
-    "vol_surge": 0.03,
-    "theme_heat": null
-   },
-   "catalyst": "unknown",
-   "catalyst_rule": "unknown",
-   "evidence": [],
-   "why": null,
-   "lesson": null
-  },
-  {
-   "symbol": "SGLY",
-   "date": "2026-12-30",
-   "ret": 0.314,
-   "gap": 0.3293,
-   "in_universe": false,
-   "sector": "other",
-   "themes": [],
-   "pre": {
-    "rs_rank": 1,
-    "ret_1m": 0.541,
-    "ret_3m": -0.216,
-    "dist_52w_high": -0.957,
-    "trend_up": false,
-    "momentum_gate": false,
-    "vol_surge": 8.6,
-    "theme_heat": null,
-    "news_before": {
-     "n_7d": 7,
-     "tone": -0.286
-    }
-   },
-   "catalyst": "news",
-   "catalyst_rule": "news",
-   "evidence": [
-    "3 headlines the same day",
-    "Shipping Stocks To Add to Your Watchlist - December 30th",
-    "Compower Shares Surge Overnight After Resolving Nasdaq Compliance Issue - Compower (NASDAQ:SGLY)",
-    "Compower (SGLY) Stock Jumps 20% Overnight: Here's Why"
-   ],
-   "why": null,
-   "lesson": null
-  }
- ],
+ "today": [],
  "watch": [
   {
    "symbol": "ACI",
    "pattern": "earnings_far_from_high",
    "why": "earnings due, 40%+ below the 52-week high",
    "hit_rate": 0.03314,
-   "lift": 26.76,
+   "lift": 26.86,
    "earnings_expected": "2027-01-06",
    "sector": "consumer_defensive",
-   "ret_1m": -0.134,
-   "rs_rank": 10,
+   "ret_1m": -0.113,
+   "rs_rank": 11,
+   "earnings_source": "estimate"
+  },
+  {
+   "symbol": "AEHR",
+   "pattern": "earnings_far_from_high",
+   "why": "earnings due, 40%+ below the 52-week high",
+   "hit_rate": 0.03314,
+   "lift": 26.86,
+   "earnings_expected": "2027-01-07",
+   "sector": "technology",
+   "ret_1m": -0.176,
+   "rs_rank": 94,
    "earnings_source": "estimate"
   },
   {
@@ -79,10 +33,10 @@
    "pattern": "earnings_far_from_high",
    "why": "earnings due, 40%+ below the 52-week high",
    "hit_rate": 0.03314,
-   "lift": 26.76,
+   "lift": 26.86,
    "earnings_expected": "2027-01-06",
    "sector": "technology",
-   "ret_1m": -0.212,
+   "ret_1m": -0.3,
    "rs_rank": 3,
    "earnings_source": "estimate"
   },
@@ -91,11 +45,23 @@
    "pattern": "earnings_far_from_high",
    "why": "earnings due, 40%+ below the 52-week high",
    "hit_rate": 0.03314,
-   "lift": 26.76,
+   "lift": 26.86,
    "earnings_expected": "2027-01-04",
    "sector": "financials",
-   "ret_1m": -0.202,
-   "rs_rank": 42,
+   "ret_1m": -0.227,
+   "rs_rank": 43,
+   "earnings_source": "estimate"
+  },
+  {
+   "symbol": "OLN",
+   "pattern": "earnings_far_from_high",
+   "why": "earnings due, 40%+ below the 52-week high",
+   "hit_rate": 0.03314,
+   "lift": 26.86,
+   "earnings_expected": "2027-01-07",
+   "sector": "basic_materials",
+   "ret_1m": -0.132,
+   "rs_rank": 19,
    "earnings_source": "estimate"
   },
   {
@@ -103,35 +69,83 @@
    "pattern": "earnings_far_from_high",
    "why": "earnings due, 40%+ below the 52-week high",
    "hit_rate": 0.03314,
-   "lift": 26.76,
+   "lift": 26.86,
    "earnings_expected": "2027-01-05",
    "sector": "technology",
-   "ret_1m": -0.114,
+   "ret_1m": -0.197,
+   "rs_rank": 97,
+   "earnings_source": "estimate"
+  },
+  {
+   "symbol": "SLS",
+   "pattern": "earnings_far_from_high",
+   "why": "earnings due, 40%+ below the 52-week high",
+   "hit_rate": 0.03314,
+   "lift": 26.86,
+   "earnings_expected": "2027-01-07",
+   "sector": "healthcare",
+   "ret_1m": -0.385,
    "rs_rank": 99,
+   "earnings_source": "estimate"
+  },
+  {
+   "symbol": "PRAX",
+   "pattern": "earnings_beaten_down",
+   "why": "earnings due, down 15%+ in a month",
+   "hit_rate": 0.0227,
+   "lift": 18.4,
+   "earnings_expected": "2027-01-05",
+   "sector": "healthcare",
+   "ret_1m": -0.166,
+   "rs_rank": 59,
+   "earnings_source": "estimate"
+  },
+  {
+   "symbol": "UNF",
+   "pattern": "earnings_beaten_down",
+   "why": "earnings due, down 15%+ in a month",
+   "hit_rate": 0.0227,
+   "lift": 18.4,
+   "earnings_expected": "2027-01-06",
+   "sector": "consumer_cyclical",
+   "ret_1m": -0.169,
+   "rs_rank": 22,
    "earnings_source": "estimate"
   },
   {
    "symbol": "ABBV",
    "pattern": "earnings_leader",
    "why": "earnings due, passes the momentum gate",
-   "hit_rate": 0.02014,
-   "lift": 16.27,
+   "hit_rate": 0.02012,
+   "lift": 16.31,
    "earnings_expected": "2027-01-06",
    "sector": "healthcare",
-   "ret_1m": 0.003,
-   "rs_rank": 73,
+   "ret_1m": 0.021,
+   "rs_rank": 76,
    "earnings_source": "estimate"
   },
   {
    "symbol": "MSM",
    "pattern": "earnings_leader",
    "why": "earnings due, passes the momentum gate",
-   "hit_rate": 0.02014,
-   "lift": 16.27,
+   "hit_rate": 0.02012,
+   "lift": 16.31,
    "earnings_expected": "2027-01-06",
    "sector": "industrials",
-   "ret_1m": 0.057,
+   "ret_1m": 0.0,
    "rs_rank": 70,
+   "earnings_source": "estimate"
+  },
+  {
+   "symbol": "TFX",
+   "pattern": "earnings_leader",
+   "why": "earnings due, passes the momentum gate",
+   "hit_rate": 0.02012,
+   "lift": 16.31,
+   "earnings_expected": "2027-01-07",
+   "sector": "healthcare",
+   "ret_1m": -0.035,
+   "rs_rank": 84,
    "earnings_source": "estimate"
   },
   {
@@ -139,10 +153,10 @@
    "pattern": "earnings",
    "why": "earnings report due",
    "hit_rate": 0.01547,
-   "lift": 12.49,
+   "lift": 12.54,
    "earnings_expected": "2027-01-01",
    "sector": "financials",
-   "ret_1m": -0.076,
+   "ret_1m": -0.087,
    "rs_rank": 20,
    "earnings_source": "estimate"
   },
@@ -151,11 +165,11 @@
    "pattern": "earnings",
    "why": "earnings report due",
    "hit_rate": 0.01547,
-   "lift": 12.49,
-   "earnings_expected": "2026-12-31",
+   "lift": 12.54,
+   "earnings_expected": "2027-01-07",
    "sector": "industrials",
-   "ret_1m": -0.013,
-   "rs_rank": 28,
+   "ret_1m": -0.031,
+   "rs_rank": 29,
    "earnings_source": "estimate"
   },
   {
@@ -163,183 +177,111 @@
    "pattern": "earnings",
    "why": "earnings report due",
    "hit_rate": 0.01547,
-   "lift": 12.49,
+   "lift": 12.54,
    "earnings_expected": "2027-01-06",
    "sector": "consumer_defensive",
-   "ret_1m": -0.045,
-   "rs_rank": 16,
-   "earnings_source": "estimate"
-  },
-  {
-   "symbol": "CNK",
-   "pattern": "earnings",
-   "why": "earnings report due",
-   "hit_rate": 0.01547,
-   "lift": 12.49,
-   "earnings_expected": "2027-01-06",
-   "sector": "communication_services",
-   "ret_1m": 0.009,
-   "rs_rank": 85,
-   "earnings_source": "estimate"
-  },
-  {
-   "symbol": "COMP",
-   "pattern": "earnings",
-   "why": "earnings report due",
-   "hit_rate": 0.01547,
-   "lift": 12.49,
-   "earnings_expected": "2027-01-06",
-   "sector": "real_estate",
-   "ret_1m": -0.034,
-   "rs_rank": 72,
-   "earnings_source": "estimate"
-  },
-  {
-   "symbol": "CUBE",
-   "pattern": "earnings",
-   "why": "earnings report due",
-   "hit_rate": 0.01547,
-   "lift": 12.49,
-   "earnings_expected": "2027-01-06",
-   "sector": "real_estate",
-   "ret_1m": -0.029,
-   "rs_rank": 76,
-   "earnings_source": "estimate"
-  },
-  {
-   "symbol": "GMED",
-   "pattern": "earnings",
-   "why": "earnings report due",
-   "hit_rate": 0.01547,
-   "lift": 12.49,
-   "earnings_expected": "2027-01-06",
-   "sector": "healthcare",
-   "ret_1m": 0.084,
-   "rs_rank": 32,
-   "earnings_source": "estimate"
-  },
-  {
-   "symbol": "JEF",
-   "pattern": "earnings",
-   "why": "earnings report due",
-   "hit_rate": 0.01547,
-   "lift": 12.49,
-   "earnings_expected": "2027-01-06",
-   "sector": "financials",
-   "ret_1m": -0.029,
-   "rs_rank": 12,
-   "earnings_source": "estimate"
-  },
-  {
-   "symbol": "LEVI",
-   "pattern": "earnings",
-   "why": "earnings report due",
-   "hit_rate": 0.01547,
-   "lift": 12.49,
-   "earnings_expected": "2027-01-06",
-   "sector": "consumer_cyclical",
-   "ret_1m": -0.112,
-   "rs_rank": 55,
+   "ret_1m": -0.003,
+   "rs_rank": 20,
    "earnings_source": "estimate"
   }
  ],
  "watch_scored_today": [
   {
+   "symbol": "ACI",
+   "pattern": "earnings_far_from_high",
+   "ret": 0.0075,
+   "hit": false
+  },
+  {
+   "symbol": "APLD",
+   "pattern": "earnings_far_from_high",
+   "ret": -0.021,
+   "hit": false
+  },
+  {
    "symbol": "ASST",
    "pattern": "earnings_far_from_high",
-   "ret": -0.0092,
+   "ret": 0.0101,
    "hit": false
   },
   {
    "symbol": "PENG",
    "pattern": "earnings_far_from_high",
-   "ret": -0.0321,
+   "ret": -0.028,
+   "hit": false
+  },
+  {
+   "symbol": "ABBV",
+   "pattern": "earnings_leader",
+   "ret": -0.0041,
+   "hit": false
+  },
+  {
+   "symbol": "MSM",
+   "pattern": "earnings_leader",
+   "ret": -0.0074,
    "hit": false
   },
   {
    "symbol": "APO",
    "pattern": "earnings",
-   "ret": -0.0224,
+   "ret": -0.0122,
    "hit": false
   },
   {
    "symbol": "AYI",
    "pattern": "earnings",
-   "ret": -0.0164,
-   "hit": false
-  },
-  {
-   "symbol": "CAG",
-   "pattern": "earnings",
-   "ret": -0.0334,
+   "ret": -0.0182,
    "hit": false
   },
   {
    "symbol": "CALM",
    "pattern": "earnings",
-   "ret": 0.002,
+   "ret": -0.0036,
    "hit": false
   },
   {
-   "symbol": "LW",
+   "symbol": "CNK",
    "pattern": "earnings",
-   "ret": -0.0107,
+   "ret": -0.0151,
    "hit": false
   },
   {
-   "symbol": "MCHP",
+   "symbol": "COMP",
    "pattern": "earnings",
-   "ret": -0.0218,
+   "ret": -0.0039,
    "hit": false
   },
   {
-   "symbol": "MKC",
+   "symbol": "CUBE",
    "pattern": "earnings",
-   "ret": -0.0202,
+   "ret": -0.0108,
    "hit": false
   },
   {
-   "symbol": "NEE",
+   "symbol": "GMED",
    "pattern": "earnings",
-   "ret": -0.0122,
+   "ret": -0.0088,
    "hit": false
   },
   {
-   "symbol": "PRAX",
+   "symbol": "JEF",
    "pattern": "earnings",
-   "ret": 0.0196,
+   "ret": -0.007,
    "hit": false
   },
   {
-   "symbol": "PTEN",
+   "symbol": "LEVI",
    "pattern": "earnings",
-   "ret": -0.0169,
-   "hit": false
-  },
-  {
-   "symbol": "RPM",
-   "pattern": "earnings",
-   "ret": -0.0161,
-   "hit": false
-  },
-  {
-   "symbol": "SATS",
-   "pattern": "earnings",
-   "ret": 0.0009,
-   "hit": false
-  },
-  {
-   "symbol": "STZ",
-   "pattern": "earnings",
-   "ret": -0.0288,
+   "ret": -0.0028,
    "hit": false
   }
  ],
  "watch_record": {
-  "days": 33,
-  "names": 480,
+  "days": 34,
+  "names": 495,
   "hits": 7,
-  "avg_next_day": 0.0001
+  "avg_next_day": -0.0002
  },
  "lessons": {
   "profile_1y": {
@@ -349,10 +291,10 @@
     "theme_move": 86,
     "earnings": 59,
     "unknown": 19,
-    "news": 14,
+    "news": 13,
     "mna": 10,
     "sector_move": 10,
-    "regulatory": 8,
+    "regulatory": 9,
     "market_move": 6,
     "contract": 3,
     "analyst": 2,
@@ -365,9 +307,9 @@
    "earnings_share": 0.27
   },
   "precursors": {
-   "stock_days": 367403,
+   "stock_days": 368761,
    "jumps": 455,
-   "base_rate": 0.00124,
+   "base_rate": 0.00123,
    "patterns": [
     {
      "pattern": "earnings_theme_hot",
@@ -375,7 +317,7 @@
      "days": 145,
      "hits": 5,
      "hit_rate": 0.03448,
-     "lift": 27.84,
+     "lift": 27.95,
      "share_of_all_jumps": 0.011,
      "avg_day_return": -0.0104,
      "watchable": true
@@ -386,7 +328,7 @@
      "days": 1388,
      "hits": 46,
      "hit_rate": 0.03314,
-     "lift": 26.76,
+     "lift": 26.86,
      "share_of_all_jumps": 0.101,
      "avg_day_return": 0.0015,
      "watchable": true
@@ -397,7 +339,7 @@
      "days": 837,
      "hits": 19,
      "hit_rate": 0.0227,
-     "lift": 18.33,
+     "lift": 18.4,
      "share_of_all_jumps": 0.042,
      "avg_day_return": 0.0012,
      "watchable": true
@@ -405,10 +347,10 @@
     {
      "pattern": "earnings_leader",
      "description": "earnings due, passes the momentum gate",
-     "days": 2085,
+     "days": 2087,
      "hits": 42,
-     "hit_rate": 0.02014,
-     "lift": 16.27,
+     "hit_rate": 0.02012,
+     "lift": 16.31,
      "share_of_all_jumps": 0.092,
      "avg_day_return": 0.0034,
      "watchable": true
@@ -419,7 +361,7 @@
      "days": 10279,
      "hits": 159,
      "hit_rate": 0.01547,
-     "lift": 12.49,
+     "lift": 12.54,
      "share_of_all_jumps": 0.349,
      "avg_day_return": 0.0032,
      "watchable": true
@@ -427,21 +369,21 @@
     {
      "pattern": "theme_hot",
      "description": "theme peers up 10%+ in a week, no earnings",
-     "days": 3650,
+     "days": 3656,
      "hits": 23,
-     "hit_rate": 0.0063,
-     "lift": 5.09,
+     "hit_rate": 0.00629,
+     "lift": 5.1,
      "share_of_all_jumps": 0.051,
-     "avg_day_return": 0.0019,
+     "avg_day_return": 0.0018,
      "watchable": true
     },
     {
      "pattern": "beaten_down",
      "description": "down 15%+ in a month, no earnings",
-     "days": 29808,
+     "days": 29894,
      "hits": 109,
-     "hit_rate": 0.00366,
-     "lift": 2.95,
+     "hit_rate": 0.00365,
+     "lift": 2.96,
      "share_of_all_jumps": 0.24,
      "avg_day_return": 0.0025,
      "watchable": false
@@ -449,10 +391,10 @@
     {
      "pattern": "volume_surge",
      "description": "volume 2x+ normal the day before, no earnings",
-     "days": 12902,
+     "days": 12910,
      "hits": 42,
-     "hit_rate": 0.00326,
-     "lift": 2.63,
+     "hit_rate": 0.00325,
+     "lift": 2.64,
      "share_of_all_jumps": 0.092,
      "avg_day_return": 0.0032,
      "watchable": false
@@ -460,7 +402,7 @@
     {
      "pattern": "momentum_leader",
      "description": "passes the momentum gate, no earnings",
-     "days": 72441,
+     "days": 72708,
      "hits": 64,
      "hit_rate": 0.00088,
      "lift": 0.71,
@@ -471,83 +413,72 @@
    ]
   },
   "news_precursors": {
-   "rows": 3671,
-   "base_rate": 0.0049,
+   "rows": 3773,
+   "base_rate": 0.00477,
    "control_base_rate": 0.0,
    "patterns": [
     {
      "pattern": "news_surge",
      "description": "headlines 3x+ their normal pace in the last day",
-     "days": 468,
+     "days": 477,
      "hits": 4,
-     "hit_rate": 0.00855,
-     "lift": 1.74,
-     "avg_next_day": -0.0063,
+     "hit_rate": 0.00839,
+     "lift": 1.76,
+     "avg_next_day": -0.0068,
      "watchable": false
     },
     {
      "pattern": "news_positive",
      "description": "last day's headlines lean positive",
-     "days": 1056,
+     "days": 1085,
      "hits": 1,
-     "hit_rate": 0.00095,
+     "hit_rate": 0.00092,
      "lift": 0.19,
-     "avg_next_day": -0.0058,
+     "avg_next_day": -0.006,
      "watchable": false
     },
     {
      "pattern": "news_surge_positive",
      "description": "headline surge with positive tone",
-     "days": 176,
+     "days": 180,
      "hits": 1,
-     "hit_rate": 0.00568,
+     "hit_rate": 0.00556,
      "lift": 1.16,
-     "avg_next_day": -0.0125,
+     "avg_next_day": -0.0135,
      "watchable": false
     }
    ]
   },
-  "possible_new_themes": [
-   {
-    "sector": "other",
-    "symbols": [
-     "JLHL",
-     "SGLY",
-     "IONL",
-     "IONX"
-    ],
-    "median_ret": 0.214
-   }
-  ],
+  "possible_new_themes": [],
   "themes_hot": {
-   "ai_compute": -0.007,
-   "ai_power": 0.003,
-   "memory_storage": 0.023,
-   "quantum": -0.061,
-   "crypto": -0.016,
-   "space": -0.09,
-   "defense_tech": 0.008,
-   "obesity_drugs": 0.007,
-   "uranium": -0.017,
-   "software_ai_apps": 0.003,
-   "biotech": -0.001,
-   "regional_banks": -0.002,
-   "oil_gas": 0.021,
-   "homebuilders": -0.02,
-   "rate_sensitive_fintech": -0.029,
-   "retail_consumer": -0.002,
-   "shipping": 0.042,
-   "gold_miners": -0.017,
-   "copper": -0.02,
-   "cybersecurity": 0.105,
-   "pharmacy_distribution": 0.02,
-   "solar": 0.007,
-   "airlines": 0.028,
-   "defense_suppliers": 0.003,
-   "lng_natgas": -0.018,
-   "discount_retail": 0.007,
-   "industrial_distributors": 0.006,
-   "ai_optical": -0.017
+   "ai_compute": -0.061,
+   "ai_power": -0.035,
+   "memory_storage": -0.006,
+   "quantum": -0.057,
+   "crypto": -0.054,
+   "space": -0.101,
+   "defense_tech": 0.001,
+   "obesity_drugs": -0.017,
+   "uranium": -0.023,
+   "software_ai_apps": -0.004,
+   "biotech": -0.013,
+   "regional_banks": -0.013,
+   "oil_gas": 0.023,
+   "homebuilders": -0.041,
+   "rate_sensitive_fintech": -0.049,
+   "retail_consumer": -0.015,
+   "shipping": 0.027,
+   "gold_miners": -0.018,
+   "copper": 0.036,
+   "cybersecurity": 0.072,
+   "pharmacy_distribution": 0.007,
+   "solar": -0.013,
+   "airlines": -0.026,
+   "defense_suppliers": -0.026,
+   "lng_natgas": -0.019,
+   "discount_retail": -0.004,
+   "industrial_distributors": -0.024,
+   "ai_optical": -0.06
   },
   "after_the_jump": {
    "mna": {
@@ -580,9 +511,9 @@
      "win": 0.49
     },
     "d10": {
-     "n": 60,
-     "mean": -0.0035,
-     "median": -0.0102,
+     "n": 61,
+     "mean": -0.0039,
+     "median": -0.0121,
      "win": 0.43
     },
     "d20": {
@@ -593,7 +524,7 @@
     }
    },
    "regulatory": {
-    "events": 8,
+    "events": 9,
     "d5": {
      "n": 8,
      "mean": 0.1486,
@@ -601,10 +532,10 @@
      "win": 0.75
     },
     "d10": {
-     "n": 7,
-     "mean": 0.2156,
-     "median": 0.1626,
-     "win": 0.71
+     "n": 8,
+     "mean": 0.1812,
+     "median": 0.0845,
+     "win": 0.62
     },
     "d20": {
      "n": 5,
@@ -667,10 +598,10 @@
      "win": 0.45
     },
     "d10": {
-     "n": 85,
-     "mean": -0.048,
-     "median": -0.0803,
-     "win": 0.32
+     "n": 86,
+     "mean": -0.0471,
+     "median": -0.0801,
+     "win": 0.33
     },
     "d20": {
      "n": 77,
@@ -680,7 +611,7 @@
     }
    },
    "news": {
-    "events": 14,
+    "events": 13,
     "d5": {
      "n": 13,
      "mean": -0.1718,
@@ -694,9 +625,9 @@
      "win": 0.15
     },
     "d20": {
-     "n": 11,
-     "mean": -0.2365,
-     "median": -0.1677,
+     "n": 12,
+     "mean": -0.2975,
+     "median": -0.249,
      "win": 0.0
     }
    },
@@ -757,10 +688,10 @@
      "win": 0.35
     },
     "d20": {
-     "n": 17,
-     "mean": -0.0782,
-     "median": -0.0259,
-     "win": 0.29
+     "n": 18,
+     "mean": -0.1284,
+     "median": -0.0564,
+     "win": 0.28
     }
    },
    "all": {
@@ -772,16 +703,16 @@
      "win": 0.48
     },
     "d10": {
-     "n": 209,
-     "mean": -0.0483,
-     "median": -0.041,
+     "n": 212,
+     "mean": -0.0479,
+     "median": -0.0405,
      "win": 0.36
     },
     "d20": {
-     "n": 184,
-     "mean": -0.0466,
-     "median": -0.0475,
-     "win": 0.42
+     "n": 186,
+     "mean": -0.0566,
+     "median": -0.0483,
+     "win": 0.41
     }
    }
   }

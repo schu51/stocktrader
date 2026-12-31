@@ -1,0 +1,178 @@
+{
+  "agent": "research_analyst",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T14:23:39+00:00",
+  "status": "amber",
+  "headline": "The screener's regime flipped to BEAR overnight (SPY 729.61, below both its 200MA 733.99 and 50MA 734.66; RS bar raised to 90) while the account sits in a 10.65% drawdown WARNING, so only LNG (RS 90, grade A) clears an A/B bar today, and DG (3.6%) and HLT (4.1%) are within 5% of their stops.",
+  "calls": [
+    {
+      "subject": "DG",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "latest.json:positions[DG].current_price",
+        "latest.json:positions[DG].stop_loss",
+        "screener.json:rs_ranks.DG"
+      ],
+      "why": "At 141.00 against a 135.94 stop it is 3.6% from the exit, and in a bear regime a normal down day could trigger it; RS 63, no OSINT events, options +1 only."
+    },
+    {
+      "subject": "HLT",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "latest.json:positions[HLT].current_price",
+        "latest.json:positions[HLT].stop_loss",
+        "screener.json:rs_ranks.HLT"
+      ],
+      "why": "At 357.42 against a 342.76 stop it is 4.1% from the exit and down 2.7%; options +2 (yesterday's read) does not offset the bear regime."
+    },
+    {
+      "subject": "TTAN",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "options_sentiment.json:reads[TTAN].options_score",
+        "screener.json:rs_ranks.TTAN",
+        "latest.json:positions[TTAN]"
+      ],
+      "why": "Options clearly bearish (-3, 6% of premium on calls, long-dated OI bearish), RS 16 and -16.6% unrealized; 10.1% above its 61.94 stop."
+    },
+    {
+      "subject": "WK",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.WK",
+        "options_sentiment.json:reads[WK].options_score"
+      ],
+      "why": "RS 14 with a mildly bearish options read (-1); 22% above its stop, so this is a laggard to review, not an urgent exit."
+    },
+    {
+      "subject": "KVYO",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.KVYO",
+        "latest.json:positions[KVYO].unrealized_pnl_pct"
+      ],
+      "why": "RS 19 and -8.4% unrealized; options neutral, no news."
+    },
+    {
+      "subject": "BB",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies.BB.events",
+        "osint_latest.json:companies.BB.detail.insiders_30d",
+        "options_sentiment.json:reads[BB]"
+      ],
+      "why": "A positive news surge (43 headlines, tone +0.26) and +3 options with unusual calls sit against $2.6M of discretionary insider sales by 5 insiders (headlines say CEO and CFO proposed sales) and an 8-K officer change, near the 52-week high; RS 99."
+    },
+    {
+      "subject": "BLZE",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies.BLZE.events"
+      ],
+      "why": "OSINT -1 comes from a small news surge (6 headlines, tone -0.33) made of valuation pieces and option quote pages, not a fundamental event; a CFO investor meeting is set for Jan 15. Not in rs_ranks."
+    },
+    {
+      "subject": "MO",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies.MO.events",
+        "options_sentiment.json:reads[MO]"
+      ],
+      "why": "Short volume collapsed to 41% vs 57% average (z -2.3), and options are +3 with unusual calls (98% of premium on calls); one M&A-style headline comes from an unreliable outlet and is not weighted."
+    },
+    {
+      "subject": "LNG",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "screener.json:candidates[LNG]",
+        "options_sentiment.json:reads[LNG]",
+        "theses.json:TH-2026-0005"
+      ],
+      "why": "The only grade-A candidate (thesis 71, RS 90, sector leader, modest 15% extension); options +2 and it fits the active LNG-export thesis."
+    },
+    {
+      "subject": "RXO",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[RXO]",
+        "options_sentiment.json:reads[RXO]"
+      ],
+      "why": "Grade B, RS 97, fresh tight base, but options read -2 (4,014 puts vs 42 calls) argues for waiting for confirmation."
+    },
+    {
+      "subject": "TRGP",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies.TRGP.events"
+      ],
+      "why": "An S-4 merger document filed today is an M&A event worth reading before any entry; direction unclear from the file."
+    },
+    {
+      "subject": "RELY",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies.RELY.detail.insiders_30d",
+        "osint_latest.json:companies.RELY.events"
+      ],
+      "why": "An insider buy (~$100k) plus a positive news surge (20 headlines, tone +0.35), but grade D and 34% extended, so it is not an entry."
+    },
+    {
+      "subject": "BAH",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies.BAH.events",
+        "screener.json:candidates[BAH]"
+      ],
+      "why": "The $5.7B federal awards spike is a loose name match and the stock is 49% extended (grade C), so it is discounted."
+    },
+    {
+      "subject": "LIFE",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "options_sentiment.json:reads[LIFE]",
+        "osint_latest.json:companies.LIFE",
+        "screener.json:candidates[LIFE]"
+      ],
+      "why": "Options +3 with unusual calls against a sour crowd on only 10 posts; grade D and 46% extended, a late entry."
+    }
+  ],
+  "notes": [
+    "CALL: DEFENSIVE \u2014 the screener regime is BEAR (SPY below its 200MA, 3-month -4.2%) and the drawdown is 10.65% against a 15% cap (WARNING, action_required), so take no new entries except possibly LNG (grade A) and let stops work; this overrides premarket.json's 06:00 'NORMAL RUN', which came before the screen.",
+    "Stale inputs: options_sentiment.json and big_movers.json are dated 2026-12-30, ops_status.json was generated 2026-12-30 22:31Z, and theses.json is from 2026-12-26. The screener (14:16Z), latest.json (14:17Z), OSINT (13:02Z) and premarket (09:01 ET) are from today.",
+    "Screener health: universe_size 1349 (expected ~518, so check whether the universe was widened on purpose), price_source alpaca, data_coverage 0.997, 50 final candidates (146 RS-qualifying).",
+    "CTLP (281 sh, $3,147) is flagged untradable: the asset is inactive on Alpaca (delisted or acquired) and has no stop. Needs manual handling.",
+    "No RS rank for the holdings BLZE, ETON, REAL, VCEL or CTLP (not in screener.rs_ranks).",
+    "Premarket gap alerts (DUOL, S) are both on volume spikes and neither is held; S, FTNT and RBLX lead premarket but are grade D.",
+    "Catalyst watch (watch-only, all earnings dates are estimates): AYI is due 2026-12-31; APO is listed for 2027-01-01, a market holiday, and carries a -3 options read; PENG (RS 99) and ACI/APLD/ASST match earnings_far_from_high; ABBV and MSM match earnings_leader for 2027-01-06. The big-mover watch record is 7 hits in 480 names over 33 days, with an avg next day of ~0.",
+    "Other loose OSINT matches were ignored: ECO's news surge is mostly about Eco Fuel Systems India, and FRO's event is an unrelated FCC rule.",
+    "Ops is amber (14 failure issues open more than 2 days, mostly Weekly Review failures), not red, so no notification was sent."
+  ]
+}

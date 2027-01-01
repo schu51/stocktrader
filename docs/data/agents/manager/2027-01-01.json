@@ -1,0 +1,312 @@
+{
+ "agent": "manager",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T23:20:00Z",
+ "status": "amber",
+ "headline": "No reds on a market holiday: drawdown -0.1083 (WARNING), last-20 PF 0.26, HLT 2.2% above its stop, and CTLP stuck at the broker for a seventeenth session; next session Mon 4 Jan.",
+ "calls": [
+  {
+   "subject": "HLT",
+   "direction": "neutral",
+   "horizon_days": 10,
+   "confidence": "low",
+   "evidence": [
+    "agents/research_analyst/2027-01-01.json:calls[HLT]",
+    "agents/performance_risk/2027-01-01.json:calls[HLT]",
+    "latest.json:positions.HLT"
+   ],
+   "why": "Weakening, not broken: at 350.32 it is 2.2% above the 342.76 stop and down 4.66%, short of the 5% loss lag; both specialists expect a stop-out and the stop decides."
+  },
+  {
+   "subject": "WK",
+   "direction": "neutral",
+   "horizon_days": 10,
+   "confidence": "low",
+   "evidence": [
+    "agents/performance_risk/2027-01-01.json:calls[WK]",
+    "agents/research_analyst/2027-01-01.json:calls[WK]"
+   ],
+   "why": "Weakening, not broken: RS 15 is the only firm lag, down 3.48%, stop at 49.16 22.3% below; the news surge has neutral tone."
+  },
+  {
+   "subject": "TTAN",
+   "direction": "broken",
+   "horizon_days": 10,
+   "confidence": "high",
+   "evidence": [
+    "agents/performance_risk/2027-01-01.json:calls[TTAN]",
+    "agents/research_analyst/2027-01-01.json:calls[TTAN]"
+   ],
+   "why": "Both agree: RS 15, down 17.68%; the 61.94 stop (8.9% below) governs."
+  },
+  {
+   "subject": "KVYO",
+   "direction": "broken",
+   "horizon_days": 10,
+   "confidence": "medium",
+   "evidence": [
+    "agents/performance_risk/2027-01-01.json:calls[KVYO]",
+    "agents/research_analyst/2027-01-01.json:calls[KVYO]"
+   ],
+   "why": "Both agree: RS 23 and down 7.83%; the 15.71 stop (18.6% below) governs."
+  },
+  {
+   "subject": "MO",
+   "direction": "intact",
+   "horizon_days": 5,
+   "confidence": "low",
+   "evidence": [
+    "agents/research_analyst/2027-01-01.json:calls[MO]",
+    "options_sentiment.json:evidence.flags.options_bullish.d5"
+   ],
+   "why": "Held and intact on RS 82, but the research analyst's bullish case leans on options +3, which runs contrarian at 5 days (edge -0.015, t -3.37)."
+  }
+ ],
+ "notes": [
+  "Reds: none. ops_status.json 2027-01-01T22:30:52 amber on issues only: 14 failure issues open more than 2 days (#12, #15, #34, #43, #50, #51, #53, #54, #62, #66, #67, #68, #69, #70); jobs (18 workflows, none failed), freshness, model, contracts, scope green. Every specialist reported today: research_analyst amber, performance_risk amber, thesis_strategy green.",
+  "Conflict HLT: research_analyst bearish (medium) vs performance_risk weakening. Call: weakening; both expect a stop-out at 2.2% above the stop, and the stop decides.",
+  "Conflict WK: research_analyst unclear vs performance_risk weakening. Call: weakening; RS 15 is the only firm lag.",
+  "Conflict on labels: performance_risk's calls again give direction 'broken' for WK and HLT while its own why says weakening. Call: weakening for both; the board's holdings table reads the direction field and will show WK and HLT as broken.",
+  "Conflict on method: research_analyst's MO bullish call rests on options +3, and its LIFE and ACI reads cite call buying; options run contrarian at 5 days, so they are context only (REC-manager-20261218-1).",
+  "Conflict on inputs: performance_risk (21:55Z) says there is no research_analyst record for 2027-01-01, but one exists (generated 14:23Z). Call: the record exists and is used here; performance_risk's morning-to-close comparison was skipped for nothing, with no cost on a holiday.",
+  "Conflict on numbers: performance_risk quotes 30-day -1.17% vs SPY -0.98% from the 12-31 eval; eval_latest.json (2027-01-01T22:03:20) has drawdown -0.1083, 30d -0.0156 vs SPY -0.018. The brief uses eval_latest.",
+  "Morning (research_analyst 14:23Z): CALL DEFENSIVE for Mon 4 Jan. SPY (723.41) below its 50- and 200-day MAs, 3-month -5.7%, screener in bear mode (RS threshold 90), drawdown 10.83% vs the 15% cap; only LNG (RS 90, grade B) among the top candidates. Markets closed today; the bot placed nothing (0 signals, 0 orders).",
+  "Account (eval_latest 2027-01-01): drawdown_from_peak -0.1083, last-20 PF 0.26 (win 0.35, -$3,219.16), 30d -0.0156 vs SPY -0.018, all-time PF 0.59 over 105 trades, tracking gap -0.0163.",
+  "Holdings (performance_risk 01-01): 9 intact (BB, BLZE, CTLP, DG, ETON, MO, REAL, SLAB, VCEL), 2 weakening (WK, HLT), 2 broken (TTAN, KVYO); CTLP has no stop and cannot be traded.",
+  "Movers: big_movers.json is dated 2026-12-31 with none listed (holiday); no read and no REC@ entry today.",
+  "Strategy: no live rule change; challengers.json unchanged (full at 11); experiments.json last evaluated 2026-12-26, no state change. risk40 still passes every backtest gate by 0.01 PF; forward window 0 trades for every rule set. Theses re-check due by 01-03.",
+  "Recommendations: no new ones today. Updated: universe jump, CTLP, options-contrarian, thesis-grade gate, break-even test, promotion gates (risk40). Waiting on Alex: CTLP at the broker, Weekly Review pydantic fix PR (likely fails again Saturday 01-02), skip-reason logging PR, ETF-filter PR."
+ ],
+ "recommendations": [
+  {
+   "id": "REC-manager-20261228-1",
+   "from": "manager (from research_analyst, performance_risk)",
+   "title": "Explain the screener universe jump (1,349 names vs ~518 expected)",
+   "verdict": "needs_data",
+   "why": "Flagged again today by both specialists: screener.json universe_size 1349 vs ~518 expected (research_analyst 14:23Z; performance_risk 21:55Z). Still no record of when or why it grew.",
+   "next": "performance_risk: find the first day universe_size changed in screener.json history and the commit behind it; at a config change with no PR, raise it to Alex.",
+   "first_seen": "2026-12-28",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "REC-manager-20261212-1",
+   "from": "manager",
+   "title": "Fix the Weekly Review job: install pydantic (contracts.py imports it; the workflow has no install step)",
+   "verdict": "propose",
+   "why": "Failed a seventh straight Saturday today: Weekly Review run 51961465887 (2026-12-26 14:30Z), step 'Build and post the review' -> ModuleNotFoundError: No module named 'pydantic'; new issue #70 joins #51, #62, #66, #67, #68, #69. Open PRs are still only #64 and #65, neither a fix. Ops fix, not a trading rule.",
+   "next": "Waiting on Alex: approve a PR adding setup-python + pip install pydantic (and pydantic to requirements.txt) to weekly_review.yml, then close #51/#62/#66/#67/#68/#69/#70.",
+   "first_seen": "2026-12-12",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "REC-manager-20261215-1",
+   "from": "manager (from performance_risk, research_analyst)",
+   "title": "Reconcile CTLP at the broker (281 shares, $3,147.20, inactive on Alpaca, no stop) and stop the exit monitor retrying it",
+   "verdict": "propose",
+   "why": "Seventeenth session (performance_risk 01-01): CTLP (281 sh, $3,147.20, +5.3%) still inactive at Alpaca with no stop; latest.json lists it 'unchecked' by the exit monitor; still missing from trades.json; options_sentiment failed on it ('no price'). Market closed, so nothing could change today. Broker housekeeping, not a trading rule.",
+   "next": "Waiting on Alex: confirm the CTLP corporate action/cash-out in the Alpaca account; optionally approve a PR that skips stop placement for untradable assets.",
+   "first_seen": "2026-12-15",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "REC-performance_risk-20261208-1",
+   "from": "performance_risk",
+   "title": "Record why daily_opening_buys bought nothing (buy/skip reason per ranked candidate)",
+   "verdict": "propose",
+   "why": "New evidence: daily_opening_buys ranked 50 names (regime bear, RS threshold 90, universe 1,349) but the main strategy generated 0 buy signals and submitted 0 orders with no decision record giving a skip reason; 38 runs with no main-strategy order since 2026-11-09 (performance_risk 12-31). Logging, not a trading rule.",
+   "next": "Waiting on Alex: approve a PR that writes a skip reason for each ranked candidate.",
+   "first_seen": "2026-12-08",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "REC-big_mover_review-20261120-1",
+   "from": "big_mover_review",
+   "title": "Auto-exclude inverse/leveraged/volatility ETFs from the big-mover list and mover stats",
+   "verdict": "propose",
+   "why": "New instance today: the 12-30 theme read names IONL/IONX, 2x IonQ ETFs, among the day's movers and repeats that inverse/leveraged ETFs should still be auto-excluded. Earlier: AXTQ/AAOZ (12-22), CWVX (12-16), 7 of 10 on 12-17, IONL/IONX (12-18). Reporting hygiene, not a trading rule.",
+   "next": "Waiting on Alex: approve a PR that filters inverse and leveraged ETFs in the big-movers job and keeps them out of peer counts and theme_hot scoring.",
+   "first_seen": "2026-11-20",
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "REC-research_analyst-20261117-2",
+   "from": "research_analyst",
+   "title": "Later break-even stop (+5% vs +8% vs +10%)",
+   "verdict": "test",
+   "why": "Still the largest loss pattern, 20+ trades: 27 trades closed within 3 days, 0% won, -4,556 USD (trade_attribution 2027-01-01T22:30:52). thesis_strategy 01-01 did not run it.",
+   "next": "thesis_strategy: run backtest.py --breakeven-at 5 / 8 / 10 outside the tournament and report PF/DD vs the champion (PF 1.31); propose a PR only if one beats it on 20+ trades.",
+   "first_seen": "2026-11-17",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "REC-big_mover_review-20261216-1",
+   "from": "big_mover_review",
+   "title": "New theme ai_hardware_ems (JBL, CLS, FLEX, TTMI, FN)",
+   "verdict": "test",
+   "why": "The 12-16 theme read: electronics contract manufacturers and board/optical assemblers rose together on Jabil's beat-and-raise (JBL +20.99%); one day's co-move on one company's earnings.",
+   "next": "big_mover_review: check the five names' 60-day co-movement (and overlap with ai_compute), then propose the themes.json change as a PR.",
+   "first_seen": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "REC-research_analyst-20261117-1",
+   "from": "research_analyst",
+   "title": "Thesis-grade entry gate (block D; variant C+D)",
+   "verdict": "test",
+   "why": "Bit again 01-01: regime BEAR with the RS bar at 90; only LNG (RS 90, grade B) is A/B-grade in the screener's top 5 (research_analyst 14:23Z). challengers.json unchanged, full at 11 (thesis_strategy 01-01).",
+   "next": "thesis_strategy: backtest a min thesis_grade filter or raised w_thesis challenger; retire the weakest challenger (be3 or trail20) to make room.",
+   "first_seen": "2026-11-17",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "REC-big_mover_review-20261203-1",
+   "from": "big_mover_review",
+   "title": "Add NTSK, CHKP, FFIV, SAIL, FSLY (and BB) to the cybersecurity theme",
+   "verdict": "test",
+   "why": "The 12-08 theme read again calls SAIL/FSLY missing cybersecurity members and adds BB; still single-day co-moves, no 60-day check yet.",
+   "next": "big_mover_review: check each name's 60-day co-movement with the existing cybersecurity members, then propose the themes.json change as a PR.",
+   "first_seen": "2026-12-03",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "REC-big_mover_review-20261203-2",
+   "from": "big_mover_review",
+   "title": "Check the earnings-date source for recent IPOs (NTSK missed from the watch list)",
+   "verdict": "test",
+   "why": "One miss (NTSK) and no count of recent IPOs lacking earnings dates yet; cheap check.",
+   "next": "big_mover_review: count how many recent IPOs in the universe lack an earnings date in catalyst_watch and name the fix; propose as a PR if systematic.",
+   "first_seen": "2026-12-03",
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "REC-big_mover_review-20261201-1",
+   "from": "big_mover_review",
+   "title": "Add FCEL, MTZ, PRIM, POWL, STRL, SEI, LGN, FPS to the ai_power theme",
+   "verdict": "test",
+   "why": "The 12-09 theme read again treats FPS as an ai_power fit; still one co-move, partly sympathy, no 60-day check.",
+   "next": "big_mover_review: check each name's 60-day co-movement with the existing ai_power members, then propose the themes.json change as a PR (same path as the gold_miners item).",
+   "first_seen": "2026-12-01",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "REC-performance_risk-20261123-1",
+   "from": "performance_risk",
+   "title": "Diamond sleeve: cooldown before re-buying a name it just stopped out of",
+   "verdict": "test",
+   "why": "Untouched since 11-28; still two re-entries after -25% stops (WK 11-23, REAL 11-27). Cheap backtest, low priority behind the break-even test.",
+   "next": "thesis_strategy: count sleeve re-entries after stop-outs in trades.json and backtest a 20-trading-day cooldown. Not picked up as of 11-30.",
+   "first_seen": "2026-11-23",
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "REC-big_mover_review-20261123-1",
+   "from": "big_mover_review",
+   "title": "Catalyst labeler: ignore stale headlines and exchange-prefix ticker collisions",
+   "verdict": "test",
+   "why": "MBX (+64.07%, 12-09) labeled 'mna' from a Microbix Biosystems headline (a Canadian same-ticker company); SNDQ (12-07) labeled theme_move instead of inverse ETF. Still no agreement measurement.",
+   "next": "big_mover_review: measure rule-vs-read label agreement across big_movers_log and name the fix; then propose as a PR.",
+   "first_seen": "2026-11-23",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "REC-big_mover_review-20261127-1",
+   "from": "big_mover_review",
+   "title": "Add EXK, EGO, AG, CDE, EQX, IAG, AUGO to gold_miners (or a silver sub-theme) and AAOI to ai_optical",
+   "verdict": "test",
+   "why": "No new evidence since 11-27; one week of moving with gold is not enough to change theme scoring.",
+   "next": "big_mover_review: check each name's 60-day co-movement with the existing members, then propose the themes.json change as a PR.",
+   "first_seen": "2026-11-27",
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "REC-manager-20261218-1",
+   "from": "manager (from options_sentiment evidence)",
+   "title": "Options flags look contrarian at 5 days: stop treating bullish/bearish options reads as directional in specialist calls",
+   "verdict": "needs_data",
+   "why": "Evidence (options_sentiment.json 2027-01-01T21:17:38): 3,620 rows over 38 days; options_bullish d5 edge -0.015 (t -3.37), options_bearish d5 edge 0.0102 (t 2.06), options_score d5 IC -0.021 (t -0.94). Still contrarian at 5 days. Today the research analyst's MO bullish call again rests on options +3 (98% of premium on calls); performance_risk keeps options as context only (TTAN -3 not counted as a lag, HLT +2 not counted against).",
+   "next": "research_analyst and performance_risk: keep options as context only (no call and no lag from options alone, file flag or live put/call); a bullish call must stand on RS, setup or thesis without the options read; revisit at 60+ days.",
+   "first_seen": "2026-12-18",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "REC-big_mover_review-20261216-2",
+   "from": "big_mover_review",
+   "title": "Trial-readout calendar for momentum-gate biotechs (ALKS missed)",
+   "verdict": "needs_data",
+   "why": "ALKS (+27.2%, Phase 2 readout) was already a leader (rs_rank 95, momentum gate passed, 4% from its high) but the readout date was not in the bot's calendar; one instance.",
+   "next": "big_mover_review: count momentum-gate biotech big movers in big_movers_log whose catalyst was a scheduled trial readout; at 5+, name a data source and propose it.",
+   "first_seen": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "REC-manager-20261214-1",
+   "from": "manager (from performance_risk watch)",
+   "title": "Rotation sells without a replacement buy in the bear regime (CRL sold at +6.55%, RS 94, nothing bought)",
+   "verdict": "needs_data",
+   "why": "rotation_log.json holds 2 rotation sells (ANET 2026-10-13, CRL 2026-12-14), both STALE with replacements []; none this week after CRL. Under the 3-instance bar.",
+   "next": "performance_risk: count rotation sells with no same-day replacement in rotation_log; at 3+, propose a PR that makes rotation sell only when a buy is placed.",
+   "first_seen": "2026-12-14",
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "REC-thesis_strategy-20261130-1",
+   "from": "thesis_strategy",
+   "title": "Promote cap98_tight (passes every backtest gate: PF 1.70 vs 1.36, DD -14.4% vs -18.4%)",
+   "verdict": "needs_data",
+   "why": "thesis_strategy 01-01: market holiday, tournament unchanged from 12-31; risk40 still passes every backtest gate by a 0.01 PF margin, but the held-out forward window has 0 trades for every rule set (needs 15; 0 after 36 trading days). Nothing ready to propose.",
+   "next": "thesis_strategy: keep risk40 and the rest in the tournament; revisit only if one passes every gate for a 5-eval streak with 15+ forward trades.",
+   "first_seen": "2026-11-30",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "REC-thesis_strategy-20261125-1",
+   "from": "thesis_strategy",
+   "title": "Review the diamond sleeve: 4 trades, 1 win, avg -17.7%, -$1,741 (WK and REAL both -25% within a week)",
+   "verdict": "needs_data",
+   "why": "Still 4 closed sleeve trades (avg -17.7%). Sleeve names TTAN (-17.68%, RS 16) and KVYO (-7.83%, RS 19) stay broken and WK (-3.48%, RS 14) is weakening (performance_risk 12-31).",
+   "next": "performance_risk: track to 10 closed sleeve trades. Optional discretionary pause/shrink of the sleeve via PR.",
+   "first_seen": "2026-11-25",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "REC-thesis_strategy-20261124-1",
+   "from": "thesis_strategy",
+   "title": "Challenger aimed at stop-gap exits (8 trades, 0% won, -$3,474.41)",
+   "verdict": "needs_data",
+   "why": "Still 8 stop_gapped trades (0% won, avg -14.3%; performance_risk 12-31); no stop fills today (eval stop_fills 10 recorded, worst MAR -0.76%). Under the 10-trade bar.",
+   "next": "thesis_strategy: at 10 stop_gapped trades, design the challenger; death_cross_exit is no longer a champion copy, so pick another slot to retire.",
+   "first_seen": "2026-11-24",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "REC-big_mover_review-20261123-2",
+   "from": "big_mover_review",
+   "title": "New theme semi_equipment (AMAT, LRCX, KLAC, ONTO, CAMT, FORM, COHU, KLIC, UCTT, MKSI, NVMI, TER, AEHR, AEIS)",
+   "verdict": "needs_data",
+   "why": "The 12-16 theme read again calls the chip move (AEHR, UCTT, TER and others) the broad chip rally on a tech-led day, covered by ai_compute and this proposed theme; still not a separate group move.",
+   "next": "Revisit when the group moves together on a non-market day.",
+   "first_seen": "2026-11-23",
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "REC-research_analyst-20261117-3",
+   "from": "research_analyst",
+   "title": "Score the news-veto A/B",
+   "verdict": "needs_data",
+   "why": "Re-evaluated 2026-12-26, unchanged from 12-19: n_news 18 vs n_control 22, news arm mean -5.70% vs control -3.83%, difference -1.87, t -1.26: no benefit shown and not significant.",
+   "next": "experiments.py keeps the trial; revisit when |t| >= 2 or 30+ trades per arm; reject the veto if the news arm still trails then.",
+   "first_seen": "2026-11-17",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "REC-performance_risk-20261225-1",
+   "from": "performance_risk",
+   "title": "Check that the bot has a market-calendar guard (it ran in EXECUTE mode on Christmas)",
+   "verdict": "done",
+   "why": "Guard exists: run_daily_analysis.py Gate 1 skips execution when broker.is_market_open() is false, and rotation sells require market_clock() true; 0 orders today is consistent with that.",
+   "next": "None; ranking a buy list on a closed day is harmless. Drops from the ledger after 2027-01-01.",
+   "first_seen": "2026-12-25",
+   "updated": "2026-12-25"
+  }
+ ]
+}

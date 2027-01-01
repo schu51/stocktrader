@@ -1,0 +1,169 @@
+{
+  "agent": "research_analyst",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T14:23:36+00:00",
+  "status": "amber",
+  "headline": "US markets are closed for New Year's Day (next session Mon 4 Jan). CTLP is inactive on Alpaca with no stop, HLT sits 2.2% above its stop, and the account is 10.8% below its peak with the screener in bear mode.",
+  "calls": [
+    {
+      "subject": "CTLP",
+      "direction": "unclear",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "latest.json:positions[CTLP].untradable",
+        "latest.json:positions[CTLP].stop_loss"
+      ],
+      "why": "Alpaca marks the asset inactive (delisted or acquired) and the position has no stop, so about $3.1k cannot be managed by the bot until someone resolves it."
+    },
+    {
+      "subject": "HLT",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "latest.json:positions[HLT].current_price=350.32",
+        "latest.json:positions[HLT].stop_loss=342.76",
+        "screener.json:rs_ranks.HLT=66",
+        "options_sentiment.json:reads.HLT.options_score=+2"
+      ],
+      "why": "It is down 4.7%, 2.2% above its stop, with RS 66; call-heavy options (+2) are context only and do not offset how close the stop is."
+    },
+    {
+      "subject": "DG",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "latest.json:positions[DG].stop_loss=135.94",
+        "screener.json:rs_ranks.DG=63",
+        "options_sentiment.json:reads.DG.options_score=0"
+      ],
+      "why": "It is 3.5% above its stop with middling RS 63 and a neutral options read; it is the largest position at 5.4%."
+    },
+    {
+      "subject": "TTAN",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "options_sentiment.json:reads.TTAN.options_score=-3",
+        "screener.json:rs_ranks.TTAN=15",
+        "latest.json:positions[TTAN].unrealized_pnl_pct=-17.68"
+      ],
+      "why": "Options flow is bearish (-3: puts outnumber calls about 4:1, long-dated OI bearish), RS is 15 and it is down 17.7%, though still 8.9% above its stop."
+    },
+    {
+      "subject": "BB",
+      "direction": "unclear",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies.BB.events[finra short_volume]",
+        "options_sentiment.json:reads.BB.options_score=+3",
+        "screener.json:rs_ranks.BB=99"
+      ],
+      "why": "A short-volume spike (62% vs 41%, z +2.1) on thin year-end volume runs against very bullish call buying (+3) and RS 99; the 8-K officer change is routine. This is a mixed signal."
+    },
+    {
+      "subject": "SLAB",
+      "direction": "unclear",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies.SLAB.events[finra short_volume]",
+        "options_sentiment.json:reads.SLAB.options_score=+2",
+        "screener.json:rs_ranks.SLAB=87"
+      ],
+      "why": "A short-volume spike (70% vs 41%) on thin holiday-week volume conflicts with call-heavy options (+2) and healthy RS 87."
+    },
+    {
+      "subject": "KVYO",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:rs_ranks.KVYO=23",
+        "latest.json:positions[KVYO].unrealized_pnl_pct=-7.83"
+      ],
+      "why": "RS has fallen to 23 with the position down 7.8%. Momentum has faded, although it is 18.6% above its stop."
+    },
+    {
+      "subject": "WK",
+      "direction": "unclear",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies.WK.events[news velocity]",
+        "screener.json:rs_ranks.WK=15",
+        "options_sentiment.json:reads.WK.options_score=-1"
+      ],
+      "why": "A news surge (20 headlines vs 6.5/day) with neutral tone, RS 15 and mildly bearish options. The cause of the surge is not in the data."
+    },
+    {
+      "subject": "MO",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "options_sentiment.json:reads.MO.options_score=+3",
+        "screener.json:rs_ranks.MO=82"
+      ],
+      "why": "Unusual opening call buying (98% of premium on calls) with RS 82; it is 6.1% above its stop, just outside the watch band."
+    },
+    {
+      "subject": "LNG",
+      "direction": "bullish",
+      "horizon_days": 5,
+      "confidence": "medium",
+      "evidence": [
+        "screener.json:candidates[LNG] rs_rank=90 thesis_grade=B",
+        "screener.json:market_regime.rs_threshold=90"
+      ],
+      "why": "It is the only A/B-grade name in the screener's top 5: an energy sector leader with a modest 12% extension, in line with the active LNG/gas thesis."
+    },
+    {
+      "subject": "RXO",
+      "direction": "bearish",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[RXO] rs_rank=97 thesis_grade=C",
+        "options_sentiment.json:reads.RXO.options_score=-2"
+      ],
+      "why": "RS is strong at 97, but the thesis grade is C, Bollinger bands are overextended and options are lopsidedly bearish (4,013 puts vs 20 calls)."
+    },
+    {
+      "subject": "LIFE",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "screener.json:candidates[LIFE] rs_rank=98 thesis_grade=D",
+        "options_sentiment.json:reads.LIFE.options_score=+3",
+        "osint_latest.json:companies.LIFE.score=-1"
+      ],
+      "why": "Aggressive opening call buying (+3) on a name 45% extended with a D thesis grade means late-entry risk. The StockTwits read rests on 10 posts and counts for little."
+    },
+    {
+      "subject": "BAH",
+      "direction": "neutral",
+      "horizon_days": 5,
+      "confidence": "low",
+      "evidence": [
+        "osint_latest.json:companies.BAH.events[usaspending awards]"
+      ],
+      "why": "The $5.6B federal-awards spike comes from a loose name match, and the stock is already 47% extended, so it is discounted."
+    }
+  ],
+  "notes": [
+    "CALL: DEFENSIVE — SPY (723.41) is below its 50- and 200-day MAs with a 3-month return of -5.7%, the screener is in bear mode (RS threshold 90), and drawdown is 10.83% against a 15% cap (risk_assessment status WARNING, action_required). Only LNG among the top candidates is B-grade. Markets are closed today, so this call is for Mon 4 Jan.",
+    "Market holiday: premarket.json gap_basis is 'unavailable' with no premarket quotes, so there are no gap alerts. premarket.json still says 'NORMAL RUN', which conflicts with the bear regime; trust the screener.",
+    "File dates: osint_latest, premarket, screener and latest are from today (1 Jan). options_sentiment, big_movers and ops_status are from 31 Dec, the last trading day, which is expected. theses.json is from 26 Dec, so the thesis file is 6 days old.",
+    "Screener health: universe_size is 1349 (expected about 518, so the universe seems to have grown or been changed; worth confirming), price_source is alpaca, data_coverage is 99.7%, and 146 names are RS-qualified, leaving 50 after the tech gate.",
+    "Top 5 not held (screener order): LNG RS90/B, RXO RS97/C, PBF RS94/C (21% extended), XMTR RS96/C (29% extended), LIFE RS98/D (45% extended). Premarket also lists NET and ZS as B-grade (thesis scores 58 and 57).",
+    "Catalyst watch (watch-only, earnings dates are estimates): PENG (RS97, 5 Jan), SLS (RS99, 7 Jan), AEHR (RS94, 7 Jan) fit the earnings-far-from-high pattern; ABBV, MSM and TFX fit the earnings-leader pattern (6–7 Jan); ACI has bullish options (+3) before 6 Jan earnings. big_movers.today is empty.",
+    "Ops is amber, not red: 14 failure issues have been open more than 2 days, mostly repeated Weekly Review run failures (#62–#70). Every other check is green.",
+    "OSINT signals are dominated by FINRA short-volume spikes on thin year-end volume (BB, SLAB, CBOE, ECO). Treat them as low weight until normal volume returns."
+  ]
+}

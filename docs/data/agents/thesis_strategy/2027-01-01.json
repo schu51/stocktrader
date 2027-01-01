@@ -1,0 +1,28 @@
+{
+  "agent": "thesis_strategy",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T22:45:00+00:00",
+  "status": "green",
+  "headline": "Market holiday: the tournament is unchanged from 12-31, with risk40 still passing every backtest gate by a 0.01 PF margin and blocked only by the held-out forward window (0 trades for every rule set); the account's lead over SPY since the 200-day exit narrowed to 1.6pt.",
+  "calls": [
+    {
+      "subject": "challenger:risk40",
+      "direction": "neutral",
+      "horizon_days": 20,
+      "confidence": "low",
+      "evidence": [
+        "eval_latest.json:tournament.challengers.risk40.gates",
+        "eval_latest.json:tournament.challengers.risk40.forward"
+      ],
+      "why": "All backtest gates pass but the PF margin is 0.01 and forward needs 15 trades (0 after 36 trading days), so no promotion expected within 20 days."
+    }
+  ],
+  "notes": [
+    "No change to research/challengers.json: no 10-straight PF-gate miss of 0.3+ (only spy1 once, 12-22), no errors, list full at 11, no new weakness backed by 10+ trades.",
+    "New Year's Day: no new market bar, so backtest numbers match 12-31 exactly.",
+    "Live: last 20 trades PF 0.26, 35% win; 30d 5 trades PF 0.95; drawdown -10.8% (only alert). Since 2026-11-12 account -2.9% vs SPY -4.5% (lead 1.6pt, was 1.9pt); rollback_watch not triggered.",
+    "Tracking gap -1.6pt (live -1.6% vs backtest +0.07%); same-window and matched-trade comparisons point to period/rules, not execution. Stops clean (0 gapped >2%).",
+    "Crossovers: death_cross_exit a copy of the champion (PF 1.29 vs 1.31, same DD); sma50_exit PF 1.36, same DD, lower win rate; golden20 PF 1.99 on 67 trades, concentrated. Per-challenger 3-day close share still not reported by daily_eval.py.",
+    "Theses: 5 active, re-validated 2026-12-26 (6 days, re-check due by 01-03); macro_brief 2026-12-26, no error."
+  ]
+}

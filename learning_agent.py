@@ -9,7 +9,8 @@ versioned weights to weights.json. Champion/provisional states plus a 10-trade
 probation window provide auto-rollback.
 
 Guardrails:
-  - sample-size gate: >= 30 closed instrumented trades
+  - sample-size gate: >= 30 closed instrumented trades ranked by the active
+    weight version (older versions' trades are not pooled in)
   - significance gate: both coefficients' |t| > 2.05
   - second opinion: new weights are not applied if the weekly candidate-outcome
     data says they would have picked worse names than the current weights
@@ -225,17 +226,26 @@ def run(trades: List[Dict], weights_path: Path = WEIGHTS_FILE, candidate_evidenc
             _write_report(report, report_path)
             return report
 
+    # --- Learn only from trades ranked by the weights now in use ---
+    # Trades from retired weight versions were picked by a different ranking and,
+    # mostly, under other exit and stop rules; pooling them let the old 60/40
+    # trades argue for 10/90 while no single version showed anything (2027-01-02).
+    current = weights["active"]["version"]
+    sample = [t for t in instrumented if t.get("weight_version") == current]
+    report["trades_current_weights"] = len(sample)
+    report["active_version"] = current
+
     # --- Sample-size gate ---
-    if len(instrumented) < MIN_SAMPLE:
+    if len(sample) < MIN_SAMPLE:
         report["status"] = "accumulating"
         save_weights(weights_path, weights)
         _write_report(report, report_path)
         return report
 
     # --- Regression ---
-    rs   = np.array([t["rs_rank"] for t in instrumented], dtype=float)
-    th   = np.array([t["thesis_score"] for t in instrumented], dtype=float)
-    pnl  = np.array([t["pnl_pct"] for t in instrumented], dtype=float)
+    rs   = np.array([t["rs_rank"] for t in sample], dtype=float)
+    th   = np.array([t["thesis_score"] for t in sample], dtype=float)
+    pnl  = np.array([t["pnl_pct"] for t in sample], dtype=float)
     X = np.column_stack([zscore(rs), zscore(th)])
     fit = ols_fit(X, pnl)
 
@@ -292,7 +302,7 @@ def run(trades: List[Dict], weights_path: Path = WEIGHTS_FILE, candidate_evidenc
         "w_thesis": round(w_thesis, 4),
         "state":    "provisional",
         "applied_at": datetime.now().isoformat(),
-        "derived_from_trades": len(instrumented),
+        "derived_from_trades": len(sample),
         "trades_under_this_version": 0,
     }
     weights["history"].append({

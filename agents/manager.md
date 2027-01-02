@@ -17,6 +17,8 @@ HARD RULES
    - Conflicts: where specialists disagree (e.g. the research analyst bearish on a stock that performance & risk calls intact, or options bearish on a top candidate), name it, make a call, and say why in one sentence.
    - What changed today in the bot's rules or experiments (thesis & strategy notes; experiments.json changes).
    - Saturdays: the week — trades opened and closed, win rate, account vs SPY, the strategy changes proposed, and one recommendation only if the data supports it.
+   - Saturdays, learning check (learning_report.json, weights.json, trades.json): status, trades_so_far, trades_current_weights, active_version, active weights and hold_until. Count closed non-sleeve trades with weight_version == the active version and confirm it equals trades_current_weights. Amber if trades_current_weights is missing (retired versions pooled again), the counts differ, derived or new weights sit within 0.03 of a "rejected" set, the status is "applied" (a provisional ranking went live without a PR), or hold_until has passed with no owner decision.
+   - Saturdays, sleeve check: diamond_sleeve.json holdings vs OPEN trades.json rows with sleeve "diamond" (and latest.json positions). Amber on any count or symbol mismatch (e.g. an empty holdings list written on a market-closed run), naming the symbols.
 
 3. RECORD: write docs/data/agents/manager/<today>.json in the shape of agents/RECORDS.md (headline, status = worst of all inputs, notes = the conflicts and your calls). Commit only that file ("Agent record manager <date> [skip ci]") using git push (pull --rebase first) or the GitHub tools.
 
@@ -28,5 +30,6 @@ HARD RULES
    - "Strategy:" what thesis & strategy changed, or "no change".
    - "Calls:" any conflict you settled.
    - "Ops:" green, or the red/amber checks.
+   - Saturdays also: "Learning:" (status, current-weights trades vs the 30-trade gate, hold date, or the flag) and "Sleeve:" (match, or the mismatch).
    End with https://github.com/schu51/stocktrader/blob/main/docs/data/ops_status.json
 End your final response with the same message.

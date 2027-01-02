@@ -321,3 +321,21 @@ def test_weights_set_by_an_owner_decision_are_left_alone_until_the_review_date(t
     assert json.loads(path.read_text())["active"]["w_rs"] == 0.8          # untouched
     after = la.run(trades, weights_path=path, today=date(2026, 12, 5))     # from the review date the agent is free again
     assert after["status"] != "held"
+
+
+def test_run_learns_only_from_trades_under_the_active_weights(tmp_path):
+    # 40 significant trades from a retired version plus 10 under the active one:
+    # the old trades must not be pooled in, so the sample gate holds.
+    import json
+    import learning_agent as la
+    wf = tmp_path / "weights.json"
+    weights = la.default_weights()
+    weights["active"]["version"] = weights["champion"]["version"] = 3
+    wf.write_text(json.dumps(weights))
+    old = _significant_trades()                      # tagged version 1
+    new = [_trade(f"N{i}", 1.0, 3) for i in range(10)]
+    report = la.run(old + new, wf)
+    assert report["status"] == "accumulating"
+    assert report["trades_so_far"] == 50
+    assert report["trades_current_weights"] == 10
+    assert la.load_weights(wf)["active"]["version"] == 3
